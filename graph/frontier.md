@@ -21,10 +21,9 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:analects` | 4.57 | - | `wg:confucianism`, `wg:giving-advice`, `wg:golden-rule`, `wg:sage` |
 | `wg:seneca` | 4.54 | Person | `wg:anger`, `wg:de-ira`, `wg:stoic-reserve-clause` |
 | `wg:professional-work` | 4.10 | Context | `wg:leading-others`, `wg:practical-wisdom`, `wg:speaking-up-at-work`, `wg:wisdom-in-professions` |
-| `wg:situationism` | 4.08 | - | `wg:intellectual-virtues`, `wg:moral-virtues`, `wg:unity-of-the-virtues`, `wg:virtue-ethics` |
 | `wg:facing-mortality` | 4.07 | Context | `wg:ageing`, `wg:death-awareness`, `wg:epicureanism`, `wg:ernest-becker` |
-| `wg:escalation-of-commitment` | 4.07 | - | `wg:hubris`, `wg:humble-leadership`, `wg:kill-criteria`, `wg:knowing-when-to-quit` |
 | `wg:ancient-greek-philosophy` | 4.07 | Tradition | `wg:aristotle`, `wg:kairos`, `wg:seven-sages-of-greece`, `wg:socratic-philosophy` |
+| `wg:escalation-of-commitment` | 4.07 | - | `wg:hubris`, `wg:humble-leadership`, `wg:kill-criteria`, `wg:knowing-when-to-quit` |
 | `wg:reflective-practices` | 4.06 | - | `wg:after-action-review`, `wg:evening-review`, `wg:life-review`, `wg:reflective-journaling` |
 | `wg:wisdom-researchers` | 4.06 | - | `wg:igor-grossmann`, `wg:paul-baltes`, `wg:robert-sternberg`, `wg:vivian-clayton` |
 | `wg:organizational-behavior` | 4.06 | Field | `wg:leading-others`, `wg:linda-hill`, `wg:speaking-up-at-work`, `wg:wisdom-in-professions` |
@@ -33,6 +32,7 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:transformative-experience` | 4.06 | - | `wg:big-decisions-opting-converting-drifting`, `wg:end-of-history-illusion`, `wg:identity-experiments`, `wg:major-life-decision` |
 | `wg:character-friendship` | 4.06 | - | `wg:frank-speech`, `wg:friendship`, `wg:nicomachean-ethics`, `wg:social-relationships` |
 | `wg:existential-vacuum` | 4.06 | - | `wg:logotherapy`, `wg:meaning-in-life`, `wg:viktor-frankl` |
+| `wg:moral-psychology` | 4.05 | Field | `wg:emulating-moral-exemplars`, `wg:honesty`, `wg:situationism` |
 | `wg:instruction-of-amenemope` | 4.05 | - | `wg:ancient-egyptian-wisdom-literature`, `wg:book-of-proverbs`, `wg:hebrew-wisdom-literature`, `wg:instruction-of-hardjedef` |
 | `wg:clinical-psychologists` | 4.04 | - | `wg:james-gross`, `wg:richard-lazarus`, `wg:steven-hayes`, `wg:susan-nolen-hoeksema` |
 | `wg:via-character-strengths` | 3.55 | - | `wg:cardinal-virtues`, `wg:moral-virtues`, `wg:positive-psychology` |
@@ -41,8 +41,8 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:egocentric-bias` | 3.09 | - | `wg:morton-deutsch`, `wg:perspective-taking`, `wg:solomons-paradox` |
 | `wg:distraction` | 3.09 | - | `wg:process-model-of-emotion-regulation`, `wg:self-distancing`, `wg:waiting-well` |
 | `wg:impetuosity` | 3.08 | - | `wg:deliberation`, `wg:moral-algebra`, `wg:weakness-of-will` |
-| `wg:insight` | 3.07 | - | `wg:learning-from-experience`, `wg:reflective-journaling`, `wg:self-reflection` |
 | `wg:wics-model` | 3.07 | - | `wg:leading-others`, `wg:robert-sternberg`, `wg:wise-leadership` |
+| `wg:insight` | 3.07 | - | `wg:learning-from-experience`, `wg:reflective-journaling`, `wg:self-reflection` |
 | `wg:worry` | 3.07 | - | `wg:rumination`, `wg:susan-nolen-hoeksema`, `wg:waiting-well` |
 | `wg:serenity-prayer` | 3.07 | - | `wg:acceptance`, `wg:dichotomy-of-control`, `wg:knowing-when-to-quit` |
 | `wg:delphic-maxims` | 3.07 | - | `wg:doctrine-of-the-mean`, `wg:know-thyself`, `wg:seven-sages-of-greece` |
@@ -89,7 +89,7 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:dukkha` | 2.05 | - | `wg:adversity`, `wg:impermanence` |
 | `wg:coping-flexibility-meta-analysis` | 2.05 | - | `wg:dichotomy-of-control`, `wg:regulatory-flexibility` |
 | `wg:benefit-finding` | 2.05 | - | `wg:compassionate-reappraisal`, `wg:post-traumatic-growth` |
-| `wg:wisdom-and-life-experience-studies` | 2.05 | Study | `wg:adversity`, `wg:learning-from-experience` |
+| `wg:wisdom-and-life-experience-studies` | 2.04 | Study | `wg:adversity`, `wg:learning-from-experience` |
 | `wg:reconciliation` | 2.04 | Context | `wg:forgiveness`, `wg:ubuntu` |
 | `wg:xunzi` | 2.04 | - | `wg:confucianism`, `wg:moral-habituation` |
 | `wg:coin-toss-life-decisions-study` | 2.04 | Study | `wg:knowing-when-to-quit`, `wg:major-life-decision` |
@@ -109,11 +109,12 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:letter-to-menoeceus` | 2.03 | Work | `wg:classification-of-desires`, `wg:epicureanism` |
 | `wg:principal-doctrines` | 2.03 | Work | `wg:classification-of-desires`, `wg:epicureanism` |
 | `wg:concept-of-wisdom-cross-cultural-study` | 2.03 | Study | `wg:aging-and-wisdom-culture-study`, `wg:implicit-theories-of-wisdom` |
-| `wg:bounded-rationality` | 2.03 | - | `wg:decision-theory`, `wg:satisficing` |
 | `wg:prosocial-lying` | 2.03 | - | `wg:honesty`, `wg:right-speech` |
-| `wg:materialism` | 2.03 | - | `wg:greed`, `wg:simplicity` |
+| `wg:bounded-rationality` | 2.03 | - | `wg:decision-theory`, `wg:satisficing` |
+| `wg:whole-trait-theory` | 2.03 | - | `wg:moral-virtues`, `wg:situationism` |
 | `wg:intelligence` | 2.03 | - | `wg:cleverness`, `wg:theoretical-wisdom` |
 | `wg:distanced-self-reflection-diary` | 2.03 | - | `wg:igor-grossmann`, `wg:teaching-for-wisdom` |
+| `wg:materialism` | 2.03 | - | `wg:greed`, `wg:simplicity` |
 | `wg:reasoning-about-social-conflicts-study` | 2.03 | Study | `wg:aging-and-wisdom-culture-study`, `wg:wisdom-and-age` |
 | `wg:theological-virtues` | 2.03 | - | `wg:cardinal-virtues`, `wg:christianity` |
 | `wg:cowardice` | 2.03 | - | `wg:courage`, `wg:moral-habituation` |
@@ -125,7 +126,6 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:ellsberg-paradox` | 2.03 | - | `wg:decision-theory`, `wg:decisions-under-uncertainty` |
 | `wg:edward-titchener` | 2.03 | Person | `wg:cognitive-defusion`, `wg:empathy` |
 | `wg:ancient-near-eastern-wisdom-literature` | 2.03 | - | `wg:ancient-egyptian-wisdom-literature`, `wg:hebrew-wisdom-literature` |
-| `wg:moral-psychology` | 2.03 | Field | `wg:emulating-moral-exemplars`, `wg:honesty` |
 | `wg:existential-concerns` | 2.03 | - | `wg:death-awareness`, `wg:ernest-becker` |
 | `wg:terror-management-theory` | 2.03 | - | `wg:death-awareness`, `wg:ernest-becker` |
 | `wg:worldview-defense` | 2.03 | - | `wg:death-awareness`, `wg:ernest-becker` |
@@ -192,11 +192,11 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:pity` | 1.04 | - | `wg:compassion` |
 | `wg:self-centeredness` | 1.03 | - | `wg:self-reflection` |
 | `wg:spanish-short-3d-ws-validation-study` | 1.03 | - | `wg:three-dimensional-wisdom-model` |
-| `wg:solomons-paradox-meta-analysis` | 1.03 | - | `wg:solomons-paradox` |
 | `wg:deontology` | 1.03 | - | `wg:virtue-ethics` |
 | `wg:eavesdropping-on-character-study` | 1.03 | - | `wg:virtue-ethics` |
 | `wg:elizabeth-anscombe` | 1.03 | - | `wg:virtue-ethics` |
 | `wg:normative-ethics` | 1.03 | - | `wg:virtue-ethics` |
+| `wg:solomons-paradox-meta-analysis` | 1.03 | - | `wg:solomons-paradox` |
 | `wg:condonation` | 1.03 | - | `wg:forgiveness` |
 | `wg:self-forgiveness` | 1.03 | - | `wg:forgiveness` |
 | `wg:vindictiveness` | 1.03 | - | `wg:forgiveness` |
@@ -218,18 +218,19 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:heraclitus` | 1.02 | - | `wg:impermanence` |
 | `wg:non-self` | 1.02 | - | `wg:impermanence` |
 | `wg:three-marks-of-existence` | 1.02 | - | `wg:impermanence` |
-| `wg:arrogance` | 1.02 | - | `wg:hubris` |
-| `wg:ceo-hubris-acquisition-premiums-study` | 1.02 | Study | `wg:hubris` |
-| `wg:many-labs-3` | 1.02 | - | `wg:hubris` |
 | `wg:leader-wisdom-and-lmx-study` | 1.02 | - | `wg:wise-leadership` |
 | `wg:wisdom-narcissism-transformational-leadership-study` | 1.02 | - | `wg:wise-leadership` |
 | `wg:wise-organizations-and-well-being-study` | 1.02 | - | `wg:wise-leadership` |
+| `wg:arrogance` | 1.02 | - | `wg:hubris` |
+| `wg:ceo-hubris-acquisition-premiums-study` | 1.02 | Study | `wg:hubris` |
+| `wg:many-labs-3` | 1.02 | - | `wg:hubris` |
 | `wg:acceptance-strategies-meta-analysis` | 1.02 | - | `wg:acceptance` |
 | `wg:accepting-negative-emotions-study` | 1.02 | Study | `wg:acceptance` |
 | `wg:resignation` | 1.02 | - | `wg:acceptance` |
 | `wg:cumulative-lifetime-adversity-study` | 1.02 | Study | `wg:adversity` |
 | `wg:life-challenges` | 1.02 | - | `wg:adversity` |
 | `wg:sense-of-coherence-steeling-study` | 1.02 | - | `wg:adversity` |
+| `wg:predictors-and-consequences-of-intellectual-humility-review` | 1.02 | - | `wg:intellectual-virtues` |
 | `wg:democracy-and-education` | 1.02 | Work | `wg:learning-from-experience` |
 | `wg:hard-earned-wisdom-study` | 1.02 | Study | `wg:learning-from-experience` |
 | `wg:john-dewey` | 1.02 | Person | `wg:learning-from-experience` |
@@ -246,9 +247,8 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:meaning-interventions-meta-analysis` | 1.02 | - | `wg:meaning-in-life` |
 | `wg:meaning-of-life` | 1.02 | - | `wg:meaning-in-life` |
 | `wg:three-facet-model-of-meaning` | 1.02 | - | `wg:meaning-in-life` |
-| `wg:predictors-and-consequences-of-intellectual-humility-review` | 1.02 | - | `wg:intellectual-virtues` |
-| `wg:individual-differences-in-emotion-regulation-study` | 1.02 | Study | `wg:cognitive-reappraisal` |
 | `wg:sophistry` | 1.02 | - | `wg:socratic-philosophy` |
+| `wg:individual-differences-in-emotion-regulation-study` | 1.02 | Study | `wg:cognitive-reappraisal` |
 | `wg:cyrenaic-hedonism` | 1.02 | - | `wg:epicureanism` |
 | `wg:democritus` | 1.02 | - | `wg:epicureanism` |
 | `wg:ethical-hedonism` | 1.02 | - | `wg:epicureanism` |
@@ -288,7 +288,6 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:practical-irrationality` | 1.02 | - | `wg:weakness-of-will` |
 | `wg:will-kynes` | 1.02 | - | `wg:hebrew-wisdom-literature` |
 | `wg:wisdom-and-value-orientations-study` | 1.02 | - | `wg:balance-theory-of-wisdom` |
-| `wg:whole-trait-theory` | 1.02 | - | `wg:moral-virtues` |
 | `wg:bradley-owens` | 1.02 | Person | `wg:humble-leadership` |
 | `wg:leader-expressed-humility-meta-analysis` | 1.02 | - | `wg:humble-leadership` |
 | `wg:leader-humility-double-edged-sword-study` | 1.02 | - | `wg:humble-leadership` |
@@ -346,11 +345,11 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:savoring-interventions-meta-analysis` | 1.02 | - | `wg:savoring` |
 | `wg:savouring-in-clinical-populations-review` | 1.02 | - | `wg:savoring` |
 | `wg:wealth-and-savoring-study` | 1.02 | Study | `wg:savoring` |
+| `wg:deliberate-practice` | 1.02 | - | `wg:moral-habituation` |
+| `wg:habit-formation-real-world-study` | 1.02 | - | `wg:moral-habituation` |
 | `wg:introspection` | 1.02 | - | `wg:self-knowledge` |
 | `wg:personality-psychology` | 1.02 | Field | `wg:self-knowledge` |
 | `wg:self-other-knowledge-asymmetry-model` | 1.02 | - | `wg:self-knowledge` |
-| `wg:deliberate-practice` | 1.02 | - | `wg:moral-habituation` |
-| `wg:habit-formation-real-world-study` | 1.02 | - | `wg:moral-habituation` |
 | `wg:giving-support-and-mortality-study` | 1.02 | Study | `wg:social-support` |
 | `wg:health-psychology` | 1.02 | Field | `wg:social-support` |
 | `wg:invisible-support-daily-diary-study` | 1.02 | Study | `wg:social-support` |
@@ -371,12 +370,12 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:economics` | 1.01 | - | `wg:decision-theory` |
 | `wg:philosophy` | 1.01 | - | `wg:decision-theory` |
 | `wg:prospect-theory-replication-study` | 1.01 | - | `wg:decision-theory` |
-| `wg:carsten-wrosch` | 1.01 | Person | `wg:knowing-when-to-quit` |
-| `wg:unattainable-goals-disengagement-study` | 1.01 | Study | `wg:knowing-when-to-quit` |
 | `wg:kristjan-kristjansson` | 1.01 | Person | `wg:aristotelian-phronesis-model` |
 | `wg:multifunction-phronesis-assessment-study` | 1.01 | Study | `wg:aristotelian-phronesis-model` |
 | `wg:neo-kohlbergian-four-component-model` | 1.01 | - | `wg:aristotelian-phronesis-model` |
 | `wg:phronesis-blueprint-function-review` | 1.01 | - | `wg:aristotelian-phronesis-model` |
+| `wg:carsten-wrosch` | 1.01 | Person | `wg:knowing-when-to-quit` |
+| `wg:unattainable-goals-disengagement-study` | 1.01 | Study | `wg:knowing-when-to-quit` |
 | `wg:decisions-under-risk` | 1.01 | - | `wg:decisions-under-uncertainty` |
 | `wg:frank-knight` | 1.01 | Person | `wg:decisions-under-uncertainty` |
 | `wg:changes-in-materialism-study` | 1.01 | - | `wg:simplicity` |
@@ -397,10 +396,6 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:positive-psychology-interventions-reanalysis-study` | 1.01 | - | `wg:positive-psychology` |
 | `wg:psychology` | 1.01 | - | `wg:positive-psychology` |
 | `wg:second-wave-positive-psychology` | 1.01 | - | `wg:positive-psychology` |
-| `wg:daodejing` | 1.01 | Work | `wg:daoism` |
-| `wg:taoist-cognitive-therapy-pilot-study` | 1.01 | - | `wg:daoism` |
-| `wg:wu-wei` | 1.01 | - | `wg:daoism` |
-| `wg:zhuangzi` | 1.01 | - | `wg:daoism` |
 | `wg:flu-vaccination-planning-prompts-study` | 1.01 | Study | `wg:implementation-intentions` |
 | `wg:implementation-intentions-meta-analysis` | 1.01 | Study | `wg:implementation-intentions` |
 | `wg:mental-contrasting` | 1.01 | - | `wg:implementation-intentions` |
@@ -408,6 +403,10 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:procrastination` | 1.01 | - | `wg:implementation-intentions` |
 | `wg:self-regulation-strategies` | 1.01 | - | `wg:implementation-intentions` |
 | `wg:strategic-automaticity` | 1.01 | - | `wg:implementation-intentions` |
+| `wg:daodejing` | 1.01 | Work | `wg:daoism` |
+| `wg:taoist-cognitive-therapy-pilot-study` | 1.01 | - | `wg:daoism` |
+| `wg:wu-wei` | 1.01 | - | `wg:daoism` |
+| `wg:zhuangzi` | 1.01 | - | `wg:daoism` |
 | `wg:dunbars-number` | 1.01 | - | `wg:friendship` |
 | `wg:dunbars-number-deconstructed-study` | 1.01 | Study | `wg:friendship` |
 | `wg:hours-to-make-a-friend-study` | 1.01 | Study | `wg:friendship` |
@@ -448,6 +447,13 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:aggression` | 1.01 | - | `wg:anger` |
 | `wg:appraisal-tendency-framework` | 1.01 | - | `wg:anger` |
 | `wg:negative-emotions` | 1.01 | - | `wg:anger` |
+| `wg:cognitive-affective-personality-system` | 1.01 | - | `wg:situationism` |
+| `wg:gilbert-harman` | 1.01 | Person | `wg:situationism` |
+| `wg:good-samaritan-study` | 1.01 | Study | `wg:situationism` |
+| `wg:john-doris` | 1.01 | Person | `wg:situationism` |
+| `wg:milgram-obedience-experiments` | 1.01 | - | `wg:situationism` |
+| `wg:replication-crisis` | 1.01 | - | `wg:situationism` |
+| `wg:walter-mischel` | 1.01 | - | `wg:situationism` |
 | `wg:epicurean-ethics` | 1.01 | - | `wg:classification-of-desires` |
 | `wg:wanting-what-you-have-study` | 1.01 | - | `wg:classification-of-desires` |
 | `wg:construct-redundancy-in-leader-behaviors-review` | 1.01 | - | `wg:servant-leadership` |
@@ -460,16 +466,16 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:death-legacies-and-intergenerational-decisions-study` | 1.01 | - | `wg:stewardship` |
 | `wg:stewardship-theory` | 1.01 | - | `wg:stewardship` |
 | `wg:wisdom-can-be-taught-study` | 1.01 | - | `wg:teaching-for-wisdom` |
-| `wg:adam-smith` | 1.01 | Person | `wg:theory-of-moral-sentiments` |
-| `wg:david-hume` | 1.01 | - | `wg:theory-of-moral-sentiments` |
-| `wg:francis-hutcheson` | 1.01 | - | `wg:theory-of-moral-sentiments` |
-| `wg:moral-sentimentalism` | 1.01 | - | `wg:theory-of-moral-sentiments` |
 | `wg:awe-induction-replication-series-study` | 1.01 | - | `wg:awe` |
 | `wg:awe-walks-study` | 1.01 | - | `wg:awe` |
 | `wg:dacher-keltner` | 1.01 | Person | `wg:awe` |
 | `wg:emotions` | 1.01 | - | `wg:awe` |
 | `wg:jonathan-haidt` | 1.01 | Person | `wg:awe` |
 | `wg:self-transcendent-experiences-and-wisdom-study` | 1.01 | - | `wg:awe` |
+| `wg:adam-smith` | 1.01 | Person | `wg:theory-of-moral-sentiments` |
+| `wg:david-hume` | 1.01 | - | `wg:theory-of-moral-sentiments` |
+| `wg:francis-hutcheson` | 1.01 | - | `wg:theory-of-moral-sentiments` |
+| `wg:moral-sentimentalism` | 1.01 | - | `wg:theory-of-moral-sentiments` |
 | `wg:end-of-history-illusion-study` | 1.01 | Study | `wg:end-of-history-illusion` |
 | `wg:end-of-history-life-satisfaction-study` | 1.01 | - | `wg:end-of-history-illusion` |
 | `wg:mean-level-personality-change-meta-analysis` | 1.01 | - | `wg:end-of-history-illusion` |
@@ -500,12 +506,12 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:search-for-meaning-dynamics-study` | 1.01 | - | `wg:viktor-frankl` |
 | `wg:biblical-studies` | 1.01 | Field | `wg:book-of-proverbs` |
 | `wg:hebrew-bible` | 1.01 | - | `wg:book-of-proverbs` |
-| `wg:decisions-and-revisions-study` | 1.01 | Study | `wg:reversible-and-irreversible-decisions` |
-| `wg:keeping-options-open-study` | 1.01 | - | `wg:reversible-and-irreversible-decisions` |
-| `wg:psychological-immune-system` | 1.01 | - | `wg:reversible-and-irreversible-decisions` |
 | `wg:african-philosophy` | 1.01 | - | `wg:ubuntu` |
 | `wg:humanism` | 1.01 | - | `wg:ubuntu` |
 | `wg:the-end-of-ubuntu` | 1.01 | - | `wg:ubuntu` |
+| `wg:decisions-and-revisions-study` | 1.01 | Study | `wg:reversible-and-irreversible-decisions` |
+| `wg:keeping-options-open-study` | 1.01 | - | `wg:reversible-and-irreversible-decisions` |
+| `wg:psychological-immune-system` | 1.01 | - | `wg:reversible-and-irreversible-decisions` |
 | `wg:annie-duke` | 1.01 | Person | `wg:kill-criteria` |
 | `wg:deescalation-strategies-study` | 1.01 | Study | `wg:kill-criteria` |
 | `wg:mental-accounting` | 1.01 | - | `wg:kill-criteria` |
@@ -559,12 +565,12 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:intergenerational-sustainability-in-bangladesh-study` | 1.01 | - | `wg:imaginary-future-generations` |
 | `wg:negotiating-with-the-future-study` | 1.01 | Study | `wg:imaginary-future-generations` |
 | `wg:tatsuyoshi-saijo` | 1.01 | Person | `wg:imaginary-future-generations` |
-| `wg:emotion-regulation-questionnaire` | 1.01 | Work | `wg:james-gross` |
-| `wg:regulatory-flexibility-individual-differences-review` | 1.01 | - | `wg:james-gross` |
 | `wg:four-component-model` | 1.01 | - | `wg:moral-awareness` |
 | `wg:iris-murdoch` | 1.01 | - | `wg:moral-awareness` |
 | `wg:moral-awareness-and-ethical-predispositions-study` | 1.01 | - | `wg:moral-awareness` |
 | `wg:moral-awareness-in-business-organizations-study` | 1.01 | Study | `wg:moral-awareness` |
+| `wg:emotion-regulation-questionnaire` | 1.01 | Work | `wg:james-gross` |
+| `wg:regulatory-flexibility-individual-differences-review` | 1.01 | - | `wg:james-gross` |
 | `wg:junzi` | 1.01 | - | `wg:sage` |
 | `wg:maat` | 1.01 | - | `wg:ancient-egyptian-wisdom-literature` |
 | `wg:impatience` | 1.01 | - | `wg:patience` |
@@ -581,6 +587,8 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:chronos` | 1.01 | - | `wg:kairos` |
 | `wg:rhetoric` | 1.01 | Field | `wg:kairos` |
 | `wg:venting-anger-rumination-study` | 1.01 | - | `wg:de-ira` |
+| `wg:character-strengths-co-occurrence-study` | 1.01 | - | `wg:unity-of-the-virtues` |
+| `wg:limited-unity-of-virtue` | 1.01 | - | `wg:unity-of-the-virtues` |
 | `wg:cognitive-appraisal-theory` | 1.01 | - | `wg:richard-lazarus` |
 | `wg:emotion-and-adaptation` | 1.01 | Work | `wg:richard-lazarus` |
 | `wg:magda-arnold` | 1.01 | - | `wg:richard-lazarus` |
@@ -621,7 +629,6 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:being-the-boss` | 1.01 | Work | `wg:linda-hill` |
 | `wg:calling-and-the-good-life-meta-analysis` | 1.01 | - | `wg:calling` |
 | `wg:care-ethics` | 1.01 | - | `wg:ethical-lenses-framework` |
-| `wg:character-strengths-co-occurrence-study` | 1.01 | - | `wg:unity-of-the-virtues` |
 | `wg:charles-sanders-peirce` | 1.01 | - | `wg:frank-ramsey` |
 | `wg:collective-genius` | 1.01 | Work | `wg:linda-hill` |
 | `wg:crude-law-of-social-relations` | 1.01 | - | `wg:morton-deutsch` |
@@ -634,7 +641,6 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:jobs-careers-and-callings-study` | 1.01 | Study | `wg:calling` |
 | `wg:karma-yoga` | 1.01 | - | `wg:bhagavad-gita` |
 | `wg:kurt-lewin` | 1.01 | - | `wg:morton-deutsch` |
-| `wg:limited-unity-of-virtue` | 1.01 | - | `wg:unity-of-the-virtues` |
 | `wg:ludwig-wittgenstein` | 1.01 | - | `wg:frank-ramsey` |
 | `wg:mahabharata` | 1.01 | - | `wg:bhagavad-gita` |
 | `wg:management-scholars` | 1.01 | - | `wg:linda-hill` |

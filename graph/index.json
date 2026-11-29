@@ -16080,6 +16080,109 @@
   ]
  },
  {
+  "id": "wg:situationism",
+  "title": "Situationism",
+  "aliases": [
+   "situationist challenge",
+   "situationist critique of virtue ethics",
+   "character skepticism"
+  ],
+  "type": "Theory",
+  "domain": "virtues-and-character",
+  "level": "intermediate",
+  "evidenceStatus": "contested",
+  "file": "articles/virtues-and-character/situationism.md",
+  "created": "2026-11-29",
+  "summary": "The position, argued by John Doris and Gilbert Harman from social-psychology experiments, that most people's behaviour depends far more on features of the situation than on robust, cross-situationally consistent character traits, so that the traditional virtues are rarely possessed in the way virtue ethics assumes.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "wg:moral-psychology"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:moral-virtues"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:intellectual-virtues"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:unity-of-the-virtues"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:practical-wisdom"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:whole-trait-theory"
+   },
+   {
+    "predicate": "wgo:requires",
+    "object": "wg:virtue-ethics"
+   },
+   {
+    "predicate": "wgo:introducedBy",
+    "object": "wg:john-doris",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "wgo:introducedBy",
+    "object": "wg:gilbert-harman",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "wgo:influencedBy",
+    "object": "wg:walter-mischel",
+    "source": "s1",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "wgo:studiedIn",
+    "object": "wg:moral-psychology",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "wgo:demonstratedBy",
+    "object": "wg:good-samaritan-study",
+    "source": "s2",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "wgo:supportedBy",
+    "object": "wg:milgram-obedience-experiments",
+    "source": "s1",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "wgo:challengedBy",
+    "object": "wg:replication-crisis",
+    "source": "s4",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "wgo:challengedBy",
+    "object": "wg:cognitive-affective-personality-system",
+    "source": "s1",
+    "confidence": "medium"
+   }
+  ],
+  "selfCheck": [],
+  "steps": [],
+  "example": null,
+  "source_urls": [
+   "https://plato.stanford.edu/entries/moral-character-empirical/",
+   "https://sparq.stanford.edu/solutions/take-time-be-good-samaritan",
+   "https://link.springer.com/article/10.1007/s10677-006-9041-7",
+   "https://philarchive.org/archive/ALFAPO"
+  ]
+ },
+ {
   "id": "wg:social-relationships",
   "title": "Social relationships",
   "aliases": [

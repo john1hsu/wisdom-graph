@@ -18682,6 +18682,62 @@
    "wgo:sourceType": "primary"
   },
   {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/situationism/s1",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "dcterms:publisher": "Stanford Encyclopedia of Philosophy (Christian B. Miller; first published 2016, revised 2023)",
+   "dcterms:title": "Empirical Approaches to Moral Character",
+   "schema:url": {
+    "@id": "https://plato.stanford.edu/entries/moral-character-empirical/"
+   },
+   "wgo:sourceType": "scholarly-encyclopedia"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/situationism/s2",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "dcterms:publisher": "Stanford SPARQ (Social Psychological Answers to Real-world Questions), Stanford University",
+   "dcterms:title": "Take Time to Be a Good Samaritan",
+   "schema:url": {
+    "@id": "https://sparq.stanford.edu/solutions/take-time-be-good-samaritan"
+   },
+   "wgo:sourceType": "academic"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/situationism/s3",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "dcterms:publisher": "Ethical Theory and Moral Practice, 10, 89–104 (Jonathan Webber, 2007), Springer",
+   "dcterms:title": "Character, Common-Sense, and Expertise",
+   "schema:url": {
+    "@id": "https://link.springer.com/article/10.1007/s10677-006-9041-7"
+   },
+   "wgo:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/situationism/s4",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "dcterms:publisher": "Mark Alfano, author's manuscript via PhilArchive",
+   "dcterms:title": "A plague on both your houses: Virtue theory after situationism and repligate",
+   "schema:url": {
+    "@id": "https://philarchive.org/archive/ALFAPO"
+   },
+   "wgo:sourceType": "preprint"
+  },
+  {
    "@id": "https://github.com/john1hsu/wisdom-graph/id/source/social-relationships/s1",
    "@type": "wgo:Source",
    "dcterms:date": {
@@ -36383,6 +36439,94 @@
      "@id": "wg:voluntary-simplicity-wellbeing-review"
     }
    ]
+  },
+  {
+   "@id": "wg:situationism",
+   "@type": "wgo:Theory",
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/situationism/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/situationism/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/situationism/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/situationism/s4"
+    }
+   ],
+   "rdfs:label": "Situationism",
+   "skos:altLabel": [
+    "character skepticism",
+    "situationist challenge",
+    "situationist critique of virtue ethics"
+   ],
+   "skos:broader": {
+    "@id": "wg:moral-psychology"
+   },
+   "skos:definition": "The position, argued by John Doris and Gilbert Harman from social-psychology experiments, that most people's behaviour depends far more on features of the situation than on robust, cross-situationally consistent character traits, so that the traditional virtues are rarely possessed in the way virtue ethics assumes.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/wisdom-graph/id/scheme/virtues-and-character"
+   },
+   "skos:prefLabel": "Situationism",
+   "skos:related": [
+    {
+     "@id": "wg:intellectual-virtues"
+    },
+    {
+     "@id": "wg:moral-virtues"
+    },
+    {
+     "@id": "wg:practical-wisdom"
+    },
+    {
+     "@id": "wg:unity-of-the-virtues"
+    },
+    {
+     "@id": "wg:whole-trait-theory"
+    }
+   ],
+   "wgo:challengedBy": [
+    {
+     "@id": "wg:cognitive-affective-personality-system"
+    },
+    {
+     "@id": "wg:replication-crisis"
+    }
+   ],
+   "wgo:demonstratedBy": {
+    "@id": "wg:good-samaritan-study"
+   },
+   "wgo:domain": "virtues-and-character",
+   "wgo:evidenceStatus": "contested",
+   "wgo:file": "articles/virtues-and-character/situationism.md",
+   "wgo:influencedBy": {
+    "@id": "wg:walter-mischel"
+   },
+   "wgo:introducedBy": [
+    {
+     "@id": "wg:gilbert-harman"
+    },
+    {
+     "@id": "wg:john-doris"
+    }
+   ],
+   "wgo:level": "intermediate",
+   "wgo:requires": {
+    "@id": "wg:virtue-ethics"
+   },
+   "wgo:studiedIn": {
+    "@id": "wg:moral-psychology"
+   },
+   "wgo:supportedBy": {
+    "@id": "wg:milgram-obedience-experiments"
+   }
   },
   {
    "@id": "wg:social-relationships",

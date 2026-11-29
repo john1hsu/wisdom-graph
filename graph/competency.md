@@ -109,6 +109,8 @@ _Which wisdom claims and popular advice are contested, mixed or failed to replic
 | `wg:hedonic-and-eudaimonic-well-being` | contested | `wg:reconsidering-happiness-critique` |
 | `wg:ikigai` | contested | `wg:ikigai-outcome-wide-study` |
 | `wg:post-traumatic-growth` | contested | `wg:perceived-versus-actual-growth-study` |
+| `wg:situationism` | contested | `wg:cognitive-affective-personality-system` |
+| `wg:situationism` | contested | `wg:replication-crisis` |
 | `wg:acceptance` | mixed |  |
 | `wg:adversity` | mixed | `wg:sense-of-coherence-steeling-study` |
 | `wg:after-action-review` | mixed |  |
@@ -132,10 +134,8 @@ _Which wisdom claims and popular advice are contested, mixed or failed to replic
 | `wg:developmental-network` | mixed |  |
 | `wg:emotional-suppression` | mixed | `wg:suppression-paradox-study` |
 | `wg:empathy` | mixed | `wg:empathy-and-its-discontents` |
-| `wg:emulating-moral-exemplars` | mixed | `wg:which-moral-exemplars-inspire-study` |
-| `wg:end-of-history-illusion` | mixed | `wg:end-of-history-life-satisfaction-study` |
 
-…and 74 more.
+…and 76 more.
 
 ## Ideas with no recorded origin (gap)
 
