@@ -163,6 +163,7 @@ _Which written concepts have no introducedBy / introducedIn edge or rootedIn edg
 | `wg:wisdom-and-age` | wgo:Phenomenon |
 | `wg:wisdom-and-well-being` | wgo:Phenomenon |
 | `wg:wisdom-vs-intelligence` | wgo:Concept |
+| `wg:wisdom-vs-knowledge` | wgo:Concept |
 
 ## Orphan articles (gap)
 

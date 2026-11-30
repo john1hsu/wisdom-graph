@@ -19561,6 +19561,129 @@
   ]
  },
  {
+  "id": "wg:wisdom-vs-knowledge",
+  "title": "Wisdom versus knowledge",
+  "aliases": [
+   "wisdom and knowledge",
+   "knowledge is not wisdom",
+   "knowing versus being wise",
+   "knowledgeable versus wise",
+   "wisdom–knowledge distinction"
+  ],
+  "type": "Concept",
+  "domain": "foundations",
+  "level": "introductory",
+  "evidenceStatus": "theoretical",
+  "file": "articles/foundations/wisdom-vs-knowledge.md",
+  "created": "2026-11-30",
+  "summary": "The distinction between knowledge, a store of justified true beliefs and know-how about some domain, and wisdom, which philosophers and psychologists describe as knowledge of a particular kind (about how to live well), held in a particular way (aware of its own fallibility) and used for a particular end (sound judgment on hard human problems). Knowing a great deal is neither necessary in every field nor sufficient for being wise.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "wg:wisdom"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:wisdom-vs-intelligence"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:theoretical-wisdom"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:practical-wisdom"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:socratic-ignorance"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:intellectual-humility"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:berlin-wisdom-paradigm"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:common-wisdom-model"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:wise-reasoning"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:self-knowledge"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:folly"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:cleverness"
+   },
+   {
+    "predicate": "wgo:requires",
+    "object": "wg:wisdom"
+   },
+   {
+    "predicate": "wgo:studiedIn",
+    "object": "wg:epistemology",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "wgo:studiedIn",
+    "object": "wg:psychology-of-wisdom",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "wgo:explainedBy",
+    "object": "wg:berlin-wisdom-paradigm",
+    "source": "s2",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "wgo:influencedBy",
+    "object": "wg:socratic-ignorance",
+    "source": "s1",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "wgo:influencedBy",
+    "object": "wg:aristotle",
+    "source": "s1",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "wgo:contrastsWith",
+    "object": "wg:dikw-hierarchy",
+    "source": "s6",
+    "confidence": "medium"
+   }
+  ],
+  "selfCheck": [
+   "Do I actually know how this decision will affect the people involved, or only a lot of facts about the subject?",
+   "Where could what I know be wrong or out of date, and what would I do differently if it were?",
+   "Am I using my expertise to serve a good outcome here, or to win the argument?"
+  ],
+  "steps": [],
+  "example": null,
+  "source_urls": [
+   "https://plato.stanford.edu/entries/wisdom-analytic/",
+   "https://pubmed.ncbi.nlm.nih.gov/11392856/",
+   "https://www.cambridge.org/core/books/wisdom/loss-of-wisdom/86609569216FD95158B5912EABD271C9",
+   "https://e-space.mmu.ac.uk/90651",
+   "https://oecs.mit.edu/pub/wdkwb956/release/1",
+   "https://zenodo.org/records/904809"
+  ]
+ },
+ {
   "id": "wg:wise-leadership",
   "title": "Wise leadership",
   "aliases": [

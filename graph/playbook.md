@@ -811,6 +811,13 @@ Ask yourself:
 - Is this a puzzle with one right answer, or a human problem where interests, values and uncertainty all matter?
 - Who, less brilliant than me on paper, might see something about this situation that I am missing?
 
+### [Wisdom versus knowledge](../articles/foundations/wisdom-vs-knowledge.md) — Concept
+
+Ask yourself:
+- Do I actually know how this decision will affect the people involved, or only a lot of facts about the subject?
+- Where could what I know be wrong or out of date, and what would I do differently if it were?
+- Am I using my expertise to serve a good outcome here, or to win the argument?
+
 ## judgment-and-decisions
 
 ### [Decisions under uncertainty](../articles/judgment-and-decisions/decisions-under-uncertainty.md) — Context
