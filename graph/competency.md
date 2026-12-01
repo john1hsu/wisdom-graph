@@ -143,7 +143,6 @@ _Which written concepts have no introducedBy / introducedIn edge or rootedIn edg
 
 | node | type |
 |---|---|
-| `wg:calling` | wgo:Concept |
 | `wg:end-of-history-illusion` | wgo:Obstacle |
 | `wg:failure` | wgo:Context |
 | `wg:friendship` | wgo:Context |

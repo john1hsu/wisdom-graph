@@ -6950,6 +6950,90 @@
    "wgo:sourceType": "academic"
   },
   {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/amy-wrzesniewski/s1",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "Department of Management, The Wharton School, University of Pennsylvania",
+   "dcterms:title": "Amy Wrzesniewski — faculty profile",
+   "schema:url": {
+    "@id": "https://mgmt.wharton.upenn.edu/profile/amyw"
+   },
+   "wgo:sourceType": "academic"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/amy-wrzesniewski/s2",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "The Wharton School, University of Pennsylvania (faculty website)",
+   "dcterms:title": "Amy Wrzesniewski, curriculum vitae (October 2024)",
+   "schema:url": {
+    "@id": "https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/Wrzesniewski_CV_Oct-22-2024.pdf"
+   },
+   "wgo:sourceType": "academic"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/amy-wrzesniewski/s3",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "Academy of Management Review, 26(2), 179–201 (Wrzesniewski & Dutton, 2001); Scilit record and abstract",
+   "dcterms:title": "Crafting a Job: Revisioning Employees as Active Crafters of Their Work",
+   "schema:url": {
+    "@id": "https://scilit.com/publications/92a55cb6ba056f9545ca8563eaeeded2"
+   },
+   "wgo:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/amy-wrzesniewski/s4",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "PNAS, 111(30), 10990–10995 (Wrzesniewski, Schwartz, Cong, Kane, Omar & Kolditz, 2014); Swarthmore College Works repository",
+   "dcterms:title": "Multiple types of motives don't multiply the motivation of West Point cadets",
+   "schema:url": {
+    "@id": "https://works.swarthmore.edu/fac-psychology/194"
+   },
+   "wgo:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/amy-wrzesniewski/s5",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "Association for Psychological Science, Minds at Work (July 2014)",
+   "dcterms:title": "Mixed Motives May Mess Up Motivation",
+   "schema:url": {
+    "@id": "https://www.psychologicalscience.org/news/minds-business/mixed-motives-may-mess-up-motivation.html"
+   },
+   "wgo:sourceType": "institutional"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/amy-wrzesniewski/s6",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "European Journal of Work and Organizational Psychology (2019), doi:10.1080/1359432X.2019.1646728; publisher abstract",
+   "dcterms:title": "Meta-analysis and utility analysis of job crafting interventions (abstract)",
+   "schema:url": {
+    "@id": "https://informahealthcare.com/doi/abs/10.1080/1359432X.2019.1646728"
+   },
+   "wgo:sourceType": "peer-reviewed"
+  },
+  {
    "@id": "https://github.com/john1hsu/wisdom-graph/id/source/ancient-egyptian-wisdom-literature/s1",
    "@type": "wgo:Source",
    "dcterms:date": {
@@ -23176,6 +23260,91 @@
    "wgo:supportedBy": {
     "@id": "wg:amor-fati-emerging-adults-well-being-study"
    }
+  },
+  {
+   "@id": "wg:amy-wrzesniewski",
+   "@type": "wgo:Person",
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/amy-wrzesniewski/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/amy-wrzesniewski/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/amy-wrzesniewski/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/amy-wrzesniewski/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/amy-wrzesniewski/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/amy-wrzesniewski/s6"
+    }
+   ],
+   "rdfs:label": "Amy Wrzesniewski",
+   "skos:altLabel": [
+    "A. Wrzesniewski",
+    "Amy Wrzesniewski (organizational psychologist)"
+   ],
+   "skos:broader": {
+    "@id": "wg:management-scholars"
+   },
+   "skos:definition": "American organizational psychologist, now at the Wharton School after many years at Yale School of Management, who brought the distinction between work as a job, a career and a calling into psychology and, with Jane Dutton, introduced job crafting: the idea that people reshape the tasks, relationships and meaning of their work from the inside.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/wisdom-graph/id/scheme/thinkers-and-works"
+   },
+   "skos:prefLabel": "Amy Wrzesniewski",
+   "skos:related": [
+    {
+     "@id": "wg:barry-schwartz"
+    },
+    {
+     "@id": "wg:calling"
+    },
+    {
+     "@id": "wg:hedonic-and-eudaimonic-well-being"
+    },
+    {
+     "@id": "wg:identity-experiments"
+    },
+    {
+     "@id": "wg:jobs-careers-and-callings-study"
+    },
+    {
+     "@id": "wg:meaning-in-life"
+    },
+    {
+     "@id": "wg:organizational-behavior"
+    },
+    {
+     "@id": "wg:purpose-in-life"
+    },
+    {
+     "@id": "wg:wisdom-in-professions"
+    }
+   ],
+   "wgo:authored": {
+    "@id": "wg:crafting-a-job"
+   },
+   "wgo:domain": "thinkers-and-works",
+   "wgo:evidenceStatus": "historical",
+   "wgo:file": "articles/thinkers-and-works/amy-wrzesniewski.md",
+   "wgo:introduced": [
+    {
+     "@id": "wg:calling"
+    },
+    {
+     "@id": "wg:job-crafting"
+    }
+   ],
+   "wgo:level": "introductory"
   },
   {
    "@id": "wg:ancient-egyptian-wisdom-literature",

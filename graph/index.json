@@ -694,6 +694,92 @@
   ]
  },
  {
+  "id": "wg:amy-wrzesniewski",
+  "title": "Amy Wrzesniewski",
+  "aliases": [
+   "Amy Wrzesniewski (organizational psychologist)",
+   "A. Wrzesniewski"
+  ],
+  "type": "Person",
+  "domain": "thinkers-and-works",
+  "level": "introductory",
+  "evidenceStatus": "historical",
+  "file": "articles/thinkers-and-works/amy-wrzesniewski.md",
+  "created": "2026-12-01",
+  "summary": "American organizational psychologist, now at the Wharton School after many years at Yale School of Management, who brought the distinction between work as a job, a career and a calling into psychology and, with Jane Dutton, introduced job crafting: the idea that people reshape the tasks, relationships and meaning of their work from the inside.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "wg:management-scholars"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:calling"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:meaning-in-life"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:purpose-in-life"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:wisdom-in-professions"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:identity-experiments"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:hedonic-and-eudaimonic-well-being"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:barry-schwartz"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:jobs-careers-and-callings-study"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:organizational-behavior"
+   },
+   {
+    "predicate": "wgo:introduced",
+    "object": "wg:calling",
+    "source": "s2",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "wgo:introduced",
+    "object": "wg:job-crafting",
+    "source": "s3",
+    "confidence": "high"
+   },
+   {
+    "predicate": "wgo:authored",
+    "object": "wg:crafting-a-job",
+    "source": "s3",
+    "confidence": "high"
+   }
+  ],
+  "selfCheck": [],
+  "steps": [],
+  "example": null,
+  "source_urls": [
+   "https://mgmt.wharton.upenn.edu/profile/amyw",
+   "https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/Wrzesniewski_CV_Oct-22-2024.pdf",
+   "https://scilit.com/publications/92a55cb6ba056f9545ca8563eaeeded2",
+   "https://works.swarthmore.edu/fac-psychology/194",
+   "https://www.psychologicalscience.org/news/minds-business/mixed-motives-may-mess-up-motivation.html",
+   "https://informahealthcare.com/doi/abs/10.1080/1359432X.2019.1646728"
+  ]
+ },
+ {
   "id": "wg:ancient-egyptian-wisdom-literature",
   "title": "Ancient Egyptian wisdom literature",
   "aliases": [

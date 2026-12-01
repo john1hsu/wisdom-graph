@@ -19,13 +19,13 @@ Pairs of written nodes that share many neighbours but are not yet connected (Ada
 | 3.21 | `wg:implicit-theories-of-wisdom` | `wg:wise-reasoning` | `wg:balance-theory-of-wisdom`, `wg:berlin-wisdom-paradigm`, `wg:common-wisdom-model`, `wg:personal-and-general-wisdom`, `wg:psychology-of-wisdom` |
 | 3.21 | `wg:seeking-counsel` | `wg:social-relationships` | `wg:developmental-network`, `wg:friendship`, `wg:giving-advice`, `wg:mentorship`, `wg:perspective-taking` |
 | 3.17 | `wg:berlin-wisdom-paradigm` | `wg:practical-wisdom` | `wg:balance-theory-of-wisdom`, `wg:common-wisdom-model`, `wg:decisions-under-uncertainty`, `wg:psychology-of-wisdom`, `wg:seeking-counsel` |
-| 3.15 | `wg:linda-hill` | `wg:speaking-up-at-work` | `wg:honesty`, `wg:humble-leadership`, `wg:leading-others`, `wg:organizational-behavior`, `wg:psychological-safety-in-work-teams-study` |
 | 3.14 | `wg:moral-habituation` | `wg:virtue-ethics` | `wg:aristotelian-phronesis-model`, `wg:aristotelian-virtue-ethics`, `wg:aristotle`, `wg:cardinal-virtues`, `wg:confucianism` |
 | 3.14 | `wg:personal-and-general-wisdom` | `wg:seeking-counsel` | `wg:berlin-wisdom-paradigm`, `wg:giving-advice`, `wg:implicit-theories-of-wisdom`, `wg:learning-from-experience`, `wg:self-distancing` |
 | 3.07 | `wg:cleverness` | `wg:virtue-ethics` | `wg:aristotelian-virtue-ethics`, `wg:aristotle`, `wg:deliberation`, `wg:intellectual-virtues`, `wg:moral-virtues` |
-| 2.98 | `wg:speaking-up-at-work` | `wg:wisdom-in-professions` | `wg:courage`, `wg:kairos`, `wg:leading-others`, `wg:organizational-behavior`, `wg:professional-work` |
+| 3.05 | `wg:linda-hill` | `wg:speaking-up-at-work` | `wg:honesty`, `wg:humble-leadership`, `wg:leading-others`, `wg:organizational-behavior`, `wg:psychological-safety-in-work-teams-study` |
 | 2.97 | `wg:deliberation` | `wg:regret` | `wg:big-decisions-opting-converting-drifting`, `wg:decision-theory`, `wg:knowing-when-to-quit`, `wg:major-life-decision`, `wg:reversible-and-irreversible-decisions` |
 | 2.95 | `wg:rumination` | `wg:stoicism` | `wg:adversity`, `wg:anger`, `wg:de-ira`, `wg:emotional-suppression`, `wg:equanimity` |
 | 2.92 | `wg:seeking-counsel` | `wg:self-reflection` | `wg:after-action-review`, `wg:developmental-network`, `wg:emulating-moral-exemplars`, `wg:know-thyself`, `wg:learning-from-experience` |
 | 2.88 | `wg:seeking-counsel` | `wg:three-dimensional-wisdom-model` | `wg:berlin-wisdom-paradigm`, `wg:implicit-theories-of-wisdom`, `wg:leading-others`, `wg:paul-baltes`, `wg:self-knowledge` |
+| 2.88 | `wg:speaking-up-at-work` | `wg:wisdom-in-professions` | `wg:courage`, `wg:kairos`, `wg:leading-others`, `wg:organizational-behavior`, `wg:professional-work` |
 | 2.86 | `wg:folly` | `wg:psychology-of-wisdom` | `wg:balance-theory-of-wisdom`, `wg:cleverness`, `wg:intellectual-humility`, `wg:practical-wisdom`, `wg:robert-sternberg` |
