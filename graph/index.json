@@ -20002,5 +20002,145 @@
    "https://wisdomcenter.uchicago.edu/publications/science-wisdom-polarized-world-knowns-and-unknowns",
    "https://uwaterloo.ca/news/media/new-research-shows-we-can-train-ourselves-be-wise"
   ]
+ },
+ {
+  "id": "wg:workplace-feedback",
+  "title": "Workplace feedback",
+  "aliases": [
+   "giving and receiving feedback at work",
+   "performance feedback",
+   "constructive criticism at work",
+   "critical feedback"
+  ],
+  "type": "Context",
+  "domain": "wisdom-at-work",
+  "level": "introductory",
+  "evidenceStatus": "mixed",
+  "file": "articles/wisdom-at-work/workplace-feedback.md",
+  "created": "2026-12-02",
+  "summary": "The recurring workplace situation of telling someone how their work is landing, or hearing how yours is, where the judgment lies in whether to say it, how and when to say it so it helps rather than wounds, and how to take criticism in without either swallowing it whole or brushing it off.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "wg:professional-work"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:honesty"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:courage"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:frank-speech"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:right-speech"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:speaking-up-at-work"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:giving-advice"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:seeking-counsel"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:mentorship"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:developmental-network"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:leading-others"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:perspective-taking"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:intellectual-humility"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:solomons-paradox"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:after-action-review"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:flattery"
+   },
+   {
+    "predicate": "wgo:demonstratedBy",
+    "object": "wg:feedback-intervention-meta-analysis",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "wgo:explainedBy",
+    "object": "wg:feedback-intervention-theory",
+    "source": "s1",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "wgo:demonstratedBy",
+    "object": "wg:wise-feedback-study",
+    "source": "s2",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "wgo:demonstratedBy",
+    "object": "wg:feedback-seeking-meta-analysis",
+    "source": "s3",
+    "confidence": "high"
+   },
+   {
+    "predicate": "wgo:studiedIn",
+    "object": "wg:organizational-behavior",
+    "source": "s3",
+    "confidence": "high"
+   },
+   {
+    "predicate": "wgo:demonstratedBy",
+    "object": "wg:underestimating-desire-for-feedback-study",
+    "source": "s4",
+    "confidence": "medium"
+   }
+  ],
+  "selfCheck": [
+   "Am I staying quiet because the feedback isn't worth giving, or because giving it feels awkward for me?",
+   "Does what I'm about to say point at the work and what to do next, or at the person?",
+   "Is this the right time and place for them to hear it, and would I want it said this way to me?",
+   "When I'm on the receiving end, am I rejecting the message because of who said it or how it stung, before I've understood what they saw?"
+  ],
+  "steps": [],
+  "example": {
+   "situation": "A team lead reviews a capable new analyst's first client report and finds the analysis sound but the conclusions buried on page nine.",
+   "before": "Say nothing now and mention it at the annual review, or forward it with 'this needs a lot of work' and rewrite it herself.",
+   "after": "Meet one to one that week, point to the specific page and what a client would miss, say she holds the team to a high bar and is confident the analyst can meet it, and offer an example of a strong summary.",
+   "why": "Specific, timely, private feedback that pairs a high standard with real confidence keeps attention on the task, not the person, and gives her the means to improve."
+  },
+  "source_urls": [
+   "https://albany.edu/faculty/ts460/pad634/Files/2361-KlugerDeNisiFeedbackcapHighlighted.pdf",
+   "https://sparq.stanford.edu/sites/g/files/sbiybj19021/files/media/file/yeager_et_al._2014_-_breaking_the_cycle_of_mistrust.pdf",
+   "https://core.ac.uk/download/155249979.pdf",
+   "https://www.apa.org/news/press/releases/2022/03/constructive-criticism",
+   "https://www.pon.harvard.edu/daily/conflict-resolution/learning-from-feedback-without-losing-your-mind",
+   "https://cts.perseids.org/read/greekLit/tlg0007/tlg070/perseus-eng3/32-33"
+  ]
  }
 ]

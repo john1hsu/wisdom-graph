@@ -135,7 +135,7 @@ _Which wisdom claims and popular advice are contested, mixed or failed to replic
 | `wg:emotional-suppression` | mixed | `wg:suppression-paradox-study` |
 | `wg:empathy` | mixed | `wg:empathy-and-its-discontents` |
 
-…and 76 more.
+…and 77 more.
 
 ## Ideas with no recorded origin (gap)
 
@@ -163,6 +163,7 @@ _Which written concepts have no introducedBy / introducedIn edge or rootedIn edg
 | `wg:wisdom-and-well-being` | wgo:Phenomenon |
 | `wg:wisdom-vs-intelligence` | wgo:Concept |
 | `wg:wisdom-vs-knowledge` | wgo:Concept |
+| `wg:workplace-feedback` | wgo:Context |
 
 ## Orphan articles (gap)
 

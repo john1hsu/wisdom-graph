@@ -2113,6 +2113,22 @@ Ask yourself:
 - Is my confidence coming from the facts of this case, or from my position and past success?
 - What will the people who watched me decide this learn about how to decide?
 
+### [Workplace feedback](../articles/wisdom-at-work/workplace-feedback.md) — Context
+
+*A team lead reviews a capable new analyst's first client report and finds the analysis sound but the conclusions buried on page nine.*
+
+| Before | After |
+|---|---|
+| Say nothing now and mention it at the annual review, or forward it with 'this needs a lot of work' and rewrite it herself. | Meet one to one that week, point to the specific page and what a client would miss, say she holds the team to a high bar and is confident the analyst can meet it, and offer an example of a strong summary. |
+
+**Why:** Specific, timely, private feedback that pairs a high standard with real confidence keeps attention on the task, not the person, and gives her the means to improve.
+
+Ask yourself:
+- Am I staying quiet because the feedback isn't worth giving, or because giving it feels awkward for me?
+- Does what I'm about to say point at the work and what to do next, or at the person?
+- Is this the right time and place for them to hear it, and would I want it said this way to me?
+- When I'm on the receiving end, am I rejecting the message because of who said it or how it stung, before I've understood what they saw?
+
 ## wisdom-traditions
 
 ### [Bhagavad Gita](../articles/wisdom-traditions/bhagavad-gita.md) — Work

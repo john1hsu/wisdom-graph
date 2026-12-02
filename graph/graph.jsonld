@@ -21664,6 +21664,90 @@
    "wgo:sourceType": "academic"
   },
   {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/workplace-feedback/s1",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "dcterms:publisher": "Current Directions in Psychological Science, 7(3), 67–72 (Kluger & DeNisi, 1998), course copy hosted by the University at Albany",
+   "dcterms:title": "Feedback Interventions: Toward the Understanding of a Double-Edged Sword",
+   "schema:url": {
+    "@id": "https://albany.edu/faculty/ts460/pad634/Files/2361-KlugerDeNisiFeedbackcapHighlighted.pdf"
+   },
+   "wgo:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/workplace-feedback/s2",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "dcterms:publisher": "Journal of Experimental Psychology General, 143(2), 804–824 (Yeager, Purdie-Vaughns, Garcia et al., 2014; doi:10.1037/a0033906), Stanford SPARQ copy",
+   "dcterms:title": "Breaking the cycle of mistrust: Wise interventions to provide critical feedback across the racial divide",
+   "schema:url": {
+    "@id": "https://sparq.stanford.edu/sites/g/files/sbiybj19021/files/media/file/yeager_et_al._2014_-_breaking_the_cycle_of_mistrust.pdf"
+   },
+   "wgo:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/workplace-feedback/s3",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "dcterms:publisher": "Journal of Management, 41(1), 318–348 (Anseel, Beatty, Shen, Lievens & Sackett, 2015; doi:10.1177/0149206313484521), CORE open-access copy",
+   "dcterms:title": "How are we doing after 30 years? A meta-analytic review of the antecedents and outcomes of feedback-seeking behavior",
+   "schema:url": {
+    "@id": "https://core.ac.uk/download/155249979.pdf"
+   },
+   "wgo:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/workplace-feedback/s4",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "dcterms:publisher": "American Psychological Association, press release, 24 March 2022",
+   "dcterms:title": "People underestimate others' desire for constructive feedback (on Abi-Esber, Abel, Schroeder & Gino, Journal of Personality and Social Psychology, 2022)",
+   "schema:url": {
+    "@id": "https://www.apa.org/news/press/releases/2022/03/constructive-criticism"
+   },
+   "wgo:sourceType": "institutional"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/workplace-feedback/s5",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "dcterms:publisher": "Program on Negotiation, Harvard Law School (Katie Shonk, 1 July 2026)",
+   "dcterms:title": "Learning from Feedback Without Losing Your Mind (on a talk by Douglas Stone and Sheila Heen)",
+   "schema:url": {
+    "@id": "https://www.pon.harvard.edu/daily/conflict-resolution/learning-from-feedback-without-losing-your-mind"
+   },
+   "wgo:sourceType": "academic"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/workplace-feedback/s6",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "dcterms:publisher": "Harvard University Press (1927), via the Perseus Digital Library CTS reader (Perseids)",
+   "dcterms:title": "Plutarch, How to Tell a Flatterer from a Friend (Moralia), trans. Frank Cole Babbitt, Loeb Classical Library",
+   "schema:url": {
+    "@id": "https://cts.perseids.org/read/greekLit/tlg0007/tlg070/perseus-eng3/32-33"
+   },
+   "wgo:sourceType": "primary"
+  },
+  {
    "@id": "https://github.com/john1hsu/wisdom-graph/id/speaking-up-at-work/check/1",
    "@type": "wgo:SelfCheckQuestion",
    "rdfs:label": "Is my silence here a judgment about this issue, or a habit of assuming speaking up is never safe or worthwhile?",
@@ -22660,6 +22744,46 @@
    "wgo:before": "They have clearly sidelined me on purpose. I'll tell the team the plan is a mistake and refuse to hand anything over.",
    "wgo:situation": "Your team lead announces that a project you have run for a year will be merged into another group's work. You learn about it in the same meeting as everyone else.",
    "wgo:why": "The wiser response admits what it does not know, takes the other side's reasons seriously, allows that events can still turn several ways, and looks for an arrangement both sides can live with, which are the four elements researchers score."
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/workplace-feedback/check/1",
+   "@type": "wgo:SelfCheckQuestion",
+   "rdfs:label": "Am I staying quiet because the feedback isn't worth giving, or because giving it feels awkward for me?",
+   "wgo:questionFor": {
+    "@id": "wg:workplace-feedback"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/workplace-feedback/check/2",
+   "@type": "wgo:SelfCheckQuestion",
+   "rdfs:label": "Does what I'm about to say point at the work and what to do next, or at the person?",
+   "wgo:questionFor": {
+    "@id": "wg:workplace-feedback"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/workplace-feedback/check/3",
+   "@type": "wgo:SelfCheckQuestion",
+   "rdfs:label": "Is this the right time and place for them to hear it, and would I want it said this way to me?",
+   "wgo:questionFor": {
+    "@id": "wg:workplace-feedback"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/workplace-feedback/check/4",
+   "@type": "wgo:SelfCheckQuestion",
+   "rdfs:label": "When I'm on the receiving end, am I rejecting the message because of who said it or how it stung, before I've understood what they saw?",
+   "wgo:questionFor": {
+    "@id": "wg:workplace-feedback"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/workplace-feedback/example",
+   "@type": "wgo:Rewrite",
+   "wgo:after": "Meet one to one that week, point to the specific page and what a client would miss, say she holds the team to a high bar and is confident the analyst can meet it, and offer an example of a strong summary.",
+   "wgo:before": "Say nothing now and mention it at the annual review, or forward it with 'this needs a lot of work' and rewrite it herself.",
+   "wgo:situation": "A team lead reviews a capable new analyst's first client report and finds the analysis sound but the conclusions buried on page nine.",
+   "wgo:why": "Specific, timely, private feedback that pairs a high standard with real confidence keeps attention on the task, not the person, and gives her the means to improve."
   },
   {
    "@id": "wg:acceptance",
@@ -40096,6 +40220,123 @@
    },
    "wgo:studiedIn": {
     "@id": "wg:psychology-of-wisdom"
+   }
+  },
+  {
+   "@id": "wg:workplace-feedback",
+   "@type": "wgo:Context",
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/workplace-feedback/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/workplace-feedback/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/workplace-feedback/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/workplace-feedback/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/workplace-feedback/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/workplace-feedback/s6"
+    }
+   ],
+   "rdfs:label": "Workplace feedback",
+   "skos:altLabel": [
+    "constructive criticism at work",
+    "critical feedback",
+    "giving and receiving feedback at work",
+    "performance feedback"
+   ],
+   "skos:broader": {
+    "@id": "wg:professional-work"
+   },
+   "skos:definition": "The recurring workplace situation of telling someone how their work is landing, or hearing how yours is, where the judgment lies in whether to say it, how and when to say it so it helps rather than wounds, and how to take criticism in without either swallowing it whole or brushing it off.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/wisdom-graph/id/scheme/wisdom-at-work"
+   },
+   "skos:prefLabel": "Workplace feedback",
+   "skos:related": [
+    {
+     "@id": "wg:after-action-review"
+    },
+    {
+     "@id": "wg:courage"
+    },
+    {
+     "@id": "wg:developmental-network"
+    },
+    {
+     "@id": "wg:flattery"
+    },
+    {
+     "@id": "wg:frank-speech"
+    },
+    {
+     "@id": "wg:giving-advice"
+    },
+    {
+     "@id": "wg:honesty"
+    },
+    {
+     "@id": "wg:intellectual-humility"
+    },
+    {
+     "@id": "wg:leading-others"
+    },
+    {
+     "@id": "wg:mentorship"
+    },
+    {
+     "@id": "wg:perspective-taking"
+    },
+    {
+     "@id": "wg:right-speech"
+    },
+    {
+     "@id": "wg:seeking-counsel"
+    },
+    {
+     "@id": "wg:solomons-paradox"
+    },
+    {
+     "@id": "wg:speaking-up-at-work"
+    }
+   ],
+   "wgo:demonstratedBy": [
+    {
+     "@id": "wg:feedback-intervention-meta-analysis"
+    },
+    {
+     "@id": "wg:feedback-seeking-meta-analysis"
+    },
+    {
+     "@id": "wg:underestimating-desire-for-feedback-study"
+    },
+    {
+     "@id": "wg:wise-feedback-study"
+    }
+   ],
+   "wgo:domain": "wisdom-at-work",
+   "wgo:evidenceStatus": "mixed",
+   "wgo:example": {
+    "@id": "https://github.com/john1hsu/wisdom-graph/id/workplace-feedback/example"
+   },
+   "wgo:explainedBy": {
+    "@id": "wg:feedback-intervention-theory"
+   },
+   "wgo:file": "articles/wisdom-at-work/workplace-feedback.md",
+   "wgo:level": "introductory",
+   "wgo:studiedIn": {
+    "@id": "wg:organizational-behavior"
    }
   }
  ]
