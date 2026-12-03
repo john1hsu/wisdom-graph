@@ -25,7 +25,7 @@ Pairs of written nodes that share many neighbours but are not yet connected (Ada
 | 3.06 | `wg:wisdom-in-professions` | `wg:workplace-feedback` | `wg:after-action-review`, `wg:courage`, `wg:developmental-network`, `wg:leading-others`, `wg:mentorship` |
 | 2.99 | `wg:linda-hill` | `wg:speaking-up-at-work` | `wg:honesty`, `wg:humble-leadership`, `wg:leading-others`, `wg:organizational-behavior`, `wg:psychological-safety-in-work-teams-study` |
 | 2.97 | `wg:deliberation` | `wg:regret` | `wg:big-decisions-opting-converting-drifting`, `wg:decision-theory`, `wg:knowing-when-to-quit`, `wg:major-life-decision`, `wg:reversible-and-irreversible-decisions` |
-| 2.96 | `wg:honesty` | `wg:seeking-counsel` | `wg:frank-speech`, `wg:friendship`, `wg:intellectual-humility`, `wg:know-thyself`, `wg:linda-hill` |
+| 2.95 | `wg:honesty` | `wg:seeking-counsel` | `wg:frank-speech`, `wg:friendship`, `wg:intellectual-humility`, `wg:know-thyself`, `wg:linda-hill` |
 | 2.95 | `wg:rumination` | `wg:stoicism` | `wg:adversity`, `wg:anger`, `wg:de-ira`, `wg:emotional-suppression`, `wg:equanimity` |
-| 2.92 | `wg:seeking-counsel` | `wg:self-reflection` | `wg:after-action-review`, `wg:developmental-network`, `wg:emulating-moral-exemplars`, `wg:know-thyself`, `wg:learning-from-experience` |
+| 2.91 | `wg:seeking-counsel` | `wg:self-reflection` | `wg:after-action-review`, `wg:developmental-network`, `wg:emulating-moral-exemplars`, `wg:know-thyself`, `wg:learning-from-experience` |
 | 2.88 | `wg:seeking-counsel` | `wg:three-dimensional-wisdom-model` | `wg:berlin-wisdom-paradigm`, `wg:implicit-theories-of-wisdom`, `wg:leading-others`, `wg:paul-baltes`, `wg:self-knowledge` |

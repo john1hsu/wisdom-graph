@@ -2009,6 +2009,38 @@
    "schema:text": "Choose a single intention for tomorrow and, every week or so, look back over your notes for patterns that keep recurring."
   },
   {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/experience-machine/check/1",
+   "@type": "wgo:SelfCheckQuestion",
+   "rdfs:label": "If I could keep the feeling of this success without the success itself, would I take the deal, and what does my answer say I value?",
+   "wgo:questionFor": {
+    "@id": "wg:experience-machine"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/experience-machine/check/2",
+   "@type": "wgo:SelfCheckQuestion",
+   "rdfs:label": "Am I choosing a pleasant picture of my work, my relationships or myself over finding out how things actually stand?",
+   "wgo:questionFor": {
+    "@id": "wg:experience-machine"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/experience-machine/check/3",
+   "@type": "wgo:SelfCheckQuestion",
+   "rdfs:label": "Is my reluctance to change this situation about what is better, or only about leaving what I am used to?",
+   "wgo:questionFor": {
+    "@id": "wg:experience-machine"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/experience-machine/example",
+   "@type": "wgo:Rewrite",
+   "wgo:after": "The good feeling matters to me, but so does whether the book is actually good. I'll show it to my friends and to one candid reader, and decide what to change once I know where it really stands.",
+   "wgo:before": "I'll only show it to the friends who love everything I write. I'd rather keep feeling good about it.",
+   "wgo:situation": "Someone has finished the draft of a first novel and is deciding whom to ask for feedback.",
+   "wgo:why": "The experience machine separates how things feel from how they are; most people find, when they ask the question honestly, that they care about the second as well, so comfort bought by avoiding reality is a poor bargain."
+  },
+  {
    "@id": "https://github.com/john1hsu/wisdom-graph/id/failure/check/1",
    "@type": "wgo:SelfCheckQuestion",
    "rdfs:label": "Have I actually read and understood the feedback, or have I looked away from it?",
@@ -10894,6 +10926,62 @@
    "dcterms:title": "Building positive resources: Effects of positive events and positive reflection on work stress and health",
    "schema:url": {
     "@id": "https://digitalcommons.usf.edu/psy_facpub/1911"
+   },
+   "wgo:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s1",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "Internet Encyclopedia of Philosophy",
+   "dcterms:title": "The Experience Machine",
+   "schema:url": {
+    "@id": "https://iep.utm.edu/experience-machine/"
+   },
+   "wgo:sourceType": "scholarly-encyclopedia"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s2",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "Stanford Encyclopedia of Philosophy",
+   "dcterms:title": "Well-Being (Crisp; substantive revision 13 January 2026)",
+   "schema:url": {
+    "@id": "https://plato.stanford.edu/entries/well-being/"
+   },
+   "wgo:sourceType": "scholarly-encyclopedia"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s3",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "Philosophical Psychology, 23(1), 43–57 (De Brigard, 2010; Duke University faculty publications record)",
+   "dcterms:title": "If you like it, does it matter if it's real?",
+   "schema:url": {
+    "@id": "https://fds.duke.edu/db/aas/Philosophy/faculty/brigard/publications/305554"
+   },
+   "wgo:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s4",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "Philosophical Psychology, 31(2), 278–298 (Hindriks & Douven, 2018; bibliographic record with abstract)",
+   "dcterms:title": "Nozick's experience machine: An empirical study",
+   "schema:url": {
+    "@id": "https://stafforini.com/works/hindriks-2018-nozick-experience-machine/"
    },
    "wgo:sourceType": "peer-reviewed"
   },
@@ -27871,6 +27959,85 @@
    ],
    "wgo:supportedBy": {
     "@id": "wg:three-good-things-study"
+   }
+  },
+  {
+   "@id": "wg:experience-machine",
+   "@type": "wgo:Concept",
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s4"
+    }
+   ],
+   "rdfs:label": "Experience machine",
+   "skos:altLabel": [
+    "EMTE",
+    "Nozick's experience machine",
+    "experience machine thought experiment",
+    "the experience machine argument"
+   ],
+   "skos:broader": {
+    "@id": "wg:well-being"
+   },
+   "skos:definition": "Robert Nozick's thought experiment asking whether you would plug into a machine that gives you any experiences you want, indistinguishable from real life, for the rest of your life; most people say no, which is taken as evidence that a good life needs more than good feelings, though studies of the intuition suggest it is shaped by status quo bias and framing.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/wisdom-graph/id/scheme/meaning-and-the-good-life"
+   },
+   "skos:prefLabel": "Experience machine",
+   "skos:related": [
+    {
+     "@id": "wg:epicureanism"
+    },
+    {
+     "@id": "wg:happiness"
+    },
+    {
+     "@id": "wg:hedonic-adaptation"
+    },
+    {
+     "@id": "wg:hedonic-and-eudaimonic-well-being"
+    },
+    {
+     "@id": "wg:meaning-in-life"
+    },
+    {
+     "@id": "wg:self-deception"
+    }
+   ],
+   "wgo:challengedBy": {
+    "@id": "wg:experience-machine-status-quo-bias-study"
+   },
+   "wgo:contrastsWith": {
+    "@id": "wg:ethical-hedonism"
+   },
+   "wgo:domain": "meaning-and-the-good-life",
+   "wgo:evidenceStatus": "contested",
+   "wgo:example": {
+    "@id": "https://github.com/john1hsu/wisdom-graph/id/experience-machine/example"
+   },
+   "wgo:file": "articles/meaning-and-the-good-life/experience-machine.md",
+   "wgo:introducedBy": {
+    "@id": "wg:robert-nozick"
+   },
+   "wgo:introducedIn": {
+    "@id": "wg:anarchy-state-and-utopia"
+   },
+   "wgo:level": "introductory",
+   "wgo:supportedBy": {
+    "@id": "wg:experience-machine-empirical-study"
    }
   },
   {

@@ -1136,6 +1136,21 @@ Ask yourself:
 - Have I confused being content with giving up on something that genuinely needs fixing?
 - When I last got what I wanted, how long did the satisfaction actually last?
 
+### [Experience machine](../articles/meaning-and-the-good-life/experience-machine.md) — Concept
+
+*Someone has finished the draft of a first novel and is deciding whom to ask for feedback.*
+
+| Before | After |
+|---|---|
+| I'll only show it to the friends who love everything I write. I'd rather keep feeling good about it. | The good feeling matters to me, but so does whether the book is actually good. I'll show it to my friends and to one candid reader, and decide what to change once I know where it really stands. |
+
+**Why:** The experience machine separates how things feel from how they are; most people find, when they ask the question honestly, that they care about the second as well, so comfort bought by avoiding reality is a poor bargain.
+
+Ask yourself:
+- If I could keep the feeling of this success without the success itself, would I take the deal, and what does my answer say I value?
+- Am I choosing a pleasant picture of my work, my relationships or myself over finding out how things actually stand?
+- Is my reluctance to change this situation about what is better, or only about leaving what I am used to?
+
 ### [Gratitude](../articles/meaning-and-the-good-life/gratitude.md) — Virtue
 
 *A teammate quietly stayed late to fix a broken data feed so your quarterly report could go out on time.*

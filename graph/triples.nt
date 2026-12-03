@@ -2739,6 +2739,51 @@
 <https://github.com/john1hsu/wisdom-graph/id/evening-review> <https://github.com/john1hsu/wisdom-graph/ontology#rootedIn> <https://github.com/john1hsu/wisdom-graph/id/pythagoreanism> .
 <https://github.com/john1hsu/wisdom-graph/id/evening-review> <https://github.com/john1hsu/wisdom-graph/ontology#rootedIn> <https://github.com/john1hsu/wisdom-graph/id/stoicism> .
 <https://github.com/john1hsu/wisdom-graph/id/evening-review> <https://github.com/john1hsu/wisdom-graph/ontology#supportedBy> <https://github.com/john1hsu/wisdom-graph/id/three-good-things-study> .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#SelfCheckQuestion> .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "If I could keep the feeling of this success without the success itself, would I take the deal, and what does my answer say I value?" .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine/check/1> <https://github.com/john1hsu/wisdom-graph/ontology#questionFor> <https://github.com/john1hsu/wisdom-graph/id/experience-machine> .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#SelfCheckQuestion> .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine/check/2> <http://www.w3.org/2000/01/rdf-schema#label> "Am I choosing a pleasant picture of my work, my relationships or myself over finding out how things actually stand?" .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine/check/2> <https://github.com/john1hsu/wisdom-graph/ontology#questionFor> <https://github.com/john1hsu/wisdom-graph/id/experience-machine> .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#SelfCheckQuestion> .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine/check/3> <http://www.w3.org/2000/01/rdf-schema#label> "Is my reluctance to change this situation about what is better, or only about leaving what I am used to?" .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine/check/3> <https://github.com/john1hsu/wisdom-graph/ontology#questionFor> <https://github.com/john1hsu/wisdom-graph/id/experience-machine> .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine/example> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Rewrite> .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine/example> <https://github.com/john1hsu/wisdom-graph/ontology#after> "The good feeling matters to me, but so does whether the book is actually good. I'll show it to my friends and to one candid reader, and decide what to change once I know where it really stands." .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine/example> <https://github.com/john1hsu/wisdom-graph/ontology#before> "I'll only show it to the friends who love everything I write. I'd rather keep feeling good about it." .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine/example> <https://github.com/john1hsu/wisdom-graph/ontology#situation> "Someone has finished the draft of a first novel and is deciding whom to ask for feedback." .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine/example> <https://github.com/john1hsu/wisdom-graph/ontology#why> "The experience machine separates how things feel from how they are; most people find, when they ask the question honestly, that they care about the second as well, so comfort bought by avoiding reality is a poor bargain." .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine> <http://purl.org/dc/terms/created> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Concept> .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine> <http://www.w3.org/2000/01/rdf-schema#label> "Experience machine" .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine> <http://www.w3.org/2004/02/skos/core#altLabel> "EMTE" .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine> <http://www.w3.org/2004/02/skos/core#altLabel> "Nozick's experience machine" .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine> <http://www.w3.org/2004/02/skos/core#altLabel> "experience machine thought experiment" .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine> <http://www.w3.org/2004/02/skos/core#altLabel> "the experience machine argument" .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/wisdom-graph/id/well-being> .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine> <http://www.w3.org/2004/02/skos/core#definition> "Robert Nozick's thought experiment asking whether you would plug into a machine that gives you any experiences you want, indistinguishable from real life, for the rest of your life; most people say no, which is taken as evidence that a good life needs more than good feelings, though studies of the intuition suggest it is shaped by status quo bias and framing." .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/wisdom-graph/id/scheme/meaning-and-the-good-life> .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine> <http://www.w3.org/2004/02/skos/core#prefLabel> "Experience machine" .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/epicureanism> .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/happiness> .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/hedonic-adaptation> .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/hedonic-and-eudaimonic-well-being> .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/meaning-in-life> .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/self-deception> .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s1> .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s2> .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s3> .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s4> .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine> <https://github.com/john1hsu/wisdom-graph/ontology#challengedBy> <https://github.com/john1hsu/wisdom-graph/id/experience-machine-status-quo-bias-study> .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine> <https://github.com/john1hsu/wisdom-graph/ontology#contrastsWith> <https://github.com/john1hsu/wisdom-graph/id/ethical-hedonism> .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine> <https://github.com/john1hsu/wisdom-graph/ontology#domain> "meaning-and-the-good-life" .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine> <https://github.com/john1hsu/wisdom-graph/ontology#evidenceStatus> "contested" .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine> <https://github.com/john1hsu/wisdom-graph/ontology#example> <https://github.com/john1hsu/wisdom-graph/id/experience-machine/example> .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine> <https://github.com/john1hsu/wisdom-graph/ontology#file> "articles/meaning-and-the-good-life/experience-machine.md" .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine> <https://github.com/john1hsu/wisdom-graph/ontology#introducedBy> <https://github.com/john1hsu/wisdom-graph/id/robert-nozick> .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine> <https://github.com/john1hsu/wisdom-graph/ontology#introducedIn> <https://github.com/john1hsu/wisdom-graph/id/anarchy-state-and-utopia> .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine> <https://github.com/john1hsu/wisdom-graph/ontology#level> "introductory" .
+<https://github.com/john1hsu/wisdom-graph/id/experience-machine> <https://github.com/john1hsu/wisdom-graph/ontology#supportedBy> <https://github.com/john1hsu/wisdom-graph/id/experience-machine-empirical-study> .
 <https://github.com/john1hsu/wisdom-graph/id/failure/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#SelfCheckQuestion> .
 <https://github.com/john1hsu/wisdom-graph/id/failure/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "Have I actually read and understood the feedback, or have I looked away from it?" .
 <https://github.com/john1hsu/wisdom-graph/id/failure/check/1> <https://github.com/john1hsu/wisdom-graph/ontology#questionFor> <https://github.com/john1hsu/wisdom-graph/id/failure> .
@@ -10124,6 +10169,30 @@
 <https://github.com/john1hsu/wisdom-graph/id/source/evening-review/s9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
 <https://github.com/john1hsu/wisdom-graph/id/source/evening-review/s9> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "peer-reviewed" .
 <https://github.com/john1hsu/wisdom-graph/id/source/evening-review/s9> <https://schema.org/url> <https://digitalcommons.usf.edu/psy_facpub/1911> .
+<https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s1> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s1> <http://purl.org/dc/terms/publisher> "Internet Encyclopedia of Philosophy" .
+<https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s1> <http://purl.org/dc/terms/title> "The Experience Machine" .
+<https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+<https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s1> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "scholarly-encyclopedia" .
+<https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s1> <https://schema.org/url> <https://iep.utm.edu/experience-machine/> .
+<https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s2> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s2> <http://purl.org/dc/terms/publisher> "Stanford Encyclopedia of Philosophy" .
+<https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s2> <http://purl.org/dc/terms/title> "Well-Being (Crisp; substantive revision 13 January 2026)" .
+<https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+<https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s2> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "scholarly-encyclopedia" .
+<https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s2> <https://schema.org/url> <https://plato.stanford.edu/entries/well-being/> .
+<https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s3> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s3> <http://purl.org/dc/terms/publisher> "Philosophical Psychology, 23(1), 43–57 (De Brigard, 2010; Duke University faculty publications record)" .
+<https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s3> <http://purl.org/dc/terms/title> "If you like it, does it matter if it's real?" .
+<https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+<https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s3> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s3> <https://schema.org/url> <https://fds.duke.edu/db/aas/Philosophy/faculty/brigard/publications/305554> .
+<https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s4> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s4> <http://purl.org/dc/terms/publisher> "Philosophical Psychology, 31(2), 278–298 (Hindriks & Douven, 2018; bibliographic record with abstract)" .
+<https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s4> <http://purl.org/dc/terms/title> "Nozick's experience machine: An empirical study" .
+<https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+<https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s4> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s4> <https://schema.org/url> <https://stafforini.com/works/hindriks-2018-nozick-experience-machine/> .
 <https://github.com/john1hsu/wisdom-graph/id/source/failure/s1> <http://purl.org/dc/terms/date> "2026-11-18"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/wisdom-graph/id/source/failure/s1> <http://purl.org/dc/terms/publisher> "Psychological Science (Eskreis-Winkler & Fishbach, 2019; doi:10.1177/0956797619881133), Association for Psychological Science" .
 <https://github.com/john1hsu/wisdom-graph/id/source/failure/s1> <http://purl.org/dc/terms/title> "Not Learning From Failure—the Greatest Failure of All" .

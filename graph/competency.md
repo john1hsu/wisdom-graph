@@ -105,6 +105,7 @@ _Which wisdom claims and popular advice are contested, mixed or failed to replic
 | node | status | challenger |
 |---|---|---|
 | `wg:awe` | contested | `wg:awe-induction-replication-series-study` |
+| `wg:experience-machine` | contested | `wg:experience-machine-status-quo-bias-study` |
 | `wg:hedonic-and-eudaimonic-well-being` | contested | `wg:different-types-of-well-being-study` |
 | `wg:hedonic-and-eudaimonic-well-being` | contested | `wg:reconsidering-happiness-critique` |
 | `wg:ikigai` | contested | `wg:ikigai-outcome-wide-study` |
@@ -133,9 +134,8 @@ _Which wisdom claims and popular advice are contested, mixed or failed to replic
 | `wg:deliberation` | mixed | `wg:thinking-too-much-study` |
 | `wg:developmental-network` | mixed |  |
 | `wg:emotional-suppression` | mixed | `wg:suppression-paradox-study` |
-| `wg:empathy` | mixed | `wg:empathy-and-its-discontents` |
 
-…and 77 more.
+…and 78 more.
 
 ## Ideas with no recorded origin (gap)
 

@@ -5839,6 +5839,101 @@
   ]
  },
  {
+  "id": "wg:experience-machine",
+  "title": "Experience machine",
+  "aliases": [
+   "Nozick's experience machine",
+   "experience machine thought experiment",
+   "EMTE",
+   "the experience machine argument"
+  ],
+  "type": "Concept",
+  "domain": "meaning-and-the-good-life",
+  "level": "introductory",
+  "evidenceStatus": "contested",
+  "file": "articles/meaning-and-the-good-life/experience-machine.md",
+  "created": "2026-12-03",
+  "summary": "Robert Nozick's thought experiment asking whether you would plug into a machine that gives you any experiences you want, indistinguishable from real life, for the rest of your life; most people say no, which is taken as evidence that a good life needs more than good feelings, though studies of the intuition suggest it is shaped by status quo bias and framing.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "wg:well-being"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:hedonic-and-eudaimonic-well-being"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:meaning-in-life"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:hedonic-adaptation"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:epicureanism"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:self-deception"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:happiness"
+   },
+   {
+    "predicate": "wgo:introducedBy",
+    "object": "wg:robert-nozick",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "wgo:introducedIn",
+    "object": "wg:anarchy-state-and-utopia",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "wgo:contrastsWith",
+    "object": "wg:ethical-hedonism",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "wgo:supportedBy",
+    "object": "wg:experience-machine-empirical-study",
+    "source": "s4",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "wgo:challengedBy",
+    "object": "wg:experience-machine-status-quo-bias-study",
+    "source": "s3",
+    "confidence": "high"
+   }
+  ],
+  "selfCheck": [
+   "If I could keep the feeling of this success without the success itself, would I take the deal, and what does my answer say I value?",
+   "Am I choosing a pleasant picture of my work, my relationships or myself over finding out how things actually stand?",
+   "Is my reluctance to change this situation about what is better, or only about leaving what I am used to?"
+  ],
+  "steps": [],
+  "example": {
+   "situation": "Someone has finished the draft of a first novel and is deciding whom to ask for feedback.",
+   "before": "I'll only show it to the friends who love everything I write. I'd rather keep feeling good about it.",
+   "after": "The good feeling matters to me, but so does whether the book is actually good. I'll show it to my friends and to one candid reader, and decide what to change once I know where it really stands.",
+   "why": "The experience machine separates how things feel from how they are; most people find, when they ask the question honestly, that they care about the second as well, so comfort bought by avoiding reality is a poor bargain."
+  },
+  "source_urls": [
+   "https://iep.utm.edu/experience-machine/",
+   "https://plato.stanford.edu/entries/well-being/",
+   "https://fds.duke.edu/db/aas/Philosophy/faculty/brigard/publications/305554",
+   "https://stafforini.com/works/hindriks-2018-nozick-experience-machine/"
+  ]
+ },
+ {
   "id": "wg:failure",
   "title": "Failure",
   "aliases": [
