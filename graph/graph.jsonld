@@ -9292,6 +9292,104 @@
    "wgo:sourceType": "primary"
   },
   {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/daniel-gilbert/s1",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "Department of Psychology, Harvard University",
+   "dcterms:title": "Daniel Gilbert — faculty profile",
+   "schema:url": {
+    "@id": "https://psychology.fas.harvard.edu/people/Daniel-Gilbert"
+   },
+   "wgo:sourceType": "academic"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/daniel-gilbert/s2",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "Harvard University, Faculty of Arts and Sciences (Gilbert's research website)",
+   "dcterms:title": "Daniel Gilbert: Scientific papers and chapters (by topic)",
+   "schema:url": {
+    "@id": "https://dtg.sites.fas.harvard.edu/"
+   },
+   "wgo:sourceType": "academic"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/daniel-gilbert/s3",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "Science, 339(6115), 96–98 (Quoidbach, Gilbert & Wilson, 2013), author copy hosted by the MIDUS study, University of Wisconsin–Madison",
+   "dcterms:title": "The end of history illusion",
+   "schema:url": {
+    "@id": "https://midus.wisc.edu/wp-content/uploads/2024/04/1256.pdf"
+   },
+   "wgo:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/daniel-gilbert/s4",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "Current Directions in Psychological Science, 14(3), 131–134 (Wilson & Gilbert, 2005), copy hosted by UCLA",
+   "dcterms:title": "Affective forecasting: Knowing what to want",
+   "schema:url": {
+    "@id": "https://sites.lifesci.ucla.edu/psych-sanlab/wp-content/uploads/sites/31/2016/03/Wilson-Gilbert-2005-CDPsychSci.pdf"
+   },
+   "wgo:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/daniel-gilbert/s5",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "Journal of Personality and Social Psychology, 75(3), 617–638 (1998), PubMed record",
+   "dcterms:title": "Immune neglect: A source of durability bias in affective forecasting",
+   "schema:url": {
+    "@id": "https://pubmed.ncbi.nlm.nih.gov/9781405/"
+   },
+   "wgo:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/daniel-gilbert/s6",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "Science, 323(5921), 1617–1619 (Gilbert, Killingsworth, Eyre & Wilson, 2009), Harvard DASH repository",
+   "dcterms:title": "The surprising power of neighborly advice",
+   "schema:url": {
+    "@id": "https://dash.harvard.edu/server/api/core/bitstreams/7312037c-63f2-6bd4-e053-0100007fdf3b/content"
+   },
+   "wgo:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/daniel-gilbert/s7",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "Journal of Personality and Social Psychology, 103(4), 584–605 (Levine, Lench, Kaplan & Safer, 2012), eScholarship, University of California",
+   "dcterms:title": "Accuracy and artifact: Reexamining the intensity bias in affective forecasting",
+   "schema:url": {
+    "@id": "https://escholarship.org/uc/item/1cq347f8"
+   },
+   "wgo:sourceType": "peer-reviewed"
+  },
+  {
    "@id": "https://github.com/john1hsu/wisdom-graph/id/source/daoism/s1",
    "@type": "wgo:Source",
    "dcterms:date": {
@@ -26067,6 +26165,104 @@
    "wgo:studiedIn": {
     "@id": "wg:positive-psychology"
    }
+  },
+  {
+   "@id": "wg:daniel-gilbert",
+   "@type": "wgo:Person",
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/daniel-gilbert/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/daniel-gilbert/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/daniel-gilbert/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/daniel-gilbert/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/daniel-gilbert/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/daniel-gilbert/s6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/daniel-gilbert/s7"
+    }
+   ],
+   "rdfs:label": "Daniel Gilbert",
+   "skos:altLabel": [
+    "Dan Gilbert (psychologist)",
+    "Daniel T. Gilbert",
+    "Daniel Todd Gilbert"
+   ],
+   "skos:broader": {
+    "@id": "wg:social-psychologists"
+   },
+   "skos:definition": "American social psychologist, Edgar Pierce Professor of Psychology at Harvard, whose research on affective forecasting (how well people predict their own future feelings) gave psychology the impact bias, immune neglect and, with Jordi Quoidbach and Timothy Wilson, the end-of-history illusion; author of Stumbling on Happiness.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/wisdom-graph/id/scheme/thinkers-and-works"
+   },
+   "skos:prefLabel": "Daniel Gilbert",
+   "skos:related": [
+    {
+     "@id": "wg:decisions-under-uncertainty"
+    },
+    {
+     "@id": "wg:end-of-history-illusion"
+    },
+    {
+     "@id": "wg:end-of-history-illusion-study"
+    },
+    {
+     "@id": "wg:happiness"
+    },
+    {
+     "@id": "wg:hedonic-adaptation"
+    },
+    {
+     "@id": "wg:major-life-decision"
+    },
+    {
+     "@id": "wg:neighborly-advice-study"
+    },
+    {
+     "@id": "wg:reversible-and-irreversible-decisions"
+    },
+    {
+     "@id": "wg:seeking-counsel"
+    },
+    {
+     "@id": "wg:timothy-wilson"
+    }
+   ],
+   "wgo:authored": {
+    "@id": "wg:stumbling-on-happiness"
+   },
+   "wgo:domain": "thinkers-and-works",
+   "wgo:evidenceStatus": "historical",
+   "wgo:file": "articles/thinkers-and-works/daniel-gilbert.md",
+   "wgo:introduced": [
+    {
+     "@id": "wg:affective-forecasting"
+    },
+    {
+     "@id": "wg:end-of-history-illusion"
+    },
+    {
+     "@id": "wg:impact-bias"
+    },
+    {
+     "@id": "wg:psychological-immune-system"
+    }
+   ],
+   "wgo:level": "introductory"
   },
   {
    "@id": "wg:daoism",
