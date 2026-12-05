@@ -12575,6 +12575,114 @@
   ]
  },
  {
+  "id": "wg:organizational-behavior",
+  "title": "Organizational behavior",
+  "aliases": [
+   "organisational behaviour",
+   "organizational behaviour",
+   "OB",
+   "micro-organizational behavior"
+  ],
+  "type": "Field",
+  "domain": "wisdom-at-work",
+  "level": "introductory",
+  "evidenceStatus": "mixed",
+  "file": "articles/wisdom-at-work/organizational-behavior.md",
+  "created": "2026-12-05",
+  "summary": "The applied discipline that studies how individuals and groups act, think and feel in organizations, drawing on psychology, sociology and anthropology; its findings can make judgment at work wiser, but only when they are read with care, since practitioners often misjudge them and the field's own evidence has credibility problems.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "wg:social-sciences"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:wisdom-in-professions"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:leading-others"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:speaking-up-at-work"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:workplace-feedback"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:wise-leadership"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:humble-leadership"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:intellectual-humility"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:linda-hill"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:amy-wrzesniewski"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:evidence-based-management"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:positive-psychology"
+   },
+   {
+    "predicate": "wgo:influencedBy",
+    "object": "wg:psychology",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "wgo:influencedBy",
+    "object": "wg:sociology",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "wgo:supportedBy",
+    "object": "wg:psychological-safety-in-work-teams-study",
+    "source": "s5",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "wgo:challengedBy",
+    "object": "wg:hawthorne-illumination-reanalysis-study",
+    "source": "s3",
+    "confidence": "high"
+   },
+   {
+    "predicate": "wgo:challengedBy",
+    "object": "wg:questionable-research-practices-review",
+    "source": "s6",
+    "confidence": "high"
+   }
+  ],
+  "selfCheck": [],
+  "steps": [],
+  "example": null,
+  "source_urls": [
+   "https://openstax.org/books/organizational-behavior/pages/1-4-a-model-of-organizational-behavior-and-management",
+   "https://cebma.org/assets/Uploads/Pfeffer-Sutton-Evidence-Based-Management.pdf",
+   "https://www.nber.org/papers/w15016",
+   "https://iro.uiowa.edu/esploro/outputs/journalArticle/HR-professionals-beliefs-about-effective-human/9983557549702771",
+   "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Group_Performance/Edmondson%20Psychological%20safety.pdf",
+   "https://link.springer.com/doi/10.1007/s10869-016-9456-7"
+  ]
+ },
+ {
   "id": "wg:patience",
   "title": "Patience",
   "aliases": [

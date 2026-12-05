@@ -135,7 +135,7 @@ _Which wisdom claims and popular advice are contested, mixed or failed to replic
 | `wg:developmental-network` | mixed |  |
 | `wg:emotional-suppression` | mixed | `wg:suppression-paradox-study` |
 
-…and 78 more.
+…and 80 more.
 
 ## Ideas with no recorded origin (gap)
 
@@ -147,6 +147,7 @@ _Which written concepts have no introducedBy / introducedIn edge or rootedIn edg
 | `wg:friendship` | wgo:Context |
 | `wg:judaism` | wgo:Tradition |
 | `wg:moral-awareness` | wgo:Skill |
+| `wg:organizational-behavior` | wgo:Field |
 | `wg:regret` | wgo:Phenomenon |
 | `wg:resilience` | wgo:Phenomenon |
 | `wg:reversible-and-irreversible-decisions` | wgo:Principle |

@@ -6104,6 +6104,43 @@
 <https://github.com/john1hsu/wisdom-graph/id/on-old-age> <https://github.com/john1hsu/wisdom-graph/ontology#influencedBy> <https://github.com/john1hsu/wisdom-graph/id/plato> .
 <https://github.com/john1hsu/wisdom-graph/id/on-old-age> <https://github.com/john1hsu/wisdom-graph/ontology#introduces> <https://github.com/john1hsu/wisdom-graph/id/ageing> .
 <https://github.com/john1hsu/wisdom-graph/id/on-old-age> <https://github.com/john1hsu/wisdom-graph/ontology#level> "introductory" .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <http://purl.org/dc/terms/created> "2026-12-05"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Field> .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <http://www.w3.org/2000/01/rdf-schema#label> "Organizational behavior" .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <http://www.w3.org/2004/02/skos/core#altLabel> "OB" .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <http://www.w3.org/2004/02/skos/core#altLabel> "micro-organizational behavior" .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <http://www.w3.org/2004/02/skos/core#altLabel> "organisational behaviour" .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <http://www.w3.org/2004/02/skos/core#altLabel> "organizational behaviour" .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/wisdom-graph/id/social-sciences> .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <http://www.w3.org/2004/02/skos/core#definition> "The applied discipline that studies how individuals and groups act, think and feel in organizations, drawing on psychology, sociology and anthropology; its findings can make judgment at work wiser, but only when they are read with care, since practitioners often misjudge them and the field's own evidence has credibility problems." .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/wisdom-graph/id/scheme/wisdom-at-work> .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <http://www.w3.org/2004/02/skos/core#prefLabel> "Organizational behavior" .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/amy-wrzesniewski> .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/evidence-based-management> .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/humble-leadership> .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/intellectual-humility> .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/leading-others> .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/linda-hill> .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/positive-psychology> .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/speaking-up-at-work> .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/wisdom-in-professions> .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/wise-leadership> .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/workplace-feedback> .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s1> .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s2> .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s3> .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s4> .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s5> .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s6> .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <https://github.com/john1hsu/wisdom-graph/ontology#challengedBy> <https://github.com/john1hsu/wisdom-graph/id/hawthorne-illumination-reanalysis-study> .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <https://github.com/john1hsu/wisdom-graph/ontology#challengedBy> <https://github.com/john1hsu/wisdom-graph/id/questionable-research-practices-review> .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <https://github.com/john1hsu/wisdom-graph/ontology#domain> "wisdom-at-work" .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <https://github.com/john1hsu/wisdom-graph/ontology#evidenceStatus> "mixed" .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <https://github.com/john1hsu/wisdom-graph/ontology#file> "articles/wisdom-at-work/organizational-behavior.md" .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <https://github.com/john1hsu/wisdom-graph/ontology#influencedBy> <https://github.com/john1hsu/wisdom-graph/id/psychology> .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <https://github.com/john1hsu/wisdom-graph/ontology#influencedBy> <https://github.com/john1hsu/wisdom-graph/id/sociology> .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <https://github.com/john1hsu/wisdom-graph/ontology#level> "introductory" .
+<https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> <https://github.com/john1hsu/wisdom-graph/ontology#supportedBy> <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> .
 <https://github.com/john1hsu/wisdom-graph/id/patience/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#SelfCheckQuestion> .
 <https://github.com/john1hsu/wisdom-graph/id/patience/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "Is my frustration telling me something needs fixing, or only that things are slower than I want?" .
 <https://github.com/john1hsu/wisdom-graph/id/patience/check/1> <https://github.com/john1hsu/wisdom-graph/ontology#questionFor> <https://github.com/john1hsu/wisdom-graph/id/patience> .
@@ -12383,6 +12420,42 @@
 <https://github.com/john1hsu/wisdom-graph/id/source/on-old-age/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
 <https://github.com/john1hsu/wisdom-graph/id/source/on-old-age/s5> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "peer-reviewed" .
 <https://github.com/john1hsu/wisdom-graph/id/source/on-old-age/s5> <https://schema.org/url> <https://discovery-pp.ucl.ac.uk/10047874/1/gny029.pdf> .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s1> <http://purl.org/dc/terms/date> "2026-12-05"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s1> <http://purl.org/dc/terms/publisher> "Organizational Behavior (J. Stewart Black, David S. Bright et al.), OpenStax, Rice University, 2019" .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s1> <http://purl.org/dc/terms/title> "1.4 A Model of Organizational Behavior and Management; Chapter 1 Key Terms" .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s1> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "textbook" .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s1> <https://schema.org/url> <https://openstax.org/books/organizational-behavior/pages/1-4-a-model-of-organizational-behavior-and-management> .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s2> <http://purl.org/dc/terms/date> "2026-12-05"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s2> <http://purl.org/dc/terms/publisher> "Harvard Business Review, January 2006 (Jeffrey Pfeffer & Robert I. Sutton), via the Center for Evidence-Based Management" .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s2> <http://purl.org/dc/terms/title> "Evidence-Based Management" .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s2> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "practitioner-journal" .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s2> <https://schema.org/url> <https://cebma.org/assets/Uploads/Pfeffer-Sutton-Evidence-Based-Management.pdf> .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s3> <http://purl.org/dc/terms/date> "2026-12-05"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s3> <http://purl.org/dc/terms/publisher> "NBER Working Paper 15016 (Steven D. Levitt & John A. List, 2009; doi:10.3386/w15016); published in American Economic Journal Applied Economics 3(1), 224–238, 2011" .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s3> <http://purl.org/dc/terms/title> "Was there really a Hawthorne effect at the Hawthorne plant? An analysis of the original illumination experiments" .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s3> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s3> <https://schema.org/url> <https://www.nber.org/papers/w15016> .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s4> <http://purl.org/dc/terms/date> "2026-12-05"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s4> <http://purl.org/dc/terms/publisher> "Human Resource Management, 41(2), 149 ff. (Sara L. Rynes, Amy E. Colbert & Kenneth G. Brown, 2002; doi:10.1002/hrm.10029), University of Iowa Research Online" .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s4> <http://purl.org/dc/terms/title> "HR professionals' beliefs about effective human resource practices: Correspondence between research and practice" .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s4> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s4> <https://schema.org/url> <https://iro.uiowa.edu/esploro/outputs/journalArticle/HR-professionals-beliefs-about-effective-human/9983557549702771> .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s5> <http://purl.org/dc/terms/date> "2026-12-05"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s5> <http://purl.org/dc/terms/publisher> "Administrative Science Quarterly, 44(2), 350–383 (Amy Edmondson, 1999; doi:10.2307/2666999), MIT course reading" .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s5> <http://purl.org/dc/terms/title> "Psychological safety and learning behavior in work teams" .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s5> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s5> <https://schema.org/url> <https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Group_Performance/Edmondson%20Psychological%20safety.pdf> .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s6> <http://purl.org/dc/terms/date> "2026-12-05"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s6> <http://purl.org/dc/terms/publisher> "Journal of Business and Psychology, 31(3), 323–338 (George C. Banks, Steven G. Rogelberg, Haley M. Woznyj, Ronald S. Landis, Deborah E. Rupp et al., 2016; doi:10.1007/s10869-016-9456-7)" .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s6> <http://purl.org/dc/terms/title> "Editorial: Evidence on questionable research practices: The good, the bad, and the ugly" .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s6> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s6> <https://schema.org/url> <https://link.springer.com/doi/10.1007/s10869-016-9456-7> .
 <https://github.com/john1hsu/wisdom-graph/id/source/patience/s1> <http://purl.org/dc/terms/date> "2026-11-27"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/wisdom-graph/id/source/patience/s1> <http://purl.org/dc/terms/publisher> "New Advent (online edition)" .
 <https://github.com/john1hsu/wisdom-graph/id/source/patience/s1> <http://purl.org/dc/terms/title> "Summa Theologiae II-II, Question 136: Of patience (Second and Revised Edition, 1920, trans. Fathers of the English Dominican Province)" .

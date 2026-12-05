@@ -16012,6 +16012,90 @@
    "wgo:sourceType": "peer-reviewed"
   },
   {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s1",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-05"
+   },
+   "dcterms:publisher": "Organizational Behavior (J. Stewart Black, David S. Bright et al.), OpenStax, Rice University, 2019",
+   "dcterms:title": "1.4 A Model of Organizational Behavior and Management; Chapter 1 Key Terms",
+   "schema:url": {
+    "@id": "https://openstax.org/books/organizational-behavior/pages/1-4-a-model-of-organizational-behavior-and-management"
+   },
+   "wgo:sourceType": "textbook"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s2",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-05"
+   },
+   "dcterms:publisher": "Harvard Business Review, January 2006 (Jeffrey Pfeffer & Robert I. Sutton), via the Center for Evidence-Based Management",
+   "dcterms:title": "Evidence-Based Management",
+   "schema:url": {
+    "@id": "https://cebma.org/assets/Uploads/Pfeffer-Sutton-Evidence-Based-Management.pdf"
+   },
+   "wgo:sourceType": "practitioner-journal"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s3",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-05"
+   },
+   "dcterms:publisher": "NBER Working Paper 15016 (Steven D. Levitt & John A. List, 2009; doi:10.3386/w15016); published in American Economic Journal Applied Economics 3(1), 224–238, 2011",
+   "dcterms:title": "Was there really a Hawthorne effect at the Hawthorne plant? An analysis of the original illumination experiments",
+   "schema:url": {
+    "@id": "https://www.nber.org/papers/w15016"
+   },
+   "wgo:sourceType": "primary"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s4",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-05"
+   },
+   "dcterms:publisher": "Human Resource Management, 41(2), 149 ff. (Sara L. Rynes, Amy E. Colbert & Kenneth G. Brown, 2002; doi:10.1002/hrm.10029), University of Iowa Research Online",
+   "dcterms:title": "HR professionals' beliefs about effective human resource practices: Correspondence between research and practice",
+   "schema:url": {
+    "@id": "https://iro.uiowa.edu/esploro/outputs/journalArticle/HR-professionals-beliefs-about-effective-human/9983557549702771"
+   },
+   "wgo:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s5",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-05"
+   },
+   "dcterms:publisher": "Administrative Science Quarterly, 44(2), 350–383 (Amy Edmondson, 1999; doi:10.2307/2666999), MIT course reading",
+   "dcterms:title": "Psychological safety and learning behavior in work teams",
+   "schema:url": {
+    "@id": "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Group_Performance/Edmondson%20Psychological%20safety.pdf"
+   },
+   "wgo:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s6",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-05"
+   },
+   "dcterms:publisher": "Journal of Business and Psychology, 31(3), 323–338 (George C. Banks, Steven G. Rogelberg, Haley M. Woznyj, Ronald S. Landis, Deborah E. Rupp et al., 2016; doi:10.1007/s10869-016-9456-7)",
+   "dcterms:title": "Editorial: Evidence on questionable research practices: The good, the bad, and the ugly",
+   "schema:url": {
+    "@id": "https://link.springer.com/doi/10.1007/s10869-016-9456-7"
+   },
+   "wgo:sourceType": "peer-reviewed"
+  },
+  {
    "@id": "https://github.com/john1hsu/wisdom-graph/id/source/patience/s1",
    "@type": "wgo:Source",
    "dcterms:date": {
@@ -33904,6 +33988,107 @@
     "@id": "wg:ageing"
    },
    "wgo:level": "introductory"
+  },
+  {
+   "@id": "wg:organizational-behavior",
+   "@type": "wgo:Field",
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-05"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s6"
+    }
+   ],
+   "rdfs:label": "Organizational behavior",
+   "skos:altLabel": [
+    "OB",
+    "micro-organizational behavior",
+    "organisational behaviour",
+    "organizational behaviour"
+   ],
+   "skos:broader": {
+    "@id": "wg:social-sciences"
+   },
+   "skos:definition": "The applied discipline that studies how individuals and groups act, think and feel in organizations, drawing on psychology, sociology and anthropology; its findings can make judgment at work wiser, but only when they are read with care, since practitioners often misjudge them and the field's own evidence has credibility problems.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/wisdom-graph/id/scheme/wisdom-at-work"
+   },
+   "skos:prefLabel": "Organizational behavior",
+   "skos:related": [
+    {
+     "@id": "wg:amy-wrzesniewski"
+    },
+    {
+     "@id": "wg:evidence-based-management"
+    },
+    {
+     "@id": "wg:humble-leadership"
+    },
+    {
+     "@id": "wg:intellectual-humility"
+    },
+    {
+     "@id": "wg:leading-others"
+    },
+    {
+     "@id": "wg:linda-hill"
+    },
+    {
+     "@id": "wg:positive-psychology"
+    },
+    {
+     "@id": "wg:speaking-up-at-work"
+    },
+    {
+     "@id": "wg:wisdom-in-professions"
+    },
+    {
+     "@id": "wg:wise-leadership"
+    },
+    {
+     "@id": "wg:workplace-feedback"
+    }
+   ],
+   "wgo:challengedBy": [
+    {
+     "@id": "wg:hawthorne-illumination-reanalysis-study"
+    },
+    {
+     "@id": "wg:questionable-research-practices-review"
+    }
+   ],
+   "wgo:domain": "wisdom-at-work",
+   "wgo:evidenceStatus": "mixed",
+   "wgo:file": "articles/wisdom-at-work/organizational-behavior.md",
+   "wgo:influencedBy": [
+    {
+     "@id": "wg:psychology"
+    },
+    {
+     "@id": "wg:sociology"
+    }
+   ],
+   "wgo:level": "introductory",
+   "wgo:supportedBy": {
+    "@id": "wg:psychological-safety-in-work-teams-study"
+   }
   },
   {
    "@id": "wg:patience",
