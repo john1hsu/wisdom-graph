@@ -15183,6 +15183,122 @@
   ]
  },
  {
+  "id": "wg:san-diego-wisdom-scale",
+  "title": "San Diego Wisdom Scale",
+  "aliases": [
+   "SD-WISE",
+   "SD-WISE-28",
+   "SD-WISE-7",
+   "Jeste-Thomas Wisdom Index",
+   "JTWI"
+  ],
+  "type": "Framework",
+  "domain": "science-of-wisdom",
+  "level": "intermediate",
+  "evidenceStatus": "mixed",
+  "file": "articles/science-of-wisdom/san-diego-wisdom-scale.md",
+  "created": "2026-12-06",
+  "summary": "A self-report questionnaire developed at the University of California San Diego that measures wisdom as a set of components drawn from published definitions and a neurobiological model: emotional regulation, self-reflection, pro-social behaviour, decisiveness, social advising, tolerance of divergent values and, in later versions, spirituality.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "wg:psychology-of-wisdom"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:three-dimensional-wisdom-model"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:berlin-wisdom-paradigm"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:wisdom-and-well-being"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:wisdom-and-age"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:self-reflection"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:seeking-counsel"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:compassion"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:resilience"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:emotion-regulation"
+   },
+   {
+    "predicate": "wgo:introducedBy",
+    "object": "wg:dilip-jeste",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "wgo:studiedIn",
+    "object": "wg:psychology-of-wisdom",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "wgo:alternativeTo",
+    "object": "wg:three-dimensional-wisdom-model",
+    "source": "s1",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "wgo:contrastsWith",
+    "object": "wg:berlin-wisdom-paradigm",
+    "source": "s4",
+    "confidence": "high"
+   },
+   {
+    "predicate": "wgo:supportedBy",
+    "object": "wg:loneliness-and-wisdom-across-the-lifespan-study",
+    "source": "s3",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "wgo:supportedBy",
+    "object": "wg:sd-wise-7-validation-study",
+    "source": "s2",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "wgo:challengedBy",
+    "object": "wg:measuring-wisdom-challenges-review",
+    "source": "s4",
+    "confidence": "medium"
+   }
+  ],
+  "selfCheck": [
+   "If I scored myself on calmness, openness to other views or helpfulness, would the people who know me best give me the same score?",
+   "Am I treating a high self-rating of wisdom as proof that I am judging this situation wisely?",
+   "Which one component, such as putting off a decision or avoiding reflection, most needs work in the choice in front of me?"
+  ],
+  "steps": [],
+  "example": null,
+  "source_urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5843500",
+   "https://escholarship.org/uc/item/7wt8616c",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6581650",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6178965",
+   "https://aging.ucsd.edu/research/sd-wise.html"
+  ]
+ },
+ {
   "id": "wg:satisficing",
   "title": "Satisficing",
   "aliases": [

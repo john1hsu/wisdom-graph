@@ -5484,6 +5484,30 @@
    "wgo:why": "Asking what happened and how to act, from a step back, turns the same worry into a plan, whereas asking why in a self-critical loop keeps the hurt fresh and leaves the problem untouched."
   },
   {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale/check/1",
+   "@type": "wgo:SelfCheckQuestion",
+   "rdfs:label": "If I scored myself on calmness, openness to other views or helpfulness, would the people who know me best give me the same score?",
+   "wgo:questionFor": {
+    "@id": "wg:san-diego-wisdom-scale"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale/check/2",
+   "@type": "wgo:SelfCheckQuestion",
+   "rdfs:label": "Am I treating a high self-rating of wisdom as proof that I am judging this situation wisely?",
+   "wgo:questionFor": {
+    "@id": "wg:san-diego-wisdom-scale"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale/check/3",
+   "@type": "wgo:SelfCheckQuestion",
+   "rdfs:label": "Which one component, such as putting off a decision or avoiding reflection, most needs work in the choice in front of me?",
+   "wgo:questionFor": {
+    "@id": "wg:san-diego-wisdom-scale"
+   }
+  },
+  {
    "@id": "https://github.com/john1hsu/wisdom-graph/id/satisficing/check/1",
    "@type": "wgo:SelfCheckQuestion",
    "rdfs:label": "Did I decide what \"good enough\" means before I started comparing, or am I letting each new option move the target?",
@@ -18040,6 +18064,76 @@
     "@id": "https://plato.stanford.edu/ENTRIES/confucius/"
    },
    "wgo:sourceType": "scholarly-encyclopedia"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s1",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "dcterms:publisher": "Journal of Psychiatric Research, 108, 40–47 (Thomas, Bangen, Palmer, Sirkin Martin, Avanzino, Depp, Glorioso, Daly & Jeste, 2019; doi:10.1016/j.jpsychires.2017.09.005), PubMed Central author manuscript",
+   "dcterms:title": "A new scale for assessing wisdom based on common domains and a neurobiological model: The San Diego Wisdom Scale (SD-WISE)",
+   "schema:url": {
+    "@id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5843500"
+   },
+   "wgo:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s2",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "dcterms:publisher": "International Psychogeriatrics, 34(7), 617–626 (Thomas, Palmer, Lee, Liu, Daly, Tu & Jeste, 2022; doi:10.1017/S1041610221002684), eScholarship, University of California",
+   "dcterms:title": "Abbreviated San Diego Wisdom Scale (SD-WISE-7) and Jeste-Thomas Wisdom Index (JTWI)",
+   "schema:url": {
+    "@id": "https://escholarship.org/uc/item/7wt8616c"
+   },
+   "wgo:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s3",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "dcterms:publisher": "International Psychogeriatrics (Lee, Depp, Palmer, Glorioso, Daly, Liu, Tu, Kim, Tarr, Yamada & Jeste; online December 2018; doi:10.1017/S1041610218002120), PubMed Central author manuscript",
+   "dcterms:title": "High prevalence and adverse health effects of loneliness in community-dwelling adults across the lifespan: role of wisdom as a protective factor",
+   "schema:url": {
+    "@id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6581650"
+   },
+   "wgo:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s4",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "dcterms:publisher": "The Journals of Gerontology, Series B, 73(8), 1393–1403 (Glück, 2018; doi:10.1093/geronb/gbx140), PubMed Central",
+   "dcterms:title": "Measuring wisdom: Existing approaches, continuing challenges, and new developments",
+   "schema:url": {
+    "@id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6178965"
+   },
+   "wgo:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s5",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "dcterms:publisher": "Sam and Rose Stein Institute for Research on Aging, University of California San Diego",
+   "dcterms:title": "SD-WISE",
+   "schema:url": {
+    "@id": "https://aging.ucsd.edu/research/sd-wise.html"
+   },
+   "wgo:sourceType": "academic"
   },
   {
    "@id": "https://github.com/john1hsu/wisdom-graph/id/source/satisficing/s1",
@@ -36295,6 +36389,103 @@
     },
     {
      "@id": "wg:stoicism"
+    }
+   ]
+  },
+  {
+   "@id": "wg:san-diego-wisdom-scale",
+   "@type": "wgo:Framework",
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s5"
+    }
+   ],
+   "rdfs:label": "San Diego Wisdom Scale",
+   "skos:altLabel": [
+    "JTWI",
+    "Jeste-Thomas Wisdom Index",
+    "SD-WISE",
+    "SD-WISE-28",
+    "SD-WISE-7"
+   ],
+   "skos:broader": {
+    "@id": "wg:psychology-of-wisdom"
+   },
+   "skos:definition": "A self-report questionnaire developed at the University of California San Diego that measures wisdom as a set of components drawn from published definitions and a neurobiological model: emotional regulation, self-reflection, pro-social behaviour, decisiveness, social advising, tolerance of divergent values and, in later versions, spirituality.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/wisdom-graph/id/scheme/science-of-wisdom"
+   },
+   "skos:prefLabel": "San Diego Wisdom Scale",
+   "skos:related": [
+    {
+     "@id": "wg:berlin-wisdom-paradigm"
+    },
+    {
+     "@id": "wg:compassion"
+    },
+    {
+     "@id": "wg:emotion-regulation"
+    },
+    {
+     "@id": "wg:resilience"
+    },
+    {
+     "@id": "wg:seeking-counsel"
+    },
+    {
+     "@id": "wg:self-reflection"
+    },
+    {
+     "@id": "wg:three-dimensional-wisdom-model"
+    },
+    {
+     "@id": "wg:wisdom-and-age"
+    },
+    {
+     "@id": "wg:wisdom-and-well-being"
+    }
+   ],
+   "wgo:alternativeTo": {
+    "@id": "wg:three-dimensional-wisdom-model"
+   },
+   "wgo:challengedBy": {
+    "@id": "wg:measuring-wisdom-challenges-review"
+   },
+   "wgo:contrastsWith": {
+    "@id": "wg:berlin-wisdom-paradigm"
+   },
+   "wgo:domain": "science-of-wisdom",
+   "wgo:evidenceStatus": "mixed",
+   "wgo:file": "articles/science-of-wisdom/san-diego-wisdom-scale.md",
+   "wgo:introducedBy": {
+    "@id": "wg:dilip-jeste"
+   },
+   "wgo:level": "intermediate",
+   "wgo:studiedIn": {
+    "@id": "wg:psychology-of-wisdom"
+   },
+   "wgo:supportedBy": [
+    {
+     "@id": "wg:loneliness-and-wisdom-across-the-lifespan-study"
+    },
+    {
+     "@id": "wg:sd-wise-7-validation-study"
     }
    ]
   },

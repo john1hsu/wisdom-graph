@@ -7267,6 +7267,52 @@
 <https://github.com/john1hsu/wisdom-graph/id/sage> <https://github.com/john1hsu/wisdom-graph/ontology#rootedIn> <https://github.com/john1hsu/wisdom-graph/id/confucianism> .
 <https://github.com/john1hsu/wisdom-graph/id/sage> <https://github.com/john1hsu/wisdom-graph/ontology#rootedIn> <https://github.com/john1hsu/wisdom-graph/id/daoism> .
 <https://github.com/john1hsu/wisdom-graph/id/sage> <https://github.com/john1hsu/wisdom-graph/ontology#rootedIn> <https://github.com/john1hsu/wisdom-graph/id/stoicism> .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#SelfCheckQuestion> .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "If I scored myself on calmness, openness to other views or helpfulness, would the people who know me best give me the same score?" .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale/check/1> <https://github.com/john1hsu/wisdom-graph/ontology#questionFor> <https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#SelfCheckQuestion> .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale/check/2> <http://www.w3.org/2000/01/rdf-schema#label> "Am I treating a high self-rating of wisdom as proof that I am judging this situation wisely?" .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale/check/2> <https://github.com/john1hsu/wisdom-graph/ontology#questionFor> <https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#SelfCheckQuestion> .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale/check/3> <http://www.w3.org/2000/01/rdf-schema#label> "Which one component, such as putting off a decision or avoiding reflection, most needs work in the choice in front of me?" .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale/check/3> <https://github.com/john1hsu/wisdom-graph/ontology#questionFor> <https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <http://purl.org/dc/terms/created> "2026-12-06"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Framework> .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <http://www.w3.org/2000/01/rdf-schema#label> "San Diego Wisdom Scale" .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <http://www.w3.org/2004/02/skos/core#altLabel> "JTWI" .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <http://www.w3.org/2004/02/skos/core#altLabel> "Jeste-Thomas Wisdom Index" .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <http://www.w3.org/2004/02/skos/core#altLabel> "SD-WISE" .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <http://www.w3.org/2004/02/skos/core#altLabel> "SD-WISE-28" .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <http://www.w3.org/2004/02/skos/core#altLabel> "SD-WISE-7" .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/wisdom-graph/id/psychology-of-wisdom> .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <http://www.w3.org/2004/02/skos/core#definition> "A self-report questionnaire developed at the University of California San Diego that measures wisdom as a set of components drawn from published definitions and a neurobiological model: emotional regulation, self-reflection, pro-social behaviour, decisiveness, social advising, tolerance of divergent values and, in later versions, spirituality." .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/wisdom-graph/id/scheme/science-of-wisdom> .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <http://www.w3.org/2004/02/skos/core#prefLabel> "San Diego Wisdom Scale" .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/berlin-wisdom-paradigm> .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/compassion> .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/emotion-regulation> .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/resilience> .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/seeking-counsel> .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/self-reflection> .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/three-dimensional-wisdom-model> .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/wisdom-and-age> .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/wisdom-and-well-being> .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s1> .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s2> .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s3> .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s4> .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s5> .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <https://github.com/john1hsu/wisdom-graph/ontology#alternativeTo> <https://github.com/john1hsu/wisdom-graph/id/three-dimensional-wisdom-model> .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <https://github.com/john1hsu/wisdom-graph/ontology#challengedBy> <https://github.com/john1hsu/wisdom-graph/id/measuring-wisdom-challenges-review> .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <https://github.com/john1hsu/wisdom-graph/ontology#contrastsWith> <https://github.com/john1hsu/wisdom-graph/id/berlin-wisdom-paradigm> .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <https://github.com/john1hsu/wisdom-graph/ontology#domain> "science-of-wisdom" .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <https://github.com/john1hsu/wisdom-graph/ontology#evidenceStatus> "mixed" .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <https://github.com/john1hsu/wisdom-graph/ontology#file> "articles/science-of-wisdom/san-diego-wisdom-scale.md" .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <https://github.com/john1hsu/wisdom-graph/ontology#introducedBy> <https://github.com/john1hsu/wisdom-graph/id/dilip-jeste> .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <https://github.com/john1hsu/wisdom-graph/ontology#level> "intermediate" .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <https://github.com/john1hsu/wisdom-graph/ontology#studiedIn> <https://github.com/john1hsu/wisdom-graph/id/psychology-of-wisdom> .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <https://github.com/john1hsu/wisdom-graph/ontology#supportedBy> <https://github.com/john1hsu/wisdom-graph/id/loneliness-and-wisdom-across-the-lifespan-study> .
+<https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> <https://github.com/john1hsu/wisdom-graph/ontology#supportedBy> <https://github.com/john1hsu/wisdom-graph/id/sd-wise-7-validation-study> .
 <https://github.com/john1hsu/wisdom-graph/id/satisficing/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#SelfCheckQuestion> .
 <https://github.com/john1hsu/wisdom-graph/id/satisficing/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "Did I decide what \"good enough\" means before I started comparing, or am I letting each new option move the target?" .
 <https://github.com/john1hsu/wisdom-graph/id/satisficing/check/1> <https://github.com/john1hsu/wisdom-graph/ontology#questionFor> <https://github.com/john1hsu/wisdom-graph/id/satisficing> .
@@ -13290,6 +13336,36 @@
 <https://github.com/john1hsu/wisdom-graph/id/source/sage/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
 <https://github.com/john1hsu/wisdom-graph/id/source/sage/s6> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "scholarly-encyclopedia" .
 <https://github.com/john1hsu/wisdom-graph/id/source/sage/s6> <https://schema.org/url> <https://plato.stanford.edu/ENTRIES/confucius/> .
+<https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s1> <http://purl.org/dc/terms/date> "2026-12-06"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s1> <http://purl.org/dc/terms/publisher> "Journal of Psychiatric Research, 108, 40–47 (Thomas, Bangen, Palmer, Sirkin Martin, Avanzino, Depp, Glorioso, Daly & Jeste, 2019; doi:10.1016/j.jpsychires.2017.09.005), PubMed Central author manuscript" .
+<https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s1> <http://purl.org/dc/terms/title> "A new scale for assessing wisdom based on common domains and a neurobiological model: The San Diego Wisdom Scale (SD-WISE)" .
+<https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+<https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s1> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s1> <https://schema.org/url> <https://pmc.ncbi.nlm.nih.gov/articles/PMC5843500> .
+<https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s2> <http://purl.org/dc/terms/date> "2026-12-06"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s2> <http://purl.org/dc/terms/publisher> "International Psychogeriatrics, 34(7), 617–626 (Thomas, Palmer, Lee, Liu, Daly, Tu & Jeste, 2022; doi:10.1017/S1041610221002684), eScholarship, University of California" .
+<https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s2> <http://purl.org/dc/terms/title> "Abbreviated San Diego Wisdom Scale (SD-WISE-7) and Jeste-Thomas Wisdom Index (JTWI)" .
+<https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+<https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s2> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s2> <https://schema.org/url> <https://escholarship.org/uc/item/7wt8616c> .
+<https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s3> <http://purl.org/dc/terms/date> "2026-12-06"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s3> <http://purl.org/dc/terms/publisher> "International Psychogeriatrics (Lee, Depp, Palmer, Glorioso, Daly, Liu, Tu, Kim, Tarr, Yamada & Jeste; online December 2018; doi:10.1017/S1041610218002120), PubMed Central author manuscript" .
+<https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s3> <http://purl.org/dc/terms/title> "High prevalence and adverse health effects of loneliness in community-dwelling adults across the lifespan: role of wisdom as a protective factor" .
+<https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+<https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s3> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s3> <https://schema.org/url> <https://pmc.ncbi.nlm.nih.gov/articles/PMC6581650> .
+<https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s4> <http://purl.org/dc/terms/date> "2026-12-06"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s4> <http://purl.org/dc/terms/publisher> "The Journals of Gerontology, Series B, 73(8), 1393–1403 (Glück, 2018; doi:10.1093/geronb/gbx140), PubMed Central" .
+<https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s4> <http://purl.org/dc/terms/title> "Measuring wisdom: Existing approaches, continuing challenges, and new developments" .
+<https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+<https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s4> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s4> <https://schema.org/url> <https://pmc.ncbi.nlm.nih.gov/articles/PMC6178965> .
+<https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s5> <http://purl.org/dc/terms/date> "2026-12-06"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s5> <http://purl.org/dc/terms/publisher> "Sam and Rose Stein Institute for Research on Aging, University of California San Diego" .
+<https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s5> <http://purl.org/dc/terms/title> "SD-WISE" .
+<https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+<https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s5> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/wisdom-graph/id/source/san-diego-wisdom-scale/s5> <https://schema.org/url> <https://aging.ucsd.edu/research/sd-wise.html> .
 <https://github.com/john1hsu/wisdom-graph/id/source/satisficing/s1> <http://purl.org/dc/terms/date> "2026-11-15"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/wisdom-graph/id/source/satisficing/s1> <http://purl.org/dc/terms/publisher> "Journal of Personality and Social Psychology, 83(5), 1178–1197 (Schwartz, Ward, Monterosso, Lyubomirsky, White & Lehman, 2002; copy hosted by Sonja Lyubomirsky)" .
 <https://github.com/john1hsu/wisdom-graph/id/source/satisficing/s1> <http://purl.org/dc/terms/title> "Maximizing versus satisficing: Happiness is a matter of choice" .

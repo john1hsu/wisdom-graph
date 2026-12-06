@@ -1324,6 +1324,13 @@ Ask yourself:
 - Is there a way forward that serves both my interests and theirs, rather than one at the other's expense?
 - Am I aiming at what is true and fair here, or only at winning the point?
 
+### [San Diego Wisdom Scale](../articles/science-of-wisdom/san-diego-wisdom-scale.md) — Framework
+
+Ask yourself:
+- If I scored myself on calmness, openness to other views or helpfulness, would the people who know me best give me the same score?
+- Am I treating a high self-rating of wisdom as proof that I am judging this situation wisely?
+- Which one component, such as putting off a decision or avoiding reflection, most needs work in the choice in front of me?
+
 ### [Solomon's paradox](../articles/science-of-wisdom/solomons-paradox.md) — Obstacle
 
 *You recently helped a teammate think calmly through a clash with another department. This week a peer quietly reassigns part of your own project without asking you.*
