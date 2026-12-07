@@ -694,6 +694,111 @@
   ]
  },
  {
+  "id": "wg:amy-edmondson",
+  "title": "Amy Edmondson",
+  "aliases": [
+   "Amy C. Edmondson",
+   "Amy Claire Edmondson",
+   "A. C. Edmondson"
+  ],
+  "type": "Person",
+  "domain": "thinkers-and-works",
+  "level": "introductory",
+  "evidenceStatus": "historical",
+  "file": "articles/thinkers-and-works/amy-edmondson.md",
+  "created": "2026-12-07",
+  "summary": "American organizational scholar, Novartis Professor of Leadership and Management at Harvard Business School, who introduced team psychological safety as a research construct and, in Right Kind of Wrong (2023), set out a widely used way of telling basic, complex and intelligent failures apart, so that people can prevent the first two and learn from the third.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "wg:management-scholars"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:failure"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:psychological-safety-in-work-teams-study"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:speaking-up-at-work"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:leading-others"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:organizational-behavior"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:learning-from-experience"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:after-action-review"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:humble-leadership"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:workplace-feedback"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:linda-hill"
+   },
+   {
+    "predicate": "wgo:introduced",
+    "object": "wg:psychological-safety",
+    "source": "s3",
+    "confidence": "high"
+   },
+   {
+    "predicate": "wgo:introduced",
+    "object": "wg:intelligent-failure",
+    "source": "s4",
+    "confidence": "high"
+   },
+   {
+    "predicate": "wgo:introduced",
+    "object": "wg:failure",
+    "source": "s5",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "wgo:authored",
+    "object": "wg:right-kind-of-wrong",
+    "source": "s5",
+    "confidence": "high"
+   },
+   {
+    "predicate": "wgo:authored",
+    "object": "wg:the-fearless-organization",
+    "source": "s2",
+    "confidence": "high"
+   }
+  ],
+  "selfCheck": [],
+  "steps": [],
+  "example": null,
+  "source_urls": [
+   "https://www.gsd.harvard.edu/person/amy-c-edmondson-ab-81-am-95-phd-96",
+   "https://learn.hms.harvard.edu/about/leadership-faculty/faculty/amy-c-edmondson-phd",
+   "https://psychiatry.ucsd.edu/research/programs-centers/instep/tools-resource/definitions/emergent-states/affective-emergent-states/psych-safety.html",
+   "https://www.library.hbs.edu/working-knowledge/failing-well-1-when-failure-is-intelligent",
+   "https://positiveorgs.bus.umich.edu/books/right-kind-of-wrong-the-science-of-failing-well/",
+   "https://mdsoar.org/handle/11603/4275",
+   "https://annualreviews.org/doi/abs/10.1146/annurev-orgpsych-120920-055217",
+   "https://www.amacad.org/person/amy-c-edmondson"
+  ]
+ },
+ {
   "id": "wg:amy-wrzesniewski",
   "title": "Amy Wrzesniewski",
   "aliases": [
