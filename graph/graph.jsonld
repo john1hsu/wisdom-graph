@@ -17072,6 +17072,48 @@
    "wgo:sourceType": "peer-reviewed"
   },
   {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/psychological-safety-in-work-teams-study/s1",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "dcterms:publisher": "Administrative Science Quarterly, 44(2), 350–383 (Edmondson, 1999; doi:10.2307/2666999); MIT course-reading copy",
+   "dcterms:title": "Psychological Safety and Learning Behavior in Work Teams",
+   "schema:url": {
+    "@id": "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Group_Performance/Edmondson%20Psychological%20safety.pdf"
+   },
+   "wgo:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/psychological-safety-in-work-teams-study/s2",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "dcterms:publisher": "Personnel Psychology, 70(1), 113–165 (Frazier, Fainshmidt, Klinger, Pezeshkan & Vracheva, 2017; doi:10.1111/peps.12183); CORE open-access copy",
+   "dcterms:title": "Psychological Safety: A Meta-Analytic Review and Extension",
+   "schema:url": {
+    "@id": "https://core.ac.uk/download/217291252.pdf"
+   },
+   "wgo:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/psychological-safety-in-work-teams-study/s3",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "dcterms:publisher": "Agency for Healthcare Research and Quality, PSNet classic-study summary of Edmondson (1996), Journal of Applied Behavioral Science, 32(1), 5–28",
+   "dcterms:title": "Learning from mistakes is easier said than done: group and organizational influences on the detection and correction of human error",
+   "schema:url": {
+    "@id": "https://psnet.ahrq.gov/issue/learning-mistakes-easier-said-done-group-and-organizational-influences-detection-and"
+   },
+   "wgo:sourceType": "government"
+  },
+  {
    "@id": "https://github.com/john1hsu/wisdom-graph/id/source/psychology-of-wisdom/s1",
    "@type": "wgo:Source",
    "dcterms:date": {
@@ -35428,6 +35470,92 @@
    "wgo:level": "introductory",
    "wgo:supportedBy": {
     "@id": "wg:dealing-with-feeling-meta-analysis"
+   }
+  },
+  {
+   "@id": "wg:psychological-safety-in-work-teams-study",
+   "@type": "wgo:Study",
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/psychological-safety-in-work-teams-study/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/psychological-safety-in-work-teams-study/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/psychological-safety-in-work-teams-study/s3"
+    }
+   ],
+   "rdfs:label": "Psychological safety in work teams study",
+   "skos:altLabel": [
+    "Edmondson 1999 team psychological safety study",
+    "Edmondson's 51-team study",
+    "Psychological Safety and Learning Behavior in Work Teams"
+   ],
+   "skos:broader": [
+    {
+     "@id": "wg:psychological-safety"
+    },
+    {
+     "@id": "wg:speaking-up-at-work"
+    }
+   ],
+   "skos:definition": "Amy Edmondson's 1999 mixed-methods study of 51 work teams in a US office-furniture manufacturer, which found that a shared belief that the team is safe for interpersonal risk taking went with more learning behaviour (asking for help, seeking feedback, discussing errors), and that learning behaviour in turn helped explain team performance.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/wisdom-graph/id/scheme/wisdom-at-work"
+   },
+   "skos:prefLabel": "Psychological safety in work teams study",
+   "skos:related": [
+    {
+     "@id": "wg:after-action-review"
+    },
+    {
+     "@id": "wg:failure"
+    },
+    {
+     "@id": "wg:humble-leadership"
+    },
+    {
+     "@id": "wg:intellectual-humility"
+    },
+    {
+     "@id": "wg:leading-others"
+    },
+    {
+     "@id": "wg:learning-from-experience"
+    },
+    {
+     "@id": "wg:linda-hill"
+    },
+    {
+     "@id": "wg:seeking-counsel"
+    },
+    {
+     "@id": "wg:wise-leadership"
+    },
+    {
+     "@id": "wg:workplace-feedback"
+    }
+   ],
+   "wgo:domain": "wisdom-at-work",
+   "wgo:evidenceStatus": "mixed",
+   "wgo:file": "articles/wisdom-at-work/psychological-safety-in-work-teams-study.md",
+   "wgo:influencedBy": {
+    "@id": "wg:learning-from-mistakes-nursing-units-study"
+   },
+   "wgo:introducedBy": {
+    "@id": "wg:amy-edmondson"
+   },
+   "wgo:level": "intermediate",
+   "wgo:studiedIn": {
+    "@id": "wg:organizational-behavior"
+   },
+   "wgo:supportedBy": {
+    "@id": "wg:psychological-safety-meta-analysis"
    }
   },
   {

@@ -135,7 +135,7 @@ _Which wisdom claims and popular advice are contested, mixed or failed to replic
 | `wg:developmental-network` | mixed |  |
 | `wg:emotional-suppression` | mixed | `wg:suppression-paradox-study` |
 
-…and 81 more.
+…and 82 more.
 
 ## Ideas with no recorded origin (gap)
 

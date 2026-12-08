@@ -1468,6 +1468,12 @@
 <https://github.com/john1hsu/wisdom-graph/id/organizational-behavior#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s4> .
 <https://github.com/john1hsu/wisdom-graph/id/organizational-behavior#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s5> .
 <https://github.com/john1hsu/wisdom-graph/id/organizational-behavior#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s6> .
+<https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study#graph> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
+<https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study#graph> <http://purl.org/dc/terms/subject> <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> .
+<https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study#graph> <http://purl.org/dc/terms/source> "https://github.com/john1hsu/wisdom-graph/blob/main/articles/wisdom-at-work/psychological-safety-in-work-teams-study.md" .
+<https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/psychological-safety-in-work-teams-study/s1> .
+<https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/psychological-safety-in-work-teams-study/s2> .
+<https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/psychological-safety-in-work-teams-study/s3> .
 <https://github.com/john1hsu/wisdom-graph/id/servant-leadership#graph> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
 <https://github.com/john1hsu/wisdom-graph/id/servant-leadership#graph> <http://purl.org/dc/terms/subject> <https://github.com/john1hsu/wisdom-graph/id/servant-leadership> .
 <https://github.com/john1hsu/wisdom-graph/id/servant-leadership#graph> <http://purl.org/dc/terms/source> "https://github.com/john1hsu/wisdom-graph/blob/main/articles/wisdom-at-work/servant-leadership.md" .
@@ -16861,6 +16867,59 @@
   <https://github.com/john1hsu/wisdom-graph/id/source/organizational-behavior/s6> <https://schema.org/url> <https://link.springer.com/doi/10.1007/s10869-016-9456-7> .
 }
 
+<https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study#graph> {
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://purl.org/dc/terms/created> "2026-12-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Study> .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://www.w3.org/2000/01/rdf-schema#label> "Psychological safety in work teams study" .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://www.w3.org/2004/02/skos/core#altLabel> "Edmondson 1999 team psychological safety study" .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://www.w3.org/2004/02/skos/core#altLabel> "Edmondson's 51-team study" .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://www.w3.org/2004/02/skos/core#altLabel> "Psychological Safety and Learning Behavior in Work Teams" .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/wisdom-graph/id/psychological-safety> .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/wisdom-graph/id/speaking-up-at-work> .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://www.w3.org/2004/02/skos/core#definition> "Amy Edmondson's 1999 mixed-methods study of 51 work teams in a US office-furniture manufacturer, which found that a shared belief that the team is safe for interpersonal risk taking went with more learning behaviour (asking for help, seeking feedback, discussing errors), and that learning behaviour in turn helped explain team performance." .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/wisdom-graph/id/scheme/wisdom-at-work> .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://www.w3.org/2004/02/skos/core#prefLabel> "Psychological safety in work teams study" .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/after-action-review> .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/failure> .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/humble-leadership> .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/intellectual-humility> .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/leading-others> .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/learning-from-experience> .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/linda-hill> .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/seeking-counsel> .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/wise-leadership> .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/workplace-feedback> .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/psychological-safety-in-work-teams-study/s1> .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/psychological-safety-in-work-teams-study/s2> .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/psychological-safety-in-work-teams-study/s3> .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <https://github.com/john1hsu/wisdom-graph/ontology#domain> "wisdom-at-work" .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <https://github.com/john1hsu/wisdom-graph/ontology#evidenceStatus> "mixed" .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <https://github.com/john1hsu/wisdom-graph/ontology#file> "articles/wisdom-at-work/psychological-safety-in-work-teams-study.md" .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <https://github.com/john1hsu/wisdom-graph/ontology#influencedBy> <https://github.com/john1hsu/wisdom-graph/id/learning-from-mistakes-nursing-units-study> .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <https://github.com/john1hsu/wisdom-graph/ontology#introducedBy> <https://github.com/john1hsu/wisdom-graph/id/amy-edmondson> .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <https://github.com/john1hsu/wisdom-graph/ontology#level> "intermediate" .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <https://github.com/john1hsu/wisdom-graph/ontology#studiedIn> <https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <https://github.com/john1hsu/wisdom-graph/ontology#supportedBy> <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-meta-analysis> .
+  <https://github.com/john1hsu/wisdom-graph/id/source/psychological-safety-in-work-teams-study/s1> <http://purl.org/dc/terms/date> "2026-12-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/wisdom-graph/id/source/psychological-safety-in-work-teams-study/s1> <http://purl.org/dc/terms/publisher> "Administrative Science Quarterly, 44(2), 350–383 (Edmondson, 1999; doi:10.2307/2666999); MIT course-reading copy" .
+  <https://github.com/john1hsu/wisdom-graph/id/source/psychological-safety-in-work-teams-study/s1> <http://purl.org/dc/terms/title> "Psychological Safety and Learning Behavior in Work Teams" .
+  <https://github.com/john1hsu/wisdom-graph/id/source/psychological-safety-in-work-teams-study/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+  <https://github.com/john1hsu/wisdom-graph/id/source/psychological-safety-in-work-teams-study/s1> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "peer-reviewed" .
+  <https://github.com/john1hsu/wisdom-graph/id/source/psychological-safety-in-work-teams-study/s1> <https://schema.org/url> <https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Group_Performance/Edmondson%20Psychological%20safety.pdf> .
+  <https://github.com/john1hsu/wisdom-graph/id/source/psychological-safety-in-work-teams-study/s2> <http://purl.org/dc/terms/date> "2026-12-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/wisdom-graph/id/source/psychological-safety-in-work-teams-study/s2> <http://purl.org/dc/terms/publisher> "Personnel Psychology, 70(1), 113–165 (Frazier, Fainshmidt, Klinger, Pezeshkan & Vracheva, 2017; doi:10.1111/peps.12183); CORE open-access copy" .
+  <https://github.com/john1hsu/wisdom-graph/id/source/psychological-safety-in-work-teams-study/s2> <http://purl.org/dc/terms/title> "Psychological Safety: A Meta-Analytic Review and Extension" .
+  <https://github.com/john1hsu/wisdom-graph/id/source/psychological-safety-in-work-teams-study/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+  <https://github.com/john1hsu/wisdom-graph/id/source/psychological-safety-in-work-teams-study/s2> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "peer-reviewed" .
+  <https://github.com/john1hsu/wisdom-graph/id/source/psychological-safety-in-work-teams-study/s2> <https://schema.org/url> <https://core.ac.uk/download/217291252.pdf> .
+  <https://github.com/john1hsu/wisdom-graph/id/source/psychological-safety-in-work-teams-study/s3> <http://purl.org/dc/terms/date> "2026-12-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/wisdom-graph/id/source/psychological-safety-in-work-teams-study/s3> <http://purl.org/dc/terms/publisher> "Agency for Healthcare Research and Quality, PSNet classic-study summary of Edmondson (1996), Journal of Applied Behavioral Science, 32(1), 5–28" .
+  <https://github.com/john1hsu/wisdom-graph/id/source/psychological-safety-in-work-teams-study/s3> <http://purl.org/dc/terms/title> "Learning from mistakes is easier said than done: group and organizational influences on the detection and correction of human error" .
+  <https://github.com/john1hsu/wisdom-graph/id/source/psychological-safety-in-work-teams-study/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+  <https://github.com/john1hsu/wisdom-graph/id/source/psychological-safety-in-work-teams-study/s3> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "government" .
+  <https://github.com/john1hsu/wisdom-graph/id/source/psychological-safety-in-work-teams-study/s3> <https://schema.org/url> <https://psnet.ahrq.gov/issue/learning-mistakes-easier-said-done-group-and-organizational-influences-detection-and> .
+}
+
 <https://github.com/john1hsu/wisdom-graph/id/servant-leadership#graph> {
   <https://github.com/john1hsu/wisdom-graph/id/servant-leadership/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#SelfCheckQuestion> .
   <https://github.com/john1hsu/wisdom-graph/id/servant-leadership/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "Are the people I lead growing - more capable, more independent - because of how I lead them?" .
@@ -18966,6 +19025,7 @@
   <https://github.com/john1hsu/wisdom-graph/id/after-action-review> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/leading-others> .
   <https://github.com/john1hsu/wisdom-graph/id/after-action-review> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/learning-from-experience> .
   <https://github.com/john1hsu/wisdom-graph/id/after-action-review> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/moral-case-deliberation> .
+  <https://github.com/john1hsu/wisdom-graph/id/after-action-review> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> .
   <https://github.com/john1hsu/wisdom-graph/id/after-action-review> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/s-l-a-marshall> .
   <https://github.com/john1hsu/wisdom-graph/id/after-action-review> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/wisdom-in-professions> .
   <https://github.com/john1hsu/wisdom-graph/id/after-action-review> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/workplace-feedback> .
@@ -19030,6 +19090,7 @@
   <https://github.com/john1hsu/wisdom-graph/id/amor-fati> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/stoic-reserve-clause> .
   <https://github.com/john1hsu/wisdom-graph/id/amy-edmondson> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Entity> .
   <https://github.com/john1hsu/wisdom-graph/id/amy-edmondson> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/wisdom-graph/id/management-scholars> .
+  <https://github.com/john1hsu/wisdom-graph/id/amy-edmondson> <https://github.com/john1hsu/wisdom-graph/ontology#introduced> <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> .
   <https://github.com/john1hsu/wisdom-graph/id/amy-wrzesniewski> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Entity> .
   <https://github.com/john1hsu/wisdom-graph/id/amy-wrzesniewski> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/wisdom-graph/id/management-scholars> .
   <https://github.com/john1hsu/wisdom-graph/id/analects> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/confucianism> .
@@ -20299,6 +20360,7 @@
   <https://github.com/john1hsu/wisdom-graph/id/failure> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/wisdom-graph/id/life-challenges> .
   <https://github.com/john1hsu/wisdom-graph/id/failure> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/adversity> .
   <https://github.com/john1hsu/wisdom-graph/id/failure> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/amy-edmondson> .
+  <https://github.com/john1hsu/wisdom-graph/id/failure> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> .
   <https://github.com/john1hsu/wisdom-graph/id/failure> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/stoic-reserve-clause> .
   <https://github.com/john1hsu/wisdom-graph/id/failure> <https://github.com/john1hsu/wisdom-graph/ontology#benefitsFrom> <https://github.com/john1hsu/wisdom-graph/id/stoic-reserve-clause> .
   <https://github.com/john1hsu/wisdom-graph/id/failure> <https://github.com/john1hsu/wisdom-graph/ontology#introducedBy> <https://github.com/john1hsu/wisdom-graph/id/amy-edmondson> .
@@ -20733,6 +20795,7 @@
   <https://github.com/john1hsu/wisdom-graph/id/humble-leadership> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/leading-others> .
   <https://github.com/john1hsu/wisdom-graph/id/humble-leadership> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/linda-hill> .
   <https://github.com/john1hsu/wisdom-graph/id/humble-leadership> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> .
+  <https://github.com/john1hsu/wisdom-graph/id/humble-leadership> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> .
   <https://github.com/john1hsu/wisdom-graph/id/humble-leadership> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/speaking-up-at-work> .
   <https://github.com/john1hsu/wisdom-graph/id/humble-leadership> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/stewardship> .
   <https://github.com/john1hsu/wisdom-graph/id/humble-leadership> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/wise-leadership> .
@@ -20925,6 +20988,7 @@
   <https://github.com/john1hsu/wisdom-graph/id/intellectual-humility> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> .
   <https://github.com/john1hsu/wisdom-graph/id/intellectual-humility> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/perspective-taking> .
   <https://github.com/john1hsu/wisdom-graph/id/intellectual-humility> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/philosophical-hermeneutics> .
+  <https://github.com/john1hsu/wisdom-graph/id/intellectual-humility> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> .
   <https://github.com/john1hsu/wisdom-graph/id/intellectual-humility> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/psychology-of-wisdom> .
   <https://github.com/john1hsu/wisdom-graph/id/intellectual-humility> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/robert-sternberg> .
   <https://github.com/john1hsu/wisdom-graph/id/intellectual-humility> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/s-l-a-marshall> .
@@ -21233,6 +21297,7 @@
   <https://github.com/john1hsu/wisdom-graph/id/leading-others> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/linda-hill> .
   <https://github.com/john1hsu/wisdom-graph/id/leading-others> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/mentorship> .
   <https://github.com/john1hsu/wisdom-graph/id/leading-others> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> .
+  <https://github.com/john1hsu/wisdom-graph/id/leading-others> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> .
   <https://github.com/john1hsu/wisdom-graph/id/leading-others> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/reversible-and-irreversible-decisions> .
   <https://github.com/john1hsu/wisdom-graph/id/leading-others> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/speaking-up-at-work> .
   <https://github.com/john1hsu/wisdom-graph/id/leading-others> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/wisdom-in-professions> .
@@ -21270,6 +21335,7 @@
   <https://github.com/john1hsu/wisdom-graph/id/learning-from-experience> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/lifespan-developmental-psychology> .
   <https://github.com/john1hsu/wisdom-graph/id/learning-from-experience> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/linda-hill> .
   <https://github.com/john1hsu/wisdom-graph/id/learning-from-experience> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/paul-baltes> .
+  <https://github.com/john1hsu/wisdom-graph/id/learning-from-experience> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> .
   <https://github.com/john1hsu/wisdom-graph/id/learning-from-experience> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/s-l-a-marshall> .
   <https://github.com/john1hsu/wisdom-graph/id/learning-from-experience> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/wisdom-and-age> .
   <https://github.com/john1hsu/wisdom-graph/id/learning-from-experience> <https://github.com/john1hsu/wisdom-graph/ontology#benefitsFrom> <https://github.com/john1hsu/wisdom-graph/id/after-action-review> .
@@ -21279,6 +21345,7 @@
   <https://github.com/john1hsu/wisdom-graph/id/learning-from-experience> <https://github.com/john1hsu/wisdom-graph/ontology#benefitsFrom> <https://github.com/john1hsu/wisdom-graph/id/reflective-journaling> .
   <https://github.com/john1hsu/wisdom-graph/id/learning-from-experience> <https://github.com/john1hsu/wisdom-graph/ontology#benefitsFrom> <https://github.com/john1hsu/wisdom-graph/id/self-reflection> .
   <https://github.com/john1hsu/wisdom-graph/id/learning-from-experience> <https://github.com/john1hsu/wisdom-graph/ontology#explains> <https://github.com/john1hsu/wisdom-graph/id/wisdom-and-age> .
+  <https://github.com/john1hsu/wisdom-graph/id/learning-from-mistakes-nursing-units-study> <https://github.com/john1hsu/wisdom-graph/ontology#influenced> <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> .
   <https://github.com/john1hsu/wisdom-graph/id/letter-to-menoeceus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Entity> .
   <https://github.com/john1hsu/wisdom-graph/id/letter-to-menoeceus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Work> .
   <https://github.com/john1hsu/wisdom-graph/id/letter-to-menoeceus> <https://github.com/john1hsu/wisdom-graph/ontology#introduces> <https://github.com/john1hsu/wisdom-graph/id/classification-of-desires> .
@@ -22105,6 +22172,7 @@
   <https://github.com/john1hsu/wisdom-graph/id/professional-work> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/wisdom-graph/id/wisdom-in-professions> .
   <https://github.com/john1hsu/wisdom-graph/id/professional-work> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/wisdom-graph/id/workplace-feedback> .
   <https://github.com/john1hsu/wisdom-graph/id/professional-work> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/wisdom-graph/id/leading-others> .
+  <https://github.com/john1hsu/wisdom-graph/id/professional-work> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> .
   <https://github.com/john1hsu/wisdom-graph/id/professional-work> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/wisdom-graph/id/speaking-up-at-work> .
   <https://github.com/john1hsu/wisdom-graph/id/professional-work> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/wisdom-graph/id/wisdom-in-professions> .
   <https://github.com/john1hsu/wisdom-graph/id/professional-work> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/wisdom-graph/id/workplace-feedback> .
@@ -22130,12 +22198,16 @@
   <https://github.com/john1hsu/wisdom-graph/id/psychological-immune-system> <https://github.com/john1hsu/wisdom-graph/ontology#explains> <https://github.com/john1hsu/wisdom-graph/id/reversible-and-irreversible-decisions> .
   <https://github.com/john1hsu/wisdom-graph/id/psychological-immune-system> <https://github.com/john1hsu/wisdom-graph/ontology#introducedBy> <https://github.com/john1hsu/wisdom-graph/id/daniel-gilbert> .
   <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Entity> .
-  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Study> .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/wisdom-graph/id/professional-work> .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/wisdom-graph/id/psychological-safety> .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/wisdom-graph/id/speaking-up-at-work> .
   <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/amy-edmondson> .
-  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/linda-hill> .
   <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/speaking-up-at-work> .
   <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <https://github.com/john1hsu/wisdom-graph/ontology#demonstrates> <https://github.com/john1hsu/wisdom-graph/id/leading-others> .
   <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> <https://github.com/john1hsu/wisdom-graph/ontology#supports> <https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-meta-analysis> <https://github.com/john1hsu/wisdom-graph/ontology#supports> <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> .
+  <https://github.com/john1hsu/wisdom-graph/id/psychological-safety> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> .
   <https://github.com/john1hsu/wisdom-graph/id/psychological-safety> <https://github.com/john1hsu/wisdom-graph/ontology#introducedBy> <https://github.com/john1hsu/wisdom-graph/id/amy-edmondson> .
   <https://github.com/john1hsu/wisdom-graph/id/psychology-of-wisdom> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Concept> .
   <https://github.com/john1hsu/wisdom-graph/id/psychology-of-wisdom> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Entity> .
@@ -22521,6 +22593,7 @@
   <https://github.com/john1hsu/wisdom-graph/id/seeking-counsel> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/paul-baltes> .
   <https://github.com/john1hsu/wisdom-graph/id/seeking-counsel> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/philosophical-hermeneutics> .
   <https://github.com/john1hsu/wisdom-graph/id/seeking-counsel> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/practical-wisdom> .
+  <https://github.com/john1hsu/wisdom-graph/id/seeking-counsel> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> .
   <https://github.com/john1hsu/wisdom-graph/id/seeking-counsel> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/san-diego-wisdom-scale> .
   <https://github.com/john1hsu/wisdom-graph/id/seeking-counsel> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/self-deception> .
   <https://github.com/john1hsu/wisdom-graph/id/seeking-counsel> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/seven-sages-of-greece> .
@@ -22947,6 +23020,8 @@
   <https://github.com/john1hsu/wisdom-graph/id/speaking-up-at-work> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Concept> .
   <https://github.com/john1hsu/wisdom-graph/id/speaking-up-at-work> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Entity> .
   <https://github.com/john1hsu/wisdom-graph/id/speaking-up-at-work> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/wisdom-graph/id/professional-work> .
+  <https://github.com/john1hsu/wisdom-graph/id/speaking-up-at-work> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> .
+  <https://github.com/john1hsu/wisdom-graph/id/speaking-up-at-work> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> .
   <https://github.com/john1hsu/wisdom-graph/id/speaking-up-at-work> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/amy-edmondson> .
   <https://github.com/john1hsu/wisdom-graph/id/speaking-up-at-work> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/ethical-fading> .
   <https://github.com/john1hsu/wisdom-graph/id/speaking-up-at-work> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/failure> .
@@ -23649,6 +23724,7 @@
   <https://github.com/john1hsu/wisdom-graph/id/wise-leadership> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/moral-awareness> .
   <https://github.com/john1hsu/wisdom-graph/id/wise-leadership> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> .
   <https://github.com/john1hsu/wisdom-graph/id/wise-leadership> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/practical-wisdom> .
+  <https://github.com/john1hsu/wisdom-graph/id/wise-leadership> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> .
   <https://github.com/john1hsu/wisdom-graph/id/wise-leadership> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/speaking-up-at-work> .
   <https://github.com/john1hsu/wisdom-graph/id/wise-leadership> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/wisdom-in-professions> .
   <https://github.com/john1hsu/wisdom-graph/id/wise-leadership> <https://github.com/john1hsu/wisdom-graph/ontology#requires> <https://github.com/john1hsu/wisdom-graph/id/perspective-taking> .
@@ -23710,6 +23786,7 @@
   <https://github.com/john1hsu/wisdom-graph/id/workplace-feedback> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/wisdom-graph/id/professional-work> .
   <https://github.com/john1hsu/wisdom-graph/id/workplace-feedback> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/amy-edmondson> .
   <https://github.com/john1hsu/wisdom-graph/id/workplace-feedback> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> .
+  <https://github.com/john1hsu/wisdom-graph/id/workplace-feedback> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> .
   <https://github.com/john1hsu/wisdom-graph/id/workplace-feedback> <https://github.com/john1hsu/wisdom-graph/ontology#benefitsFrom> <https://github.com/john1hsu/wisdom-graph/id/honesty> .
   <https://github.com/john1hsu/wisdom-graph/id/worldview-defense> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/ernest-becker> .
   <https://github.com/john1hsu/wisdom-graph/id/worldview-defense> <https://github.com/john1hsu/wisdom-graph/ontology#causedBy> <https://github.com/john1hsu/wisdom-graph/id/death-awareness> .
