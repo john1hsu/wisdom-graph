@@ -1029,6 +1029,15 @@
 <https://github.com/john1hsu/wisdom-graph/id/self-reflection#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/self-reflection/s6> .
 <https://github.com/john1hsu/wisdom-graph/id/self-reflection#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/self-reflection/s7> .
 <https://github.com/john1hsu/wisdom-graph/id/self-reflection#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/self-reflection/s8> .
+<https://github.com/john1hsu/wisdom-graph/id/values-clarification#graph> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
+<https://github.com/john1hsu/wisdom-graph/id/values-clarification#graph> <http://purl.org/dc/terms/subject> <https://github.com/john1hsu/wisdom-graph/id/values-clarification> .
+<https://github.com/john1hsu/wisdom-graph/id/values-clarification#graph> <http://purl.org/dc/terms/source> "https://github.com/john1hsu/wisdom-graph/blob/main/articles/self-knowledge/values-clarification.md" .
+<https://github.com/john1hsu/wisdom-graph/id/values-clarification#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s1> .
+<https://github.com/john1hsu/wisdom-graph/id/values-clarification#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s2> .
+<https://github.com/john1hsu/wisdom-graph/id/values-clarification#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s3> .
+<https://github.com/john1hsu/wisdom-graph/id/values-clarification#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s4> .
+<https://github.com/john1hsu/wisdom-graph/id/values-clarification#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s5> .
+<https://github.com/john1hsu/wisdom-graph/id/values-clarification#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s6> .
 <https://github.com/john1hsu/wisdom-graph/id/amy-edmondson#graph> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
 <https://github.com/john1hsu/wisdom-graph/id/amy-edmondson#graph> <http://purl.org/dc/terms/subject> <https://github.com/john1hsu/wisdom-graph/id/amy-edmondson> .
 <https://github.com/john1hsu/wisdom-graph/id/amy-edmondson#graph> <http://purl.org/dc/terms/source> "https://github.com/john1hsu/wisdom-graph/blob/main/articles/thinkers-and-works/amy-edmondson.md" .
@@ -12693,6 +12702,130 @@
   <https://github.com/john1hsu/wisdom-graph/id/source/self-reflection/s8> <https://schema.org/url> <https://archive.news.ufl.edu/articles/2003/06/uf-professor-self-reflection-more-critical-to-wisdom-than-knowledge.html> .
 }
 
+<https://github.com/john1hsu/wisdom-graph/id/values-clarification#graph> {
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s1> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s1> <http://purl.org/dc/terms/publisher> "Annual Review of Psychology (Cohen & Sherman, 2014)" .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s1> <http://purl.org/dc/terms/title> "The psychology of change: Self-affirmation and social psychological intervention" .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s1> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "peer-reviewed" .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s1> <https://schema.org/url> <https://annualreviews.org/doi/10.1146/annurev-psych-010213-115137> .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s2> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s2> <http://purl.org/dc/terms/publisher> "Journal of Educational Psychology (Hanselman, Rozek, Grigg & Borman, 2017), via PubMed Central" .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s2> <http://purl.org/dc/terms/title> "New evidence on self-affirmation effects and theorized sources of heterogeneity from large-scale replications" .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s2> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "peer-reviewed" .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s2> <https://schema.org/url> <https://pmc.ncbi.nlm.nih.gov/articles/PMC5403146> .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s3> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s3> <http://purl.org/dc/terms/publisher> "McGill Journal of Education (Ryan, 1989)" .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s3> <http://purl.org/dc/terms/title> "Incoherence and contradiction in the values clarification movement" .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s3> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "peer-reviewed" .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s3> <https://schema.org/url> <https://mje.mcgill.ca/article/view/7864> .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s4> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s4> <http://purl.org/dc/terms/publisher> "Journal of Contextual Behavioral Science (Chase et al., 2013), via the Association for Contextual Behavioral Science" .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s4> <http://purl.org/dc/terms/title> "Values are not just goals: Online ACT-based values training adds to goal setting in improving undergraduate college student performance" .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s4> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "peer-reviewed" .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s4> <https://schema.org/url> <https://contextualscience.org/publications/values_are_not_just_goals_online_actbased_values_t> .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s5> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s5> <http://purl.org/dc/terms/publisher> "Greater Good in Education, Greater Good Science Center, UC Berkeley" .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s5> <http://purl.org/dc/terms/title> "Affirming important values" .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s5> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "academic" .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s5> <https://schema.org/url> <https://ggie.berkeley.edu/practice/affirming-important-values/> .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s6> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s6> <http://purl.org/dc/terms/publisher> "Principal (Baer, 1982), reposted by Cornell University" .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s6> <http://purl.org/dc/terms/title> "Teaching values in the schools: Clarification or indoctrination?" .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s6> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "practitioner-journal" .
+  <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s6> <https://schema.org/url> <https://blogs.cornell.edu/envirobaer/publications/teaching-values-in-the-schools-clarification-or-indoctrination/> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#SelfCheckQuestion> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "Is this choice an expression of a value I have actually chosen, or of a \"should\" I absorbed without examining it?" .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/check/1> <https://github.com/john1hsu/wisdom-graph/ontology#questionFor> <https://github.com/john1hsu/wisdom-graph/id/values-clarification> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#SelfCheckQuestion> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/check/2> <http://www.w3.org/2000/01/rdf-schema#label> "If someone looked only at how I spent last week, which values would they say I hold?" .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/check/2> <https://github.com/john1hsu/wisdom-graph/ontology#questionFor> <https://github.com/john1hsu/wisdom-graph/id/values-clarification> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#SelfCheckQuestion> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/check/3> <http://www.w3.org/2000/01/rdf-schema#label> "Am I treating a preference as a value just because it is mine, without asking whether it is worth holding?" .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/check/3> <https://github.com/john1hsu/wisdom-graph/ontology#questionFor> <https://github.com/john1hsu/wisdom-graph/id/values-clarification> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/example> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Rewrite> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/example> <https://github.com/john1hsu/wisdom-graph/ontology#after> "My top values came out as craftsmanship and helping people grow. Managing serves the second and starves the first, so before I answer I'll ask whether a tech-lead path exists, and if I do manage, I'll protect some building time." .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/example> <https://github.com/john1hsu/wisdom-graph/ontology#before> "It's the next rung on the ladder and everyone expects me to say yes, so I'll take it." .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/example> <https://github.com/john1hsu/wisdom-graph/ontology#situation> "A software engineer is offered a promotion to team manager, with more pay but much less hands-on building." .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/example> <https://github.com/john1hsu/wisdom-graph/ontology#why> "Naming and ranking values turns a default choice into a deliberate trade-off, and shows which concrete terms would make either option fit." .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/HowToStep> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/1> <https://schema.org/position> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/1> <https://schema.org/text> "List ten to fifteen candidate values, phrased as ways you want to act (honesty, craftsmanship, being there for family, curiosity), not as outcomes you want to get." .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/HowToStep> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/2> <https://schema.org/position> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/2> <https://schema.org/text> "Rank them, then write one to three paragraphs on why your top value matters to you and a specific time it guided what you did." .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/HowToStep> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/3> <https://schema.org/position> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/3> <https://schema.org/text> "Test each top value for ownership by asking whether you would still hold it if no one you want to impress ever found out." .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/HowToStep> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/4> <https://schema.org/position> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/4> <https://schema.org/text> "Ask whether each value is worth holding, not just whether you like it, by imagining how it would look to someone you consider wise." .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/HowToStep> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/5> <https://schema.org/position> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/5> <https://schema.org/text> "Compare the last two weeks of your calendar and spending with your ranking, and write down the biggest gap." .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/HowToStep> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/6> <https://schema.org/position> "6"^^<http://www.w3.org/2001/XMLSchema#integer> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/6> <https://schema.org/text> "Turn one value into one concrete action or goal for the coming week, and schedule it." .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/HowToStep> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/7> <https://schema.org/position> "7"^^<http://www.w3.org/2001/XMLSchema#integer> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/7> <https://schema.org/text> "Reread your paragraph before a hard decision or after stinging feedback, and redo the whole exercise at major transitions." .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/HowTo> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto> <https://schema.org/name> "Values clarification" .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto> <https://schema.org/step> <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/1> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto> <https://schema.org/step> <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/2> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto> <https://schema.org/step> <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/3> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto> <https://schema.org/step> <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/4> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto> <https://schema.org/step> <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/5> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto> <https://schema.org/step> <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/6> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto> <https://schema.org/step> <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/7> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <http://purl.org/dc/terms/created> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Practice> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <http://www.w3.org/2000/01/rdf-schema#label> "Values clarification" .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <http://www.w3.org/2004/02/skos/core#altLabel> "clarifying your values" .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <http://www.w3.org/2004/02/skos/core#altLabel> "the valuing process" .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <http://www.w3.org/2004/02/skos/core#altLabel> "values exploration" .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <http://www.w3.org/2004/02/skos/core#altLabel> "values work" .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <http://www.w3.org/2004/02/skos/core#altLabel> "writing about your core values" .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/wisdom-graph/id/reflective-practices> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <http://www.w3.org/2004/02/skos/core#definition> "A reflective exercise for working out which values you actually hold and want to act on: listing and ranking candidates, writing about why the top ones matter, and checking your choices and habits against them. It began as a 1960s–70s school method criticised for relativism, and its modern short-form cousin, the values-affirmation essay, has real but uneven and often small effects." .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/wisdom-graph/id/scheme/self-knowledge> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <http://www.w3.org/2004/02/skos/core#prefLabel> "Values clarification" .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/acceptance-and-commitment-therapy> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/identity-experiments> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/know-thyself> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/meaning-in-life> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/purpose-in-life> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/reflective-journaling> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/self-knowledge> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s1> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s2> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s3> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s4> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s5> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s6> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <https://github.com/john1hsu/wisdom-graph/ontology#addresses> <https://github.com/john1hsu/wisdom-graph/id/defensiveness> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <https://github.com/john1hsu/wisdom-graph/ontology#appliedIn> <https://github.com/john1hsu/wisdom-graph/id/major-life-decision> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <https://github.com/john1hsu/wisdom-graph/ontology#appliedIn> <https://github.com/john1hsu/wisdom-graph/id/workplace-feedback> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <https://github.com/john1hsu/wisdom-graph/ontology#challengedBy> <https://github.com/john1hsu/wisdom-graph/id/self-affirmation-large-scale-replications-study> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <https://github.com/john1hsu/wisdom-graph/ontology#challengedBy> <https://github.com/john1hsu/wisdom-graph/id/values-clarification-relativism-critique> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <https://github.com/john1hsu/wisdom-graph/ontology#complements> <https://github.com/john1hsu/wisdom-graph/id/goal-setting> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <https://github.com/john1hsu/wisdom-graph/ontology#demonstratedBy> <https://github.com/john1hsu/wisdom-graph/id/values-are-not-just-goals-study> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <https://github.com/john1hsu/wisdom-graph/ontology#develops> <https://github.com/john1hsu/wisdom-graph/id/self-reflection> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <https://github.com/john1hsu/wisdom-graph/ontology#domain> "self-knowledge" .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <https://github.com/john1hsu/wisdom-graph/ontology#evidenceStatus> "mixed" .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <https://github.com/john1hsu/wisdom-graph/ontology#example> <https://github.com/john1hsu/wisdom-graph/id/values-clarification/example> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <https://github.com/john1hsu/wisdom-graph/ontology#explainedBy> <https://github.com/john1hsu/wisdom-graph/id/self-affirmation-theory> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <https://github.com/john1hsu/wisdom-graph/ontology#file> "articles/self-knowledge/values-clarification.md" .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <https://github.com/john1hsu/wisdom-graph/ontology#howTo> <https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <https://github.com/john1hsu/wisdom-graph/ontology#introducedIn> <https://github.com/john1hsu/wisdom-graph/id/values-and-teaching> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <https://github.com/john1hsu/wisdom-graph/ontology#level> "introductory" .
+}
+
 <https://github.com/john1hsu/wisdom-graph/id/amy-edmondson#graph> {
   <https://github.com/john1hsu/wisdom-graph/id/amy-edmondson> <http://purl.org/dc/terms/created> "2026-12-07"^^<http://www.w3.org/2001/XMLSchema#date> .
   <https://github.com/john1hsu/wisdom-graph/id/amy-edmondson> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Person> .
@@ -18943,6 +19076,7 @@
   <https://github.com/john1hsu/wisdom-graph/id/abrahamic-religions> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/wisdom-graph/id/hebrew-wisdom-literature> .
   <https://github.com/john1hsu/wisdom-graph/id/abrahamic-religions> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/wisdom-graph/id/judaism> .
   <https://github.com/john1hsu/wisdom-graph/id/abrahamic-religions> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/wisdom-graph/id/tzedakah> .
+  <https://github.com/john1hsu/wisdom-graph/id/acceptance-and-commitment-therapy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/values-clarification> .
   <https://github.com/john1hsu/wisdom-graph/id/acceptance-and-commitment-therapy> <https://github.com/john1hsu/wisdom-graph/ontology#hasPart> <https://github.com/john1hsu/wisdom-graph/id/acceptance> .
   <https://github.com/john1hsu/wisdom-graph/id/acceptance-and-commitment-therapy> <https://github.com/john1hsu/wisdom-graph/ontology#hasPart> <https://github.com/john1hsu/wisdom-graph/id/cognitive-defusion> .
   <https://github.com/john1hsu/wisdom-graph/id/acceptance-and-commitment-therapy> <https://github.com/john1hsu/wisdom-graph/ontology#introducedBy> <https://github.com/john1hsu/wisdom-graph/id/steven-hayes> .
@@ -19817,6 +19951,7 @@
   <https://github.com/john1hsu/wisdom-graph/id/deescalation-strategies-study> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Entity> .
   <https://github.com/john1hsu/wisdom-graph/id/deescalation-strategies-study> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Study> .
   <https://github.com/john1hsu/wisdom-graph/id/deescalation-strategies-study> <https://github.com/john1hsu/wisdom-graph/ontology#demonstrates> <https://github.com/john1hsu/wisdom-graph/id/kill-criteria> .
+  <https://github.com/john1hsu/wisdom-graph/id/defensiveness> <https://github.com/john1hsu/wisdom-graph/ontology#addressedBy> <https://github.com/john1hsu/wisdom-graph/id/values-clarification> .
   <https://github.com/john1hsu/wisdom-graph/id/deliberate-practice> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/moral-habituation> .
   <https://github.com/john1hsu/wisdom-graph/id/deliberation/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Entity> .
   <https://github.com/john1hsu/wisdom-graph/id/deliberation/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Entity> .
@@ -20553,6 +20688,7 @@
   <https://github.com/john1hsu/wisdom-graph/id/giving-support-and-mortality-study> <https://github.com/john1hsu/wisdom-graph/ontology#demonstrates> <https://github.com/john1hsu/wisdom-graph/id/social-support> .
   <https://github.com/john1hsu/wisdom-graph/id/goal-adjustment-meta-analysis> <https://github.com/john1hsu/wisdom-graph/ontology#supports> <https://github.com/john1hsu/wisdom-graph/id/knowing-when-to-quit> .
   <https://github.com/john1hsu/wisdom-graph/id/goal-adjustment-meta-analysis> <https://github.com/john1hsu/wisdom-graph/ontology#supports> <https://github.com/john1hsu/wisdom-graph/id/stoic-reserve-clause> .
+  <https://github.com/john1hsu/wisdom-graph/id/goal-setting> <https://github.com/john1hsu/wisdom-graph/ontology#complements> <https://github.com/john1hsu/wisdom-graph/id/values-clarification> .
   <https://github.com/john1hsu/wisdom-graph/id/golden-rule/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Entity> .
   <https://github.com/john1hsu/wisdom-graph/id/golden-rule/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Entity> .
   <https://github.com/john1hsu/wisdom-graph/id/golden-rule/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Entity> .
@@ -20827,6 +20963,7 @@
   <https://github.com/john1hsu/wisdom-graph/id/identity-experiments> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/wisdom-graph/id/wisdom> .
   <https://github.com/john1hsu/wisdom-graph/id/identity-experiments> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/amy-wrzesniewski> .
   <https://github.com/john1hsu/wisdom-graph/id/identity-experiments> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/calling> .
+  <https://github.com/john1hsu/wisdom-graph/id/identity-experiments> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/values-clarification> .
   <https://github.com/john1hsu/wisdom-graph/id/igor-grossmann> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Entity> .
   <https://github.com/john1hsu/wisdom-graph/id/igor-grossmann> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/wisdom-graph/id/wisdom-researchers> .
   <https://github.com/john1hsu/wisdom-graph/id/igor-grossmann> <https://github.com/john1hsu/wisdom-graph/ontology#influenced> <https://github.com/john1hsu/wisdom-graph/id/psychology-of-wisdom> .
@@ -21242,6 +21379,7 @@
   <https://github.com/john1hsu/wisdom-graph/id/know-thyself> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/seven-sages-of-greece> .
   <https://github.com/john1hsu/wisdom-graph/id/know-thyself> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/socratic-philosophy> .
   <https://github.com/john1hsu/wisdom-graph/id/know-thyself> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/temperance> .
+  <https://github.com/john1hsu/wisdom-graph/id/know-thyself> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/values-clarification> .
   <https://github.com/john1hsu/wisdom-graph/id/know-thyself> <https://github.com/john1hsu/wisdom-graph/ontology#contrastsWith> <https://github.com/john1hsu/wisdom-graph/id/folly> .
   <https://github.com/john1hsu/wisdom-graph/id/knowing-when-to-quit/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Entity> .
   <https://github.com/john1hsu/wisdom-graph/id/knowing-when-to-quit/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Entity> .
@@ -21458,6 +21596,7 @@
   <https://github.com/john1hsu/wisdom-graph/id/major-life-decision> <https://github.com/john1hsu/wisdom-graph/ontology#benefitsFrom> <https://github.com/john1hsu/wisdom-graph/id/moral-algebra> .
   <https://github.com/john1hsu/wisdom-graph/id/major-life-decision> <https://github.com/john1hsu/wisdom-graph/ontology#benefitsFrom> <https://github.com/john1hsu/wisdom-graph/id/satisficing> .
   <https://github.com/john1hsu/wisdom-graph/id/major-life-decision> <https://github.com/john1hsu/wisdom-graph/ontology#benefitsFrom> <https://github.com/john1hsu/wisdom-graph/id/seeking-counsel> .
+  <https://github.com/john1hsu/wisdom-graph/id/major-life-decision> <https://github.com/john1hsu/wisdom-graph/ontology#benefitsFrom> <https://github.com/john1hsu/wisdom-graph/id/values-clarification> .
   <https://github.com/john1hsu/wisdom-graph/id/major-life-decision> <https://github.com/john1hsu/wisdom-graph/ontology#introducedIn> <https://github.com/john1hsu/wisdom-graph/id/big-decisions-opting-converting-drifting> .
   <https://github.com/john1hsu/wisdom-graph/id/major-life-decision> <https://github.com/john1hsu/wisdom-graph/ontology#underminedBy> <https://github.com/john1hsu/wisdom-graph/id/end-of-history-illusion> .
   <https://github.com/john1hsu/wisdom-graph/id/management-scholars> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/wisdom-graph/id/amy-edmondson> .
@@ -21515,6 +21654,7 @@
   <https://github.com/john1hsu/wisdom-graph/id/meaning-in-life> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/hebrew-wisdom-literature> .
   <https://github.com/john1hsu/wisdom-graph/id/meaning-in-life> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/life-review> .
   <https://github.com/john1hsu/wisdom-graph/id/meaning-in-life> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/positive-psychology> .
+  <https://github.com/john1hsu/wisdom-graph/id/meaning-in-life> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/values-clarification> .
   <https://github.com/john1hsu/wisdom-graph/id/meaning-in-life> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/viktor-frankl> .
   <https://github.com/john1hsu/wisdom-graph/id/meaning-in-life> <https://github.com/john1hsu/wisdom-graph/ontology#hasPart> <https://github.com/john1hsu/wisdom-graph/id/purpose-in-life> .
   <https://github.com/john1hsu/wisdom-graph/id/meaning-in-life> <https://github.com/john1hsu/wisdom-graph/ontology#introducedBy> <https://github.com/john1hsu/wisdom-graph/id/viktor-frankl> .
@@ -22258,6 +22398,7 @@
   <https://github.com/john1hsu/wisdom-graph/id/purpose-in-life> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/meaning-in-life> .
   <https://github.com/john1hsu/wisdom-graph/id/purpose-in-life> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/self-transcendence> .
   <https://github.com/john1hsu/wisdom-graph/id/purpose-in-life> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/socioemotional-selectivity-theory> .
+  <https://github.com/john1hsu/wisdom-graph/id/purpose-in-life> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/values-clarification> .
   <https://github.com/john1hsu/wisdom-graph/id/purpose-in-life> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/viktor-frankl> .
   <https://github.com/john1hsu/wisdom-graph/id/pursuing-pleasure-or-virtue-study> <https://github.com/john1hsu/wisdom-graph/ontology#supports> <https://github.com/john1hsu/wisdom-graph/id/hedonic-and-eudaimonic-well-being> .
   <https://github.com/john1hsu/wisdom-graph/id/pythagoreanism> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Concept> .
@@ -22294,14 +22435,17 @@
   <https://github.com/john1hsu/wisdom-graph/id/reflective-journaling> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/wisdom-graph/id/reflective-practices> .
   <https://github.com/john1hsu/wisdom-graph/id/reflective-journaling> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/identity-experiments> .
   <https://github.com/john1hsu/wisdom-graph/id/reflective-journaling> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/life-review> .
+  <https://github.com/john1hsu/wisdom-graph/id/reflective-journaling> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/values-clarification> .
   <https://github.com/john1hsu/wisdom-graph/id/reflective-practices> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/wisdom-graph/id/after-action-review> .
   <https://github.com/john1hsu/wisdom-graph/id/reflective-practices> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/wisdom-graph/id/evening-review> .
   <https://github.com/john1hsu/wisdom-graph/id/reflective-practices> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/wisdom-graph/id/life-review> .
   <https://github.com/john1hsu/wisdom-graph/id/reflective-practices> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/wisdom-graph/id/reflective-journaling> .
+  <https://github.com/john1hsu/wisdom-graph/id/reflective-practices> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/wisdom-graph/id/values-clarification> .
   <https://github.com/john1hsu/wisdom-graph/id/reflective-practices> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/wisdom-graph/id/after-action-review> .
   <https://github.com/john1hsu/wisdom-graph/id/reflective-practices> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/wisdom-graph/id/evening-review> .
   <https://github.com/john1hsu/wisdom-graph/id/reflective-practices> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/wisdom-graph/id/life-review> .
   <https://github.com/john1hsu/wisdom-graph/id/reflective-practices> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/wisdom-graph/id/reflective-journaling> .
+  <https://github.com/john1hsu/wisdom-graph/id/reflective-practices> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/wisdom-graph/id/values-clarification> .
   <https://github.com/john1hsu/wisdom-graph/id/regret/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Entity> .
   <https://github.com/john1hsu/wisdom-graph/id/regret/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Entity> .
   <https://github.com/john1hsu/wisdom-graph/id/regret/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Entity> .
@@ -22615,6 +22759,8 @@
   <https://github.com/john1hsu/wisdom-graph/id/selective-optimization-with-compensation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/lifespan-developmental-psychology> .
   <https://github.com/john1hsu/wisdom-graph/id/selective-optimization-with-compensation> <https://github.com/john1hsu/wisdom-graph/ontology#introducedBy> <https://github.com/john1hsu/wisdom-graph/id/paul-baltes> .
   <https://github.com/john1hsu/wisdom-graph/id/self-actualization> <https://github.com/john1hsu/wisdom-graph/ontology#contrastsWith> <https://github.com/john1hsu/wisdom-graph/id/self-transcendence> .
+  <https://github.com/john1hsu/wisdom-graph/id/self-affirmation-large-scale-replications-study> <https://github.com/john1hsu/wisdom-graph/ontology#challenges> <https://github.com/john1hsu/wisdom-graph/id/values-clarification> .
+  <https://github.com/john1hsu/wisdom-graph/id/self-affirmation-theory> <https://github.com/john1hsu/wisdom-graph/ontology#explains> <https://github.com/john1hsu/wisdom-graph/id/values-clarification> .
   <https://github.com/john1hsu/wisdom-graph/id/self-centeredness> <https://github.com/john1hsu/wisdom-graph/ontology#addressedBy> <https://github.com/john1hsu/wisdom-graph/id/self-reflection> .
   <https://github.com/john1hsu/wisdom-graph/id/self-compassion-self-improvement-study> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Entity> .
   <https://github.com/john1hsu/wisdom-graph/id/self-compassion-self-improvement-study> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Study> .
@@ -22728,6 +22874,7 @@
   <https://github.com/john1hsu/wisdom-graph/id/self-knowledge> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/wisdom-graph/id/self-distancing> .
   <https://github.com/john1hsu/wisdom-graph/id/self-knowledge> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/wisdom-graph/id/self-reflection> .
   <https://github.com/john1hsu/wisdom-graph/id/self-knowledge> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/philosophical-hermeneutics> .
+  <https://github.com/john1hsu/wisdom-graph/id/self-knowledge> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/values-clarification> .
   <https://github.com/john1hsu/wisdom-graph/id/self-knowledge> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/wisdom-vs-knowledge> .
   <https://github.com/john1hsu/wisdom-graph/id/self-knowledge> <https://github.com/john1hsu/wisdom-graph/ontology#underminedBy> <https://github.com/john1hsu/wisdom-graph/id/end-of-history-illusion> .
   <https://github.com/john1hsu/wisdom-graph/id/self-knowledge> <https://github.com/john1hsu/wisdom-graph/ontology#underminedBy> <https://github.com/john1hsu/wisdom-graph/id/self-deception> .
@@ -22768,6 +22915,7 @@
   <https://github.com/john1hsu/wisdom-graph/id/self-reflection> <https://github.com/john1hsu/wisdom-graph/ontology#developedBy> <https://github.com/john1hsu/wisdom-graph/id/evening-review> .
   <https://github.com/john1hsu/wisdom-graph/id/self-reflection> <https://github.com/john1hsu/wisdom-graph/ontology#developedBy> <https://github.com/john1hsu/wisdom-graph/id/life-review> .
   <https://github.com/john1hsu/wisdom-graph/id/self-reflection> <https://github.com/john1hsu/wisdom-graph/ontology#developedBy> <https://github.com/john1hsu/wisdom-graph/id/reflective-journaling> .
+  <https://github.com/john1hsu/wisdom-graph/id/self-reflection> <https://github.com/john1hsu/wisdom-graph/ontology#developedBy> <https://github.com/john1hsu/wisdom-graph/id/values-clarification> .
   <https://github.com/john1hsu/wisdom-graph/id/self-reflection> <https://github.com/john1hsu/wisdom-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/wisdom-graph/id/developmental-network> .
   <https://github.com/john1hsu/wisdom-graph/id/self-reflection> <https://github.com/john1hsu/wisdom-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/wisdom-graph/id/learning-from-experience> .
   <https://github.com/john1hsu/wisdom-graph/id/self-regulation-strategies> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/wisdom-graph/id/implementation-intentions> .
@@ -23321,6 +23469,20 @@
   <https://github.com/john1hsu/wisdom-graph/id/ursula-staudinger> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Person> .
   <https://github.com/john1hsu/wisdom-graph/id/ursula-staudinger> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/paul-baltes> .
   <https://github.com/john1hsu/wisdom-graph/id/ursula-staudinger> <https://github.com/john1hsu/wisdom-graph/ontology#introduced> <https://github.com/john1hsu/wisdom-graph/id/personal-and-general-wisdom> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-and-teaching> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Entity> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-and-teaching> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Work> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-and-teaching> <https://github.com/john1hsu/wisdom-graph/ontology#introduces> <https://github.com/john1hsu/wisdom-graph/id/values-clarification> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-are-not-just-goals-study> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Entity> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-are-not-just-goals-study> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Study> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-are-not-just-goals-study> <https://github.com/john1hsu/wisdom-graph/ontology#demonstrates> <https://github.com/john1hsu/wisdom-graph/id/values-clarification> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification-relativism-critique> <https://github.com/john1hsu/wisdom-graph/ontology#challenges> <https://github.com/john1hsu/wisdom-graph/id/values-clarification> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Entity> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Entity> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Entity> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification/example> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Entity> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Concept> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Entity> .
+  <https://github.com/john1hsu/wisdom-graph/id/values-clarification> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/wisdom-graph/id/reflective-practices> .
   <https://github.com/john1hsu/wisdom-graph/id/vedic-ritualism> <https://github.com/john1hsu/wisdom-graph/ontology#contrastsWith> <https://github.com/john1hsu/wisdom-graph/id/buddhism> .
   <https://github.com/john1hsu/wisdom-graph/id/venting-anger-rumination-study> <https://github.com/john1hsu/wisdom-graph/ontology#supports> <https://github.com/john1hsu/wisdom-graph/id/de-ira> .
   <https://github.com/john1hsu/wisdom-graph/id/via-character-strengths> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/cardinal-virtues> .
@@ -23788,6 +23950,7 @@
   <https://github.com/john1hsu/wisdom-graph/id/workplace-feedback> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/organizational-behavior> .
   <https://github.com/john1hsu/wisdom-graph/id/workplace-feedback> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/psychological-safety-in-work-teams-study> .
   <https://github.com/john1hsu/wisdom-graph/id/workplace-feedback> <https://github.com/john1hsu/wisdom-graph/ontology#benefitsFrom> <https://github.com/john1hsu/wisdom-graph/id/honesty> .
+  <https://github.com/john1hsu/wisdom-graph/id/workplace-feedback> <https://github.com/john1hsu/wisdom-graph/ontology#benefitsFrom> <https://github.com/john1hsu/wisdom-graph/id/values-clarification> .
   <https://github.com/john1hsu/wisdom-graph/id/worldview-defense> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/ernest-becker> .
   <https://github.com/john1hsu/wisdom-graph/id/worldview-defense> <https://github.com/john1hsu/wisdom-graph/ontology#causedBy> <https://github.com/john1hsu/wisdom-graph/id/death-awareness> .
   <https://github.com/john1hsu/wisdom-graph/id/worry> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/rumination> .

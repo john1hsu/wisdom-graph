@@ -57,7 +57,7 @@ _Which practices, frameworks, principles, skills and virtues counter the most ob
 | `wg:savoring` | 2 | Gratitude, Hedonic adaptation |
 | `wg:teaching-for-wisdom` | 2 | Folly, Wise reasoning |
 
-…and 29 more.
+…and 30 more.
 
 ## Toolkit by life situation
 
@@ -96,7 +96,7 @@ _For each life situation, which practices, principles, skills and virtues apply?
 | `wg:interpersonal-conflict` | `wg:patience` |
 | `wg:interpersonal-conflict` | `wg:perspective-taking` |
 
-…and 43 more.
+…and 45 more.
 
 ## Myths and contested advice
 
@@ -135,7 +135,7 @@ _Which wisdom claims and popular advice are contested, mixed or failed to replic
 | `wg:developmental-network` | mixed |  |
 | `wg:emotional-suppression` | mixed | `wg:suppression-paradox-study` |
 
-…and 82 more.
+…and 84 more.
 
 ## Ideas with no recorded origin (gap)
 

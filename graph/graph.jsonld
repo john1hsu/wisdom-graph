@@ -21020,6 +21020,90 @@
    "wgo:sourceType": "peer-reviewed"
   },
   {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s1",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "Annual Review of Psychology (Cohen & Sherman, 2014)",
+   "dcterms:title": "The psychology of change: Self-affirmation and social psychological intervention",
+   "schema:url": {
+    "@id": "https://annualreviews.org/doi/10.1146/annurev-psych-010213-115137"
+   },
+   "wgo:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s2",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "Journal of Educational Psychology (Hanselman, Rozek, Grigg & Borman, 2017), via PubMed Central",
+   "dcterms:title": "New evidence on self-affirmation effects and theorized sources of heterogeneity from large-scale replications",
+   "schema:url": {
+    "@id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5403146"
+   },
+   "wgo:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s3",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "McGill Journal of Education (Ryan, 1989)",
+   "dcterms:title": "Incoherence and contradiction in the values clarification movement",
+   "schema:url": {
+    "@id": "https://mje.mcgill.ca/article/view/7864"
+   },
+   "wgo:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s4",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "Journal of Contextual Behavioral Science (Chase et al., 2013), via the Association for Contextual Behavioral Science",
+   "dcterms:title": "Values are not just goals: Online ACT-based values training adds to goal setting in improving undergraduate college student performance",
+   "schema:url": {
+    "@id": "https://contextualscience.org/publications/values_are_not_just_goals_online_actbased_values_t"
+   },
+   "wgo:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s5",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "Greater Good in Education, Greater Good Science Center, UC Berkeley",
+   "dcterms:title": "Affirming important values",
+   "schema:url": {
+    "@id": "https://ggie.berkeley.edu/practice/affirming-important-values/"
+   },
+   "wgo:sourceType": "academic"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s6",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "Principal (Baer, 1982), reposted by Cornell University",
+   "dcterms:title": "Teaching values in the schools: Clarification or indoctrination?",
+   "schema:url": {
+    "@id": "https://blogs.cornell.edu/envirobaer/publications/teaching-values-in-the-schools-clarification-or-indoctrination/"
+   },
+   "wgo:sourceType": "practitioner-journal"
+  },
+  {
    "@id": "https://github.com/john1hsu/wisdom-graph/id/source/view-from-above/s1",
    "@type": "wgo:Source",
    "dcterms:date": {
@@ -22795,6 +22879,108 @@
    "@type": "schema:HowToStep",
    "schema:position": 5,
    "schema:text": "Notice the areas of life where your judgment is weaker, and borrow the eyes of someone who is steadier there."
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/values-clarification/check/1",
+   "@type": "wgo:SelfCheckQuestion",
+   "rdfs:label": "Is this choice an expression of a value I have actually chosen, or of a \"should\" I absorbed without examining it?",
+   "wgo:questionFor": {
+    "@id": "wg:values-clarification"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/values-clarification/check/2",
+   "@type": "wgo:SelfCheckQuestion",
+   "rdfs:label": "If someone looked only at how I spent last week, which values would they say I hold?",
+   "wgo:questionFor": {
+    "@id": "wg:values-clarification"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/values-clarification/check/3",
+   "@type": "wgo:SelfCheckQuestion",
+   "rdfs:label": "Am I treating a preference as a value just because it is mine, without asking whether it is worth holding?",
+   "wgo:questionFor": {
+    "@id": "wg:values-clarification"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/values-clarification/example",
+   "@type": "wgo:Rewrite",
+   "wgo:after": "My top values came out as craftsmanship and helping people grow. Managing serves the second and starves the first, so before I answer I'll ask whether a tech-lead path exists, and if I do manage, I'll protect some building time.",
+   "wgo:before": "It's the next rung on the ladder and everyone expects me to say yes, so I'll take it.",
+   "wgo:situation": "A software engineer is offered a promotion to team manager, with more pay but much less hands-on building.",
+   "wgo:why": "Naming and ranking values turns a default choice into a deliberate trade-off, and shows which concrete terms would make either option fit."
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto",
+   "@type": "schema:HowTo",
+   "schema:name": "Values clarification",
+   "schema:step": [
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/7"
+    }
+   ]
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/1",
+   "@type": "schema:HowToStep",
+   "schema:position": 1,
+   "schema:text": "List ten to fifteen candidate values, phrased as ways you want to act (honesty, craftsmanship, being there for family, curiosity), not as outcomes you want to get."
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/2",
+   "@type": "schema:HowToStep",
+   "schema:position": 2,
+   "schema:text": "Rank them, then write one to three paragraphs on why your top value matters to you and a specific time it guided what you did."
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/3",
+   "@type": "schema:HowToStep",
+   "schema:position": 3,
+   "schema:text": "Test each top value for ownership by asking whether you would still hold it if no one you want to impress ever found out."
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/4",
+   "@type": "schema:HowToStep",
+   "schema:position": 4,
+   "schema:text": "Ask whether each value is worth holding, not just whether you like it, by imagining how it would look to someone you consider wise."
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/5",
+   "@type": "schema:HowToStep",
+   "schema:position": 5,
+   "schema:text": "Compare the last two weeks of your calendar and spending with your ranking, and write down the biggest gap."
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/6",
+   "@type": "schema:HowToStep",
+   "schema:position": 6,
+   "schema:text": "Turn one value into one concrete action or goal for the coming week, and schedule it."
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto/7",
+   "@type": "schema:HowToStep",
+   "schema:position": 7,
+   "schema:text": "Reread your paragraph before a hard decision or after stinging feedback, and redo the whole exercise at major transitions."
   },
   {
    "@id": "https://github.com/john1hsu/wisdom-graph/id/view-from-above/check/1",
@@ -39889,6 +40075,117 @@
    "wgo:rootedIn": {
     "@id": "wg:aristotelian-virtue-ethics"
    }
+  },
+  {
+   "@id": "wg:values-clarification",
+   "@type": "wgo:Practice",
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/values-clarification/s6"
+    }
+   ],
+   "rdfs:label": "Values clarification",
+   "skos:altLabel": [
+    "clarifying your values",
+    "the valuing process",
+    "values exploration",
+    "values work",
+    "writing about your core values"
+   ],
+   "skos:broader": {
+    "@id": "wg:reflective-practices"
+   },
+   "skos:definition": "A reflective exercise for working out which values you actually hold and want to act on: listing and ranking candidates, writing about why the top ones matter, and checking your choices and habits against them. It began as a 1960s–70s school method criticised for relativism, and its modern short-form cousin, the values-affirmation essay, has real but uneven and often small effects.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/wisdom-graph/id/scheme/self-knowledge"
+   },
+   "skos:prefLabel": "Values clarification",
+   "skos:related": [
+    {
+     "@id": "wg:acceptance-and-commitment-therapy"
+    },
+    {
+     "@id": "wg:identity-experiments"
+    },
+    {
+     "@id": "wg:know-thyself"
+    },
+    {
+     "@id": "wg:meaning-in-life"
+    },
+    {
+     "@id": "wg:purpose-in-life"
+    },
+    {
+     "@id": "wg:reflective-journaling"
+    },
+    {
+     "@id": "wg:self-knowledge"
+    }
+   ],
+   "wgo:addresses": {
+    "@id": "wg:defensiveness"
+   },
+   "wgo:appliedIn": [
+    {
+     "@id": "wg:major-life-decision"
+    },
+    {
+     "@id": "wg:workplace-feedback"
+    }
+   ],
+   "wgo:challengedBy": [
+    {
+     "@id": "wg:self-affirmation-large-scale-replications-study"
+    },
+    {
+     "@id": "wg:values-clarification-relativism-critique"
+    }
+   ],
+   "wgo:complements": {
+    "@id": "wg:goal-setting"
+   },
+   "wgo:demonstratedBy": {
+    "@id": "wg:values-are-not-just-goals-study"
+   },
+   "wgo:develops": {
+    "@id": "wg:self-reflection"
+   },
+   "wgo:domain": "self-knowledge",
+   "wgo:evidenceStatus": "mixed",
+   "wgo:example": {
+    "@id": "https://github.com/john1hsu/wisdom-graph/id/values-clarification/example"
+   },
+   "wgo:explainedBy": {
+    "@id": "wg:self-affirmation-theory"
+   },
+   "wgo:file": "articles/self-knowledge/values-clarification.md",
+   "wgo:howTo": {
+    "@id": "https://github.com/john1hsu/wisdom-graph/id/values-clarification/howto"
+   },
+   "wgo:introducedIn": {
+    "@id": "wg:values-and-teaching"
+   },
+   "wgo:level": "introductory"
   },
   {
    "@id": "wg:view-from-above",

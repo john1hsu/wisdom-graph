@@ -1646,6 +1646,29 @@ Ask yourself:
 - Have I looked at the situation from at least one perspective other than my own?
 - Is there someone who saw what happened whose view I should hear before I settle on a lesson?
 
+### [Values clarification](../articles/self-knowledge/values-clarification.md) — Practice
+
+1. List ten to fifteen candidate values, phrased as ways you want to act (honesty, craftsmanship, being there for family, curiosity), not as outcomes you want to get.
+2. Rank them, then write one to three paragraphs on why your top value matters to you and a specific time it guided what you did.
+3. Test each top value for ownership by asking whether you would still hold it if no one you want to impress ever found out.
+4. Ask whether each value is worth holding, not just whether you like it, by imagining how it would look to someone you consider wise.
+5. Compare the last two weeks of your calendar and spending with your ranking, and write down the biggest gap.
+6. Turn one value into one concrete action or goal for the coming week, and schedule it.
+7. Reread your paragraph before a hard decision or after stinging feedback, and redo the whole exercise at major transitions.
+
+*A software engineer is offered a promotion to team manager, with more pay but much less hands-on building.*
+
+| Before | After |
+|---|---|
+| It's the next rung on the ladder and everyone expects me to say yes, so I'll take it. | My top values came out as craftsmanship and helping people grow. Managing serves the second and starves the first, so before I answer I'll ask whether a tech-lead path exists, and if I do manage, I'll protect some building time. |
+
+**Why:** Naming and ranking values turns a default choice into a deliberate trade-off, and shows which concrete terms would make either option fit.
+
+Ask yourself:
+- Is this choice an expression of a value I have actually chosen, or of a "should" I absorbed without examining it?
+- If someone looked only at how I spent last week, which values would they say I hold?
+- Am I treating a preference as a value just because it is mine, without asking whether it is worth holding?
+
 ## thinkers-and-works
 
 ### [Big Decisions: Opting, Converting, Drifting](../articles/thinkers-and-works/big-decisions-opting-converting-drifting.md) — Work

@@ -18,21 +18,22 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:monika-ardelt` | 5.61 | Person | `wg:psychology-of-wisdom`, `wg:teaching-for-wisdom`, `wg:three-dimensional-wisdom-model`, `wg:vivian-clayton` |
 | `wg:general-intelligence` | 5.13 | - | `wg:cleverness`, `wg:folly`, `wg:wisdom`, `wg:wisdom-vs-intelligence`, `wg:wise-reasoning` |
 | `wg:professional-work` | 5.12 | Context | `wg:leading-others`, `wg:practical-wisdom`, `wg:speaking-up-at-work`, `wg:wisdom-in-professions`, `wg:workplace-feedback` |
+| `wg:reflective-practices` | 5.07 | - | `wg:after-action-review`, `wg:evening-review`, `wg:life-review`, `wg:reflective-journaling`, `wg:values-clarification` |
 | `wg:analects` | 4.57 | - | `wg:confucianism`, `wg:giving-advice`, `wg:golden-rule`, `wg:sage` |
 | `wg:seneca` | 4.54 | Person | `wg:anger`, `wg:de-ira`, `wg:stoic-reserve-clause` |
 | `wg:escalation-of-commitment` | 4.07 | - | `wg:hubris`, `wg:humble-leadership`, `wg:kill-criteria`, `wg:knowing-when-to-quit` |
-| `wg:facing-mortality` | 4.07 | Context | `wg:ageing`, `wg:death-awareness`, `wg:epicureanism`, `wg:ernest-becker` |
 | `wg:ancient-greek-philosophy` | 4.07 | Tradition | `wg:aristotle`, `wg:kairos`, `wg:seven-sages-of-greece`, `wg:socratic-philosophy` |
-| `wg:reflective-practices` | 4.06 | - | `wg:after-action-review`, `wg:evening-review`, `wg:life-review`, `wg:reflective-journaling` |
+| `wg:facing-mortality` | 4.07 | Context | `wg:ageing`, `wg:death-awareness`, `wg:epicureanism`, `wg:ernest-becker` |
 | `wg:wisdom-researchers` | 4.06 | - | `wg:igor-grossmann`, `wg:paul-baltes`, `wg:robert-sternberg`, `wg:vivian-clayton` |
 | `wg:transformative-experience` | 4.06 | - | `wg:big-decisions-opting-converting-drifting`, `wg:end-of-history-illusion`, `wg:identity-experiments`, `wg:major-life-decision` |
 | `wg:fast-and-frugal-heuristics` | 4.06 | - | `wg:decision-theory`, `wg:decisions-under-uncertainty`, `wg:moral-algebra`, `wg:satisficing` |
-| `wg:envy` | 4.06 | - | `wg:emulating-moral-exemplars`, `wg:four-immeasurables`, `wg:greed` |
 | `wg:happiness` | 4.06 | - | `wg:contentment`, `wg:daniel-gilbert`, `wg:experience-machine`, `wg:meaning-in-life` |
+| `wg:envy` | 4.06 | - | `wg:emulating-moral-exemplars`, `wg:four-immeasurables`, `wg:greed` |
 | `wg:character-friendship` | 4.06 | - | `wg:frank-speech`, `wg:friendship`, `wg:nicomachean-ethics`, `wg:social-relationships` |
-| `wg:existential-vacuum` | 4.05 | - | `wg:logotherapy`, `wg:meaning-in-life`, `wg:viktor-frankl` |
+| `wg:existential-vacuum` | 4.06 | - | `wg:logotherapy`, `wg:meaning-in-life`, `wg:viktor-frankl` |
 | `wg:moral-psychology` | 4.05 | Field | `wg:emulating-moral-exemplars`, `wg:honesty`, `wg:situationism` |
 | `wg:flattery` | 4.05 | - | `wg:frank-speech`, `wg:friendship`, `wg:workplace-feedback` |
+| `wg:acceptance-and-commitment-therapy` | 4.05 | - | `wg:acceptance`, `wg:cognitive-defusion`, `wg:steven-hayes`, `wg:values-clarification` |
 | `wg:instruction-of-amenemope` | 4.05 | - | `wg:ancient-egyptian-wisdom-literature`, `wg:book-of-proverbs`, `wg:hebrew-wisdom-literature`, `wg:instruction-of-hardjedef` |
 | `wg:clinical-psychologists` | 4.04 | - | `wg:james-gross`, `wg:richard-lazarus`, `wg:steven-hayes`, `wg:susan-nolen-hoeksema` |
 | `wg:via-character-strengths` | 3.55 | - | `wg:cardinal-virtues`, `wg:moral-virtues`, `wg:positive-psychology` |
@@ -45,15 +46,14 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:insight` | 3.07 | - | `wg:learning-from-experience`, `wg:reflective-journaling`, `wg:self-reflection` |
 | `wg:worry` | 3.07 | - | `wg:rumination`, `wg:susan-nolen-hoeksema`, `wg:waiting-well` |
 | `wg:wisdom-interventions` | 3.07 | - | `wg:emulating-moral-exemplars`, `wg:psychology-of-wisdom`, `wg:teaching-for-wisdom` |
-| `wg:serenity-prayer` | 3.07 | - | `wg:acceptance`, `wg:dichotomy-of-control`, `wg:knowing-when-to-quit` |
 | `wg:delphic-maxims` | 3.07 | - | `wg:doctrine-of-the-mean`, `wg:know-thyself`, `wg:seven-sages-of-greece` |
+| `wg:serenity-prayer` | 3.07 | - | `wg:acceptance`, `wg:dichotomy-of-control`, `wg:knowing-when-to-quit` |
 | `wg:more-life-experience-model` | 3.06 | - | `wg:adversity`, `wg:after-action-review`, `wg:learning-from-experience` |
 | `wg:how-to-measure-wisdom-study` | 3.06 | Study | `wg:personal-and-general-wisdom`, `wg:three-dimensional-wisdom-model`, `wg:wisdom-and-age` |
 | `wg:mortality-salience` | 3.06 | - | `wg:death-awareness`, `wg:ernest-becker`, `wg:memento-mori` |
 | `wg:situated-wise-reasoning-scale` | 3.05 | - | `wg:aristotelian-phronesis-model`, `wg:balance-theory-of-wisdom`, `wg:igor-grossmann` |
 | `wg:social-psychology` | 3.05 | Field | `wg:death-awareness`, `wg:morton-deutsch`, `wg:regret` |
 | `wg:impartial-spectator` | 3.04 | - | `wg:golden-rule`, `wg:self-deception`, `wg:theory-of-moral-sentiments` |
-| `wg:acceptance-and-commitment-therapy` | 3.04 | - | `wg:acceptance`, `wg:cognitive-defusion`, `wg:steven-hayes` |
 | `wg:dual-process-model-of-bereavement` | 3.04 | - | `wg:continuing-bonds`, `wg:grief-and-loss`, `wg:mourning-and-melancholia` |
 | `wg:prolonged-grief-disorder` | 3.04 | - | `wg:continuing-bonds`, `wg:grief-and-loss`, `wg:mourning-and-melancholia` |
 | `wg:good-temper` | 3.03 | - | `wg:anger`, `wg:de-ira` |
@@ -78,7 +78,7 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:apology-of-socrates` | 2.06 | Work | `wg:socratic-ignorance`, `wg:socratic-philosophy` |
 | `wg:socratic-method` | 2.06 | - | `wg:socratic-ignorance`, `wg:socratic-philosophy` |
 | `wg:indifference` | 2.06 | - | `wg:equanimity`, `wg:four-immeasurables` |
-| `wg:empathic-distress` | 2.06 | - | `wg:compassion`, `wg:empathy` |
+| `wg:empathic-distress` | 2.05 | - | `wg:compassion`, `wg:empathy` |
 | `wg:spiritual-exercises` | 2.05 | - | `wg:negative-visualization`, `wg:view-from-above` |
 | `wg:the-buddha` | 2.05 | Person | `wg:buddhism`, `wg:impermanence` |
 | `wg:interactive-minds-study` | 2.05 | Study | `wg:berlin-wisdom-paradigm`, `wg:giving-advice` |
@@ -91,8 +91,8 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:benefit-finding` | 2.04 | - | `wg:compassionate-reappraisal`, `wg:post-traumatic-growth` |
 | `wg:coping-flexibility-meta-analysis` | 2.04 | - | `wg:dichotomy-of-control`, `wg:regulatory-flexibility` |
 | `wg:reconciliation` | 2.04 | Context | `wg:forgiveness`, `wg:ubuntu` |
-| `wg:after-event-reviews-success-and-failure-study` | 2.04 | Study | `wg:after-action-review`, `wg:learning-from-experience` |
 | `wg:coin-toss-life-decisions-study` | 2.04 | Study | `wg:knowing-when-to-quit`, `wg:major-life-decision` |
+| `wg:after-event-reviews-success-and-failure-study` | 2.04 | Study | `wg:after-action-review`, `wg:learning-from-experience` |
 | `wg:xunzi` | 2.04 | - | `wg:confucianism`, `wg:moral-habituation` |
 | `wg:consequentialism` | 2.04 | - | `wg:ethical-lenses-framework`, `wg:virtue-ethics` |
 | `wg:chinese-philosophy` | 2.04 | - | `wg:confucianism`, `wg:daoism` |
@@ -103,7 +103,7 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:stoic-ethics` | 2.04 | - | `wg:dichotomy-of-control`, `wg:stoic-reserve-clause` |
 | `wg:intemperance` | 2.04 | - | `wg:epicureanism`, `wg:temperance` |
 | `wg:personal-growth` | 2.04 | - | `wg:learning-from-experience`, `wg:post-traumatic-growth` |
-| `wg:wabi-sabi` | 2.04 | - | `wg:impermanence`, `wg:mono-no-aware` |
+| `wg:wabi-sabi` | 2.03 | - | `wg:impermanence`, `wg:mono-no-aware` |
 | `wg:selective-optimization-with-compensation` | 2.03 | - | `wg:lifespan-developmental-psychology`, `wg:paul-baltes` |
 | `wg:epicurus` | 2.03 | Person | `wg:classification-of-desires`, `wg:epicureanism` |
 | `wg:letter-to-menoeceus` | 2.03 | Work | `wg:classification-of-desires`, `wg:epicureanism` |
@@ -143,8 +143,8 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:sternberg-implicit-theories-study` | 2.02 | Study | `wg:implicit-theories-of-wisdom`, `wg:wisdom-vs-intelligence` |
 | `wg:james-birren` | 2.02 | - | `wg:life-review`, `wg:vivian-clayton` |
 | `wg:ill-will` | 2.02 | - | `wg:four-immeasurables`, `wg:loving-kindness-meditation` |
-| `wg:medical-ethics` | 2.02 | Field | `wg:moral-case-deliberation`, `wg:wisdom-in-professions` |
 | `wg:underestimating-desire-for-feedback-study` | 2.02 | Study | `wg:frank-speech`, `wg:workplace-feedback` |
+| `wg:medical-ethics` | 2.02 | Field | `wg:moral-case-deliberation`, `wg:wisdom-in-professions` |
 | `wg:abrahamic-religions` | 2.02 | - | `wg:christianity`, `wg:judaism` |
 | `wg:wisdom-and-fluid-intelligence-study` | 2.02 | Study | `wg:wisdom-and-age`, `wg:wisdom-vs-intelligence` |
 | `wg:goal-adjustment-meta-analysis` | 2.02 | - | `wg:knowing-when-to-quit`, `wg:stoic-reserve-clause` |
@@ -267,9 +267,9 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:function-argument` | 1.02 | - | `wg:nicomachean-ethics` |
 | `wg:instability-of-character-friendships-critique` | 1.02 | - | `wg:nicomachean-ethics` |
 | `wg:dual-existential-systems` | 1.02 | - | `wg:death-awareness` |
-| `wg:contentment-and-self-acceptance-study` | 1.02 | - | `wg:contentment` |
 | `wg:after-event-reviews-leadership-development-study` | 1.02 | Study | `wg:after-action-review` |
 | `wg:team-and-individual-debriefs-meta-analysis` | 1.02 | - | `wg:after-action-review` |
+| `wg:contentment-and-self-acceptance-study` | 1.02 | - | `wg:contentment` |
 | `wg:emotional-contagion` | 1.02 | - | `wg:empathy` |
 | `wg:empathy-and-its-discontents` | 1.02 | - | `wg:empathy` |
 | `wg:empathy-training-meta-analysis` | 1.02 | - | `wg:empathy` |
@@ -330,14 +330,17 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:evolutionary-theory-of-self-deception` | 1.02 | - | `wg:self-deception` |
 | `wg:flawed-self-assessment-review` | 1.02 | - | `wg:self-deception` |
 | `wg:self-deception-as-byproduct-critique` | 1.02 | - | `wg:self-deception` |
-| `wg:empirical-stage-theory-of-grief-study` | 1.02 | Study | `wg:grief-and-loss` |
 | `wg:life-goals` | 1.02 | - | `wg:purpose-in-life` |
 | `wg:purpose-and-health-bidirectional-study` | 1.02 | - | `wg:purpose-in-life` |
 | `wg:purpose-and-mortality-meta-analysis` | 1.02 | - | `wg:purpose-in-life` |
 | `wg:william-damon` | 1.02 | Person | `wg:purpose-in-life` |
+| `wg:empirical-stage-theory-of-grief-study` | 1.02 | Study | `wg:grief-and-loss` |
 | `wg:dispositional-greed-study` | 1.02 | Study | `wg:greed` |
 | `wg:three-unwholesome-roots` | 1.02 | - | `wg:greed` |
 | `wg:vice` | 1.02 | - | `wg:greed` |
+| `wg:introspection` | 1.02 | - | `wg:self-knowledge` |
+| `wg:personality-psychology` | 1.02 | Field | `wg:self-knowledge` |
+| `wg:self-other-knowledge-asymmetry-model` | 1.02 | - | `wg:self-knowledge` |
 | `wg:childhood-self-control-gradient-study` | 1.02 | - | `wg:temperance` |
 | `wg:everyday-temptations-study` | 1.02 | - | `wg:temperance` |
 | `wg:insensibility` | 1.02 | - | `wg:temperance` |
@@ -345,9 +348,6 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:cultural-psychology` | 1.02 | Field | `wg:aging-and-wisdom-culture-study` |
 | `wg:culturally-inclusive-wisdom-study` | 1.02 | - | `wg:aging-and-wisdom-culture-study` |
 | `wg:cognitive-and-integrative-conceptions-study` | 1.02 | Study | `wg:implicit-theories-of-wisdom` |
-| `wg:introspection` | 1.02 | - | `wg:self-knowledge` |
-| `wg:personality-psychology` | 1.02 | Field | `wg:self-knowledge` |
-| `wg:self-other-knowledge-asymmetry-model` | 1.02 | - | `wg:self-knowledge` |
 | `wg:fred-bryant` | 1.02 | Person | `wg:savoring` |
 | `wg:kill-joy-thinking` | 1.02 | - | `wg:savoring` |
 | `wg:perceived-temporal-scarcity-study` | 1.02 | Study | `wg:savoring` |
@@ -357,6 +357,10 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:wealth-and-savoring-study` | 1.02 | Study | `wg:savoring` |
 | `wg:lying` | 1.02 | - | `wg:right-speech` |
 | `wg:noble-eightfold-path` | 1.02 | - | `wg:right-speech` |
+| `wg:chasing-elusive-expressive-writing-effects-study` | 1.02 | - | `wg:reflective-journaling` |
+| `wg:experimental-disclosure-meta-analysis` | 1.02 | Study | `wg:reflective-journaling` |
+| `wg:james-pennebaker` | 1.02 | Person | `wg:reflective-journaling` |
+| `wg:writing-talking-thinking-study` | 1.02 | Study | `wg:reflective-journaling` |
 | `wg:deliberate-practice` | 1.02 | - | `wg:moral-habituation` |
 | `wg:habit-formation-real-world-study` | 1.02 | - | `wg:moral-habituation` |
 | `wg:courage-and-behavioral-approach-study` | 1.02 | Study | `wg:courage` |
@@ -364,32 +368,28 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:health-psychology` | 1.02 | Field | `wg:social-support` |
 | `wg:invisible-support-daily-diary-study` | 1.02 | Study | `wg:social-support` |
 | `wg:stress-buffering-hypothesis` | 1.02 | - | `wg:social-support` |
-| `wg:emotion-regulation-variability-daily-life-study` | 1.02 | - | `wg:regulatory-flexibility` |
-| `wg:importance-of-being-flexible-study` | 1.02 | Study | `wg:regulatory-flexibility` |
-| `wg:chasing-elusive-expressive-writing-effects-study` | 1.02 | - | `wg:reflective-journaling` |
-| `wg:experimental-disclosure-meta-analysis` | 1.02 | Study | `wg:reflective-journaling` |
-| `wg:james-pennebaker` | 1.02 | Person | `wg:reflective-journaling` |
-| `wg:writing-talking-thinking-study` | 1.02 | Study | `wg:reflective-journaling` |
-| `wg:margret-baltes` | 1.01 | - | `wg:paul-baltes` |
-| `wg:theoretical-propositions-of-lifespan-psychology` | 1.01 | Work | `wg:paul-baltes` |
-| `wg:social-relationships-and-mortality-meta-analysis` | 1.01 | Study | `wg:social-relationships` |
-| `wg:decisions-under-risk` | 1.01 | - | `wg:decisions-under-uncertainty` |
-| `wg:frank-knight` | 1.01 | Person | `wg:decisions-under-uncertainty` |
+| `wg:emotion-regulation-variability-daily-life-study` | 1.01 | - | `wg:regulatory-flexibility` |
+| `wg:importance-of-being-flexible-study` | 1.01 | Study | `wg:regulatory-flexibility` |
 | `wg:feedback-intervention-meta-analysis` | 1.01 | Study | `wg:workplace-feedback` |
 | `wg:feedback-intervention-theory` | 1.01 | - | `wg:workplace-feedback` |
 | `wg:feedback-seeking-meta-analysis` | 1.01 | Study | `wg:workplace-feedback` |
 | `wg:wise-feedback-study` | 1.01 | Study | `wg:workplace-feedback` |
-| `wg:evidence-based-management` | 1.01 | - | `wg:organizational-behavior` |
-| `wg:hawthorne-illumination-reanalysis-study` | 1.01 | - | `wg:organizational-behavior` |
-| `wg:questionable-research-practices-review` | 1.01 | - | `wg:organizational-behavior` |
-| `wg:social-sciences` | 1.01 | - | `wg:organizational-behavior` |
-| `wg:sociology` | 1.01 | - | `wg:organizational-behavior` |
+| `wg:margret-baltes` | 1.01 | - | `wg:paul-baltes` |
+| `wg:theoretical-propositions-of-lifespan-psychology` | 1.01 | Work | `wg:paul-baltes` |
+| `wg:decisions-under-risk` | 1.01 | - | `wg:decisions-under-uncertainty` |
+| `wg:frank-knight` | 1.01 | Person | `wg:decisions-under-uncertainty` |
+| `wg:social-relationships-and-mortality-meta-analysis` | 1.01 | Study | `wg:social-relationships` |
 | `wg:critical-positivity-ratio-critique` | 1.01 | - | `wg:positive-psychology` |
 | `wg:humanistic-psychology` | 1.01 | - | `wg:positive-psychology` |
 | `wg:mihaly-csikszentmihalyi` | 1.01 | Person | `wg:positive-psychology` |
 | `wg:positive-psychology-interventions-meta-analysis` | 1.01 | - | `wg:positive-psychology` |
 | `wg:positive-psychology-interventions-reanalysis-study` | 1.01 | - | `wg:positive-psychology` |
 | `wg:second-wave-positive-psychology` | 1.01 | - | `wg:positive-psychology` |
+| `wg:evidence-based-management` | 1.01 | - | `wg:organizational-behavior` |
+| `wg:hawthorne-illumination-reanalysis-study` | 1.01 | - | `wg:organizational-behavior` |
+| `wg:questionable-research-practices-review` | 1.01 | - | `wg:organizational-behavior` |
+| `wg:social-sciences` | 1.01 | - | `wg:organizational-behavior` |
+| `wg:sociology` | 1.01 | - | `wg:organizational-behavior` |
 | `wg:allais-paradox` | 1.01 | - | `wg:decision-theory` |
 | `wg:economics` | 1.01 | - | `wg:decision-theory` |
 | `wg:philosophy` | 1.01 | - | `wg:decision-theory` |
@@ -428,13 +428,13 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:dunbars-number` | 1.01 | - | `wg:friendship` |
 | `wg:dunbars-number-deconstructed-study` | 1.01 | Study | `wg:friendship` |
 | `wg:hours-to-make-a-friend-study` | 1.01 | Study | `wg:friendship` |
+| `wg:solon` | 1.01 | Person | `wg:seven-sages-of-greece` |
+| `wg:thales` | 1.01 | Person | `wg:seven-sages-of-greece` |
 | `wg:guided-autobiography` | 1.01 | - | `wg:life-review` |
 | `wg:reminiscence-interventions-meta-analysis` | 1.01 | - | `wg:life-review` |
 | `wg:reminiscence-well-being-meta-analysis` | 1.01 | - | `wg:life-review` |
 | `wg:robert-butler` | 1.01 | Person | `wg:life-review` |
 | `wg:stories-we-live-by-trial` | 1.01 | Study | `wg:life-review` |
-| `wg:solon` | 1.01 | Person | `wg:seven-sages-of-greece` |
-| `wg:thales` | 1.01 | Person | `wg:seven-sages-of-greece` |
 | `wg:employee-silence-interview-study` | 1.01 | Study | `wg:speaking-up-at-work` |
 | `wg:powerlessness-and-silence-study` | 1.01 | Study | `wg:speaking-up-at-work` |
 | `wg:remonstrance` | 1.01 | - | `wg:speaking-up-at-work` |
@@ -443,13 +443,13 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:self-reported-wisdom-and-happiness-study` | 1.01 | - | `wg:wisdom-and-well-being` |
 | `wg:wisdom-and-life-satisfaction-in-old-age-study` | 1.01 | Study | `wg:wisdom-and-well-being` |
 | `wg:wisdom-related-knowledge-correlates-study` | 1.01 | - | `wg:wisdom-and-well-being` |
+| `wg:benjamin-franklin` | 1.01 | Person | `wg:moral-algebra` |
+| `wg:decisional-balance-and-ambivalence-review` | 1.01 | - | `wg:moral-algebra` |
+| `wg:improper-linear-models-study` | 1.01 | - | `wg:moral-algebra` |
 | `wg:categorical-imperative` | 1.01 | - | `wg:golden-rule` |
 | `wg:groundwork-of-the-metaphysics-of-morals` | 1.01 | - | `wg:golden-rule` |
 | `wg:moral-principles` | 1.01 | - | `wg:golden-rule` |
 | `wg:ren` | 1.01 | - | `wg:golden-rule` |
-| `wg:benjamin-franklin` | 1.01 | Person | `wg:moral-algebra` |
-| `wg:decisional-balance-and-ambivalence-review` | 1.01 | - | `wg:moral-algebra` |
-| `wg:improper-linear-models-study` | 1.01 | - | `wg:moral-algebra` |
 | `wg:lawrence-calhoun` | 1.01 | Person | `wg:post-traumatic-growth` |
 | `wg:perceived-versus-actual-growth-study` | 1.01 | - | `wg:post-traumatic-growth` |
 | `wg:richard-tedeschi` | 1.01 | Person | `wg:post-traumatic-growth` |
@@ -557,21 +557,21 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:mcd-impact-multiple-case-study` | 1.01 | - | `wg:moral-case-deliberation` |
 | `wg:moral-distress` | 1.01 | - | `wg:moral-case-deliberation` |
 | `wg:shared-decision-making` | 1.01 | - | `wg:moral-case-deliberation` |
+| `wg:ikigai-outcome-wide-study` | 1.01 | - | `wg:ikigai` |
+| `wg:ikigai-venn-diagram` | 1.01 | - | `wg:ikigai` |
+| `wg:mieko-kamiya` | 1.01 | Person | `wg:ikigai` |
+| `wg:ohsaki-ikigai-mortality-study` | 1.01 | - | `wg:ikigai` |
+| `wg:shiawase` | 1.01 | - | `wg:ikigai` |
 | `wg:ann-tenbrunsel` | 1.01 | Person | `wg:ethical-fading` |
 | `wg:bounded-ethicality-loss-framing-study` | 1.01 | - | `wg:ethical-fading` |
 | `wg:david-messick` | 1.01 | Person | `wg:ethical-fading` |
 | `wg:moral-disengagement` | 1.01 | - | `wg:ethical-fading` |
 | `wg:sanctioning-systems-and-decision-frames-study` | 1.01 | Study | `wg:ethical-fading` |
 | `wg:slippery-slope` | 1.01 | - | `wg:ethical-fading` |
-| `wg:ikigai-outcome-wide-study` | 1.01 | - | `wg:ikigai` |
-| `wg:ikigai-venn-diagram` | 1.01 | - | `wg:ikigai` |
-| `wg:mieko-kamiya` | 1.01 | Person | `wg:ikigai` |
-| `wg:ohsaki-ikigai-mortality-study` | 1.01 | - | `wg:ikigai` |
-| `wg:shiawase` | 1.01 | - | `wg:ikigai` |
+| `wg:edna-ullmann-margalit` | 1.01 | Person | `wg:big-decisions-opting-converting-drifting` |
 | `wg:becoming-a-manager` | 1.01 | Work | `wg:linda-hill` |
 | `wg:being-the-boss` | 1.01 | Work | `wg:linda-hill` |
 | `wg:collective-genius` | 1.01 | Work | `wg:linda-hill` |
-| `wg:edna-ullmann-margalit` | 1.01 | Person | `wg:big-decisions-opting-converting-drifting` |
 | `wg:continue-or-relinquish-bonds-review` | 1.01 | - | `wg:continuing-bonds` |
 | `wg:continuing-bonds-new-understandings-of-grief` | 1.01 | Work | `wg:continuing-bonds` |
 | `wg:dennis-klass` | 1.01 | Person | `wg:continuing-bonds` |
@@ -589,24 +589,24 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:emotion-regulation-questionnaire` | 1.01 | Work | `wg:james-gross` |
 | `wg:regulatory-flexibility-individual-differences-review` | 1.01 | - | `wg:james-gross` |
 | `wg:junzi` | 1.01 | - | `wg:sage` |
+| `wg:career-change` | 1.01 | Context | `wg:identity-experiments` |
+| `wg:herminia-ibarra` | 1.01 | Person | `wg:identity-experiments` |
+| `wg:possible-selves` | 1.01 | - | `wg:identity-experiments` |
 | `wg:maat` | 1.01 | - | `wg:ancient-egyptian-wisdom-literature` |
 | `wg:impatience` | 1.01 | - | `wg:patience` |
 | `wg:patience-and-well-being-study` | 1.01 | - | `wg:patience` |
 | `wg:trait-patience-during-waiting-study` | 1.01 | - | `wg:patience` |
-| `wg:career-change` | 1.01 | Context | `wg:identity-experiments` |
-| `wg:herminia-ibarra` | 1.01 | Person | `wg:identity-experiments` |
-| `wg:possible-selves` | 1.01 | - | `wg:identity-experiments` |
 | `wg:military-historians` | 1.01 | - | `wg:s-l-a-marshall` |
 | `wg:new-evidence-on-fire-ratios-study` | 1.01 | - | `wg:s-l-a-marshall` |
 | `wg:ratio-of-fire-critique-study` | 1.01 | - | `wg:s-l-a-marshall` |
-| `wg:how-to-tell-a-flatterer-from-a-friend` | 1.01 | - | `wg:frank-speech` |
-| `wg:on-frank-criticism` | 1.01 | - | `wg:frank-speech` |
-| `wg:philodemus` | 1.01 | - | `wg:frank-speech` |
-| `wg:zeno-of-sidon` | 1.01 | - | `wg:frank-speech` |
 | `wg:constellations-and-careers-study` | 1.01 | Study | `wg:developmental-network` |
 | `wg:developmental-networks-and-professional-identity-study` | 1.01 | Study | `wg:developmental-network` |
 | `wg:kathy-kram` | 1.01 | Person | `wg:developmental-network` |
 | `wg:monica-higgins` | 1.01 | Person | `wg:developmental-network` |
+| `wg:how-to-tell-a-flatterer-from-a-friend` | 1.01 | - | `wg:frank-speech` |
+| `wg:on-frank-criticism` | 1.01 | - | `wg:frank-speech` |
+| `wg:philodemus` | 1.01 | - | `wg:frank-speech` |
+| `wg:zeno-of-sidon` | 1.01 | - | `wg:frank-speech` |
 | `wg:autonomy-oriented-help-study` | 1.01 | - | `wg:tzedakah` |
 | `wg:maimonides-ladder-charitability-study` | 1.01 | - | `wg:tzedakah` |
 | `wg:zakat` | 1.01 | - | `wg:tzedakah` |
@@ -657,12 +657,14 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:charles-sanders-peirce` | 1.01 | - | `wg:frank-ramsey` |
 | `wg:crude-law-of-social-relations` | 1.01 | - | `wg:morton-deutsch` |
 | `wg:cultural-anthropologists` | 1.01 | - | `wg:ernest-becker` |
+| `wg:defensiveness` | 1.01 | - | `wg:values-clarification` |
 | `wg:dikw-hierarchy` | 1.01 | - | `wg:wisdom-vs-knowledge` |
 | `wg:dilip-jeste` | 1.01 | Person | `wg:san-diego-wisdom-scale` |
 | `wg:escape-from-evil` | 1.01 | Work | `wg:ernest-becker` |
 | `wg:ethics-instruction-in-the-sciences-meta-analysis` | 1.01 | - | `wg:ethical-lenses-framework` |
 | `wg:experience-machine-empirical-study` | 1.01 | - | `wg:experience-machine` |
 | `wg:experience-machine-status-quo-bias-study` | 1.01 | - | `wg:experience-machine` |
+| `wg:goal-setting` | 1.01 | - | `wg:values-clarification` |
 | `wg:harpers-songs` | 1.01 | - | `wg:instruction-of-hardjedef` |
 | `wg:impact-bias` | 1.01 | - | `wg:daniel-gilbert` |
 | `wg:karma-yoga` | 1.01 | - | `wg:bhagavad-gita` |
@@ -682,6 +684,8 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:robert-nozick` | 1.01 | Person | `wg:experience-machine` |
 | `wg:samkhya` | 1.01 | - | `wg:bhagavad-gita` |
 | `wg:sd-wise-7-validation-study` | 1.01 | - | `wg:san-diego-wisdom-scale` |
+| `wg:self-affirmation-large-scale-replications-study` | 1.01 | - | `wg:values-clarification` |
+| `wg:self-affirmation-theory` | 1.01 | - | `wg:values-clarification` |
 | `wg:soren-kierkegaard` | 1.01 | - | `wg:ernest-becker` |
 | `wg:stumbling-on-happiness` | 1.01 | Work | `wg:daniel-gilbert` |
 | `wg:the-denial-of-death` | 1.01 | Work | `wg:ernest-becker` |
@@ -689,3 +693,6 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `wg:timothy-wilson` | 1.01 | - | `wg:daniel-gilbert` |
 | `wg:truth-and-probability` | 1.01 | Work | `wg:frank-ramsey` |
 | `wg:upanishads` | 1.01 | - | `wg:bhagavad-gita` |
+| `wg:values-and-teaching` | 1.01 | Work | `wg:values-clarification` |
+| `wg:values-are-not-just-goals-study` | 1.01 | Study | `wg:values-clarification` |
+| `wg:values-clarification-relativism-critique` | 1.01 | - | `wg:values-clarification` |

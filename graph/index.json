@@ -19001,6 +19001,146 @@
   ]
  },
  {
+  "id": "wg:values-clarification",
+  "title": "Values clarification",
+  "aliases": [
+   "clarifying your values",
+   "values exploration",
+   "values work",
+   "the valuing process",
+   "writing about your core values"
+  ],
+  "type": "Practice",
+  "domain": "self-knowledge",
+  "level": "introductory",
+  "evidenceStatus": "mixed",
+  "file": "articles/self-knowledge/values-clarification.md",
+  "created": "2026-12-09",
+  "summary": "A reflective exercise for working out which values you actually hold and want to act on: listing and ranking candidates, writing about why the top ones matter, and checking your choices and habits against them. It began as a 1960s–70s school method criticised for relativism, and its modern short-form cousin, the values-affirmation essay, has real but uneven and often small effects.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "wg:reflective-practices"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:know-thyself"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:self-knowledge"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:purpose-in-life"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:meaning-in-life"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:reflective-journaling"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:acceptance-and-commitment-therapy"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:identity-experiments"
+   },
+   {
+    "predicate": "wgo:introducedIn",
+    "object": "wg:values-and-teaching",
+    "source": "s3",
+    "confidence": "high"
+   },
+   {
+    "predicate": "wgo:explainedBy",
+    "object": "wg:self-affirmation-theory",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "wgo:addresses",
+    "object": "wg:defensiveness",
+    "source": "s1",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "wgo:develops",
+    "object": "wg:self-reflection",
+    "source": "s3",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "wgo:complements",
+    "object": "wg:goal-setting",
+    "source": "s4",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "wgo:demonstratedBy",
+    "object": "wg:values-are-not-just-goals-study",
+    "source": "s4",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "wgo:challengedBy",
+    "object": "wg:self-affirmation-large-scale-replications-study",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "wgo:challengedBy",
+    "object": "wg:values-clarification-relativism-critique",
+    "source": "s3",
+    "confidence": "high"
+   },
+   {
+    "predicate": "wgo:appliedIn",
+    "object": "wg:workplace-feedback",
+    "source": "s5",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "wgo:appliedIn",
+    "object": "wg:major-life-decision",
+    "source": "s1",
+    "confidence": "medium"
+   }
+  ],
+  "selfCheck": [
+   "Is this choice an expression of a value I have actually chosen, or of a \"should\" I absorbed without examining it?",
+   "If someone looked only at how I spent last week, which values would they say I hold?",
+   "Am I treating a preference as a value just because it is mine, without asking whether it is worth holding?"
+  ],
+  "steps": [
+   "List ten to fifteen candidate values, phrased as ways you want to act (honesty, craftsmanship, being there for family, curiosity), not as outcomes you want to get.",
+   "Rank them, then write one to three paragraphs on why your top value matters to you and a specific time it guided what you did.",
+   "Test each top value for ownership by asking whether you would still hold it if no one you want to impress ever found out.",
+   "Ask whether each value is worth holding, not just whether you like it, by imagining how it would look to someone you consider wise.",
+   "Compare the last two weeks of your calendar and spending with your ranking, and write down the biggest gap.",
+   "Turn one value into one concrete action or goal for the coming week, and schedule it.",
+   "Reread your paragraph before a hard decision or after stinging feedback, and redo the whole exercise at major transitions."
+  ],
+  "example": {
+   "situation": "A software engineer is offered a promotion to team manager, with more pay but much less hands-on building.",
+   "before": "It's the next rung on the ladder and everyone expects me to say yes, so I'll take it.",
+   "after": "My top values came out as craftsmanship and helping people grow. Managing serves the second and starves the first, so before I answer I'll ask whether a tech-lead path exists, and if I do manage, I'll protect some building time.",
+   "why": "Naming and ranking values turns a default choice into a deliberate trade-off, and shows which concrete terms would make either option fit."
+  },
+  "source_urls": [
+   "https://annualreviews.org/doi/10.1146/annurev-psych-010213-115137",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5403146",
+   "https://mje.mcgill.ca/article/view/7864",
+   "https://contextualscience.org/publications/values_are_not_just_goals_online_actbased_values_t",
+   "https://ggie.berkeley.edu/practice/affirming-important-values/",
+   "https://blogs.cornell.edu/envirobaer/publications/teaching-values-in-the-schools-clarification-or-indoctrination/"
+  ]
+ },
+ {
   "id": "wg:view-from-above",
   "title": "The view from above",
   "aliases": [
