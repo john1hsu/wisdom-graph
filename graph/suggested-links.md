@@ -4,7 +4,7 @@ Pairs of written nodes that share many neighbours but are not yet connected (Ada
 
 | Score | Node A | Node B | Shared neighbours |
 |---|---|---|---|
-| 6.08 | `wg:intellectual-humility` | `wg:practical-wisdom` | `wg:common-wisdom-model`, `wg:decisions-under-uncertainty`, `wg:deliberation`, `wg:doctrine-of-the-mean`, `wg:folly` |
+| 6.44 | `wg:intellectual-humility` | `wg:practical-wisdom` | `wg:cicero`, `wg:common-wisdom-model`, `wg:decisions-under-uncertainty`, `wg:deliberation`, `wg:doctrine-of-the-mean` |
 | 4.36 | `wg:psychology-of-wisdom` | `wg:seeking-counsel` | `wg:berlin-wisdom-paradigm`, `wg:decisions-under-uncertainty`, `wg:giving-advice`, `wg:implicit-theories-of-wisdom`, `wg:intellectual-humility` |
 | 3.83 | `wg:psychology-of-wisdom` | `wg:teaching-for-wisdom` | `wg:aristotelian-phronesis-model`, `wg:balance-theory-of-wisdom`, `wg:berlin-wisdom-paradigm`, `wg:intellectual-humility`, `wg:monika-ardelt` |
 | 3.65 | `wg:cognitive-reappraisal` | `wg:rumination` | `wg:adversity`, `wg:anger`, `wg:cognitive-defusion`, `wg:compassionate-reappraisal`, `wg:de-ira` |
@@ -17,15 +17,15 @@ Pairs of written nodes that share many neighbours but are not yet connected (Ada
 | 3.25 | `wg:paul-baltes` | `wg:personal-and-general-wisdom` | `wg:berlin-wisdom-paradigm`, `wg:giving-advice`, `wg:learning-from-experience`, `wg:psychology-of-wisdom`, `wg:three-dimensional-wisdom-model` |
 | 3.23 | `wg:balance-theory-of-wisdom` | `wg:intellectual-humility` | `wg:berlin-wisdom-paradigm`, `wg:common-wisdom-model`, `wg:folly`, `wg:leading-others`, `wg:perspective-taking` |
 | 3.23 | `wg:seeking-counsel` | `wg:three-dimensional-wisdom-model` | `wg:berlin-wisdom-paradigm`, `wg:implicit-theories-of-wisdom`, `wg:leading-others`, `wg:paul-baltes`, `wg:san-diego-wisdom-scale` |
-| 3.23 | `wg:aristotle` | `wg:courage` | `wg:aristotelian-virtue-ethics`, `wg:cardinal-virtues`, `wg:doctrine-of-the-mean`, `wg:moral-habituation`, `wg:moral-virtues` |
+| 3.22 | `wg:aristotle` | `wg:courage` | `wg:aristotelian-virtue-ethics`, `wg:cardinal-virtues`, `wg:doctrine-of-the-mean`, `wg:moral-habituation`, `wg:moral-virtues` |
 | 3.21 | `wg:berlin-wisdom-paradigm` | `wg:folly` | `wg:balance-theory-of-wisdom`, `wg:intellectual-humility`, `wg:robert-sternberg`, `wg:seeking-counsel`, `wg:socratic-ignorance` |
 | 3.20 | `wg:implicit-theories-of-wisdom` | `wg:wise-reasoning` | `wg:balance-theory-of-wisdom`, `wg:berlin-wisdom-paradigm`, `wg:common-wisdom-model`, `wg:personal-and-general-wisdom`, `wg:psychology-of-wisdom` |
 | 3.20 | `wg:seeking-counsel` | `wg:social-relationships` | `wg:developmental-network`, `wg:friendship`, `wg:giving-advice`, `wg:mentorship`, `wg:perspective-taking` |
 | 3.15 | `wg:berlin-wisdom-paradigm` | `wg:practical-wisdom` | `wg:balance-theory-of-wisdom`, `wg:common-wisdom-model`, `wg:decisions-under-uncertainty`, `wg:psychology-of-wisdom`, `wg:seeking-counsel` |
-| 3.14 | `wg:moral-habituation` | `wg:virtue-ethics` | `wg:aristotelian-phronesis-model`, `wg:aristotelian-virtue-ethics`, `wg:aristotle`, `wg:cardinal-virtues`, `wg:confucianism` |
+| 3.13 | `wg:moral-habituation` | `wg:virtue-ethics` | `wg:aristotelian-phronesis-model`, `wg:aristotelian-virtue-ethics`, `wg:aristotle`, `wg:cardinal-virtues`, `wg:confucianism` |
 | 3.11 | `wg:intellectual-humility` | `wg:speaking-up-at-work` | `wg:confucianism`, `wg:failure`, `wg:honesty`, `wg:humble-leadership`, `wg:leading-others` |
 | 3.11 | `wg:personal-and-general-wisdom` | `wg:seeking-counsel` | `wg:berlin-wisdom-paradigm`, `wg:giving-advice`, `wg:implicit-theories-of-wisdom`, `wg:learning-from-experience`, `wg:self-distancing` |
-| 3.07 | `wg:cleverness` | `wg:virtue-ethics` | `wg:aristotelian-virtue-ethics`, `wg:aristotle`, `wg:deliberation`, `wg:intellectual-virtues`, `wg:moral-virtues` |
+| 3.06 | `wg:cleverness` | `wg:virtue-ethics` | `wg:aristotelian-virtue-ethics`, `wg:aristotle`, `wg:deliberation`, `wg:intellectual-virtues`, `wg:moral-virtues` |
+| 2.98 | `wg:cardinal-virtues` | `wg:nicomachean-ethics` | `wg:aristotle`, `wg:cicero`, `wg:doctrine-of-the-mean`, `wg:moral-habituation`, `wg:moral-virtues` |
 | 2.95 | `wg:deliberation` | `wg:regret` | `wg:big-decisions-opting-converting-drifting`, `wg:decision-theory`, `wg:knowing-when-to-quit`, `wg:major-life-decision`, `wg:reversible-and-irreversible-decisions` |
 | 2.94 | `wg:rumination` | `wg:stoicism` | `wg:adversity`, `wg:anger`, `wg:de-ira`, `wg:emotional-suppression`, `wg:equanimity` |
-| 2.92 | `wg:honesty` | `wg:seeking-counsel` | `wg:frank-speech`, `wg:friendship`, `wg:intellectual-humility`, `wg:know-thyself`, `wg:linda-hill` |

@@ -2466,6 +2466,119 @@
   ]
  },
  {
+  "id": "wg:cicero",
+  "title": "Cicero",
+  "aliases": [
+   "Marcus Tullius Cicero",
+   "Tully",
+   "M. Tullius Cicero"
+  ],
+  "type": "Person",
+  "domain": "thinkers-and-works",
+  "level": "introductory",
+  "evidenceStatus": "historical",
+  "file": "articles/thinkers-and-works/cicero.md",
+  "created": "2026-12-10",
+  "summary": "Roman statesman, orator and philosopher (106–43 BCE) who set out to bring the best of Greek philosophy to Latin readers. An Academic sceptic who acted on the most plausible view rather than claiming certainty, he wrote the dialogues on friendship (Laelius) and old age (Cato Maior), and his Laelius became the Latin West's classic account of friendship.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "wg:philosophers"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:friendship"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:on-old-age"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:laelius-de-amicitia"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:cardinal-virtues"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:stoicism"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:epicureanism"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:aristotle"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:nicomachean-ethics"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:frank-speech"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:intellectual-humility"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:grief-and-loss"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:ageing"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:practical-wisdom"
+   },
+   {
+    "predicate": "wgo:introduced",
+    "object": "wg:friendship",
+    "source": "s3",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "wgo:authored",
+    "object": "wg:laelius-de-amicitia",
+    "source": "s4",
+    "confidence": "high"
+   },
+   {
+    "predicate": "wgo:authored",
+    "object": "wg:on-old-age",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "wgo:influencedBy",
+    "object": "wg:academic-scepticism",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "wgo:influencedBy",
+    "object": "wg:stoicism",
+    "source": "s2",
+    "confidence": "high"
+   }
+  ],
+  "selfCheck": [],
+  "steps": [],
+  "example": null,
+  "source_urls": [
+   "https://plato.stanford.edu/entries/cicero/",
+   "https://iep.utm.edu/cicero/",
+   "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/Laelius_de_Amicitia/text*.html",
+   "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/Laelius_de_Amicitia/Introduction*.html"
+  ]
+ },
+ {
   "id": "wg:classification-of-desires",
   "title": "Classification of desires",
   "aliases": [

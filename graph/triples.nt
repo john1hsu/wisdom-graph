@@ -1086,6 +1086,42 @@
 <https://github.com/john1hsu/wisdom-graph/id/christianity> <https://github.com/john1hsu/wisdom-graph/ontology#teaches> <https://github.com/john1hsu/wisdom-graph/id/greed> .
 <https://github.com/john1hsu/wisdom-graph/id/christianity> <https://github.com/john1hsu/wisdom-graph/ontology#teaches> <https://github.com/john1hsu/wisdom-graph/id/seven-deadly-sins> .
 <https://github.com/john1hsu/wisdom-graph/id/christianity> <https://github.com/john1hsu/wisdom-graph/ontology#teaches> <https://github.com/john1hsu/wisdom-graph/id/theological-virtues> .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <http://purl.org/dc/terms/created> "2026-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Person> .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <http://www.w3.org/2000/01/rdf-schema#label> "Cicero" .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <http://www.w3.org/2004/02/skos/core#altLabel> "M. Tullius Cicero" .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <http://www.w3.org/2004/02/skos/core#altLabel> "Marcus Tullius Cicero" .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <http://www.w3.org/2004/02/skos/core#altLabel> "Tully" .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/wisdom-graph/id/philosophers> .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <http://www.w3.org/2004/02/skos/core#definition> "Roman statesman, orator and philosopher (106–43 BCE) who set out to bring the best of Greek philosophy to Latin readers. An Academic sceptic who acted on the most plausible view rather than claiming certainty, he wrote the dialogues on friendship (Laelius) and old age (Cato Maior), and his Laelius became the Latin West's classic account of friendship." .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/wisdom-graph/id/scheme/thinkers-and-works> .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <http://www.w3.org/2004/02/skos/core#prefLabel> "Cicero" .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/ageing> .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/aristotle> .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/cardinal-virtues> .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/epicureanism> .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/frank-speech> .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/friendship> .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/grief-and-loss> .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/intellectual-humility> .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/laelius-de-amicitia> .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/nicomachean-ethics> .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/on-old-age> .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/practical-wisdom> .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/stoicism> .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/cicero/s1> .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/cicero/s2> .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/cicero/s3> .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/cicero/s4> .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <https://github.com/john1hsu/wisdom-graph/ontology#authored> <https://github.com/john1hsu/wisdom-graph/id/laelius-de-amicitia> .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <https://github.com/john1hsu/wisdom-graph/ontology#authored> <https://github.com/john1hsu/wisdom-graph/id/on-old-age> .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <https://github.com/john1hsu/wisdom-graph/ontology#domain> "thinkers-and-works" .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <https://github.com/john1hsu/wisdom-graph/ontology#evidenceStatus> "historical" .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <https://github.com/john1hsu/wisdom-graph/ontology#file> "articles/thinkers-and-works/cicero.md" .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <https://github.com/john1hsu/wisdom-graph/ontology#influencedBy> <https://github.com/john1hsu/wisdom-graph/id/academic-scepticism> .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <https://github.com/john1hsu/wisdom-graph/ontology#influencedBy> <https://github.com/john1hsu/wisdom-graph/id/stoicism> .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <https://github.com/john1hsu/wisdom-graph/ontology#introduced> <https://github.com/john1hsu/wisdom-graph/id/friendship> .
+<https://github.com/john1hsu/wisdom-graph/id/cicero> <https://github.com/john1hsu/wisdom-graph/ontology#level> "introductory" .
 <https://github.com/john1hsu/wisdom-graph/id/classification-of-desires/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#SelfCheckQuestion> .
 <https://github.com/john1hsu/wisdom-graph/id/classification-of-desires/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "Would going without this actually cause me pain, or would I just feel I had fallen behind someone?" .
 <https://github.com/john1hsu/wisdom-graph/id/classification-of-desires/check/1> <https://github.com/john1hsu/wisdom-graph/ontology#questionFor> <https://github.com/john1hsu/wisdom-graph/id/classification-of-desires> .
@@ -9271,6 +9307,30 @@
 <https://github.com/john1hsu/wisdom-graph/id/source/christianity/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
 <https://github.com/john1hsu/wisdom-graph/id/source/christianity/s7> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "academic" .
 <https://github.com/john1hsu/wisdom-graph/id/source/christianity/s7> <https://schema.org/url> <https://digitalcommons.csbsju.edu/sot_pubs/56> .
+<https://github.com/john1hsu/wisdom-graph/id/source/cicero/s1> <http://purl.org/dc/terms/date> "2026-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/wisdom-graph/id/source/cicero/s1> <http://purl.org/dc/terms/publisher> "Stanford Encyclopedia of Philosophy (Raphael Woolf, first published 14 January 2022)" .
+<https://github.com/john1hsu/wisdom-graph/id/source/cicero/s1> <http://purl.org/dc/terms/title> "Cicero" .
+<https://github.com/john1hsu/wisdom-graph/id/source/cicero/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+<https://github.com/john1hsu/wisdom-graph/id/source/cicero/s1> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "scholarly-encyclopedia" .
+<https://github.com/john1hsu/wisdom-graph/id/source/cicero/s1> <https://schema.org/url> <https://plato.stanford.edu/entries/cicero/> .
+<https://github.com/john1hsu/wisdom-graph/id/source/cicero/s2> <http://purl.org/dc/terms/date> "2026-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/wisdom-graph/id/source/cicero/s2> <http://purl.org/dc/terms/publisher> "Internet Encyclopedia of Philosophy (Edward Clayton, Central Michigan University)" .
+<https://github.com/john1hsu/wisdom-graph/id/source/cicero/s2> <http://purl.org/dc/terms/title> "Cicero (106—43 B.C.E.)" .
+<https://github.com/john1hsu/wisdom-graph/id/source/cicero/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+<https://github.com/john1hsu/wisdom-graph/id/source/cicero/s2> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "scholarly-encyclopedia" .
+<https://github.com/john1hsu/wisdom-graph/id/source/cicero/s2> <https://schema.org/url> <https://iep.utm.edu/cicero/> .
+<https://github.com/john1hsu/wisdom-graph/id/source/cicero/s3> <http://purl.org/dc/terms/date> "2026-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/wisdom-graph/id/source/cicero/s3> <http://purl.org/dc/terms/publisher> "Loeb Classical Library, Harvard University Press (1923); LacusCurtius, University of Chicago" .
+<https://github.com/john1hsu/wisdom-graph/id/source/cicero/s3> <http://purl.org/dc/terms/title> "Laelius de Amicitia (On Friendship), translation by W. A. Falconer" .
+<https://github.com/john1hsu/wisdom-graph/id/source/cicero/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+<https://github.com/john1hsu/wisdom-graph/id/source/cicero/s3> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/wisdom-graph/id/source/cicero/s3> <https://schema.org/url> <https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/Laelius_de_Amicitia/text*.html> .
+<https://github.com/john1hsu/wisdom-graph/id/source/cicero/s4> <http://purl.org/dc/terms/date> "2026-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/wisdom-graph/id/source/cicero/s4> <http://purl.org/dc/terms/publisher> "Loeb Classical Library, Harvard University Press (1923); LacusCurtius, University of Chicago" .
+<https://github.com/john1hsu/wisdom-graph/id/source/cicero/s4> <http://purl.org/dc/terms/title> "Introduction to Laelius de Amicitia, by W. A. Falconer" .
+<https://github.com/john1hsu/wisdom-graph/id/source/cicero/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+<https://github.com/john1hsu/wisdom-graph/id/source/cicero/s4> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/wisdom-graph/id/source/cicero/s4> <https://schema.org/url> <https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/Laelius_de_Amicitia/Introduction*.html> .
 <https://github.com/john1hsu/wisdom-graph/id/source/classification-of-desires/s1> <http://purl.org/dc/terms/date> "2026-11-16"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/wisdom-graph/id/source/classification-of-desires/s1> <http://purl.org/dc/terms/publisher> "Columbia College Core Curriculum reader, Columbia University" .
 <https://github.com/john1hsu/wisdom-graph/id/source/classification-of-desires/s1> <http://purl.org/dc/terms/title> "Epicurus, Letter to Menoeceus (English translation)" .
