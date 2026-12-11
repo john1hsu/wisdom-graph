@@ -2893,6 +2893,66 @@
 <https://github.com/john1hsu/wisdom-graph/id/experience-machine> <https://github.com/john1hsu/wisdom-graph/ontology#introducedIn> <https://github.com/john1hsu/wisdom-graph/id/anarchy-state-and-utopia> .
 <https://github.com/john1hsu/wisdom-graph/id/experience-machine> <https://github.com/john1hsu/wisdom-graph/ontology#level> "introductory" .
 <https://github.com/john1hsu/wisdom-graph/id/experience-machine> <https://github.com/john1hsu/wisdom-graph/ontology#supportedBy> <https://github.com/john1hsu/wisdom-graph/id/experience-machine-empirical-study> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#SelfCheckQuestion> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "Am I avoiding this conversation to protect the people I love, or to protect myself from it, and would they rather have it?" .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality/check/1> <https://github.com/john1hsu/wisdom-graph/ontology#questionFor> <https://github.com/john1hsu/wisdom-graph/id/facing-mortality> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#SelfCheckQuestion> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality/check/2> <http://www.w3.org/2000/01/rdf-schema#label> "What do I most want the time I have left to hold, and is my week actually arranged around that?" .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality/check/2> <https://github.com/john1hsu/wisdom-graph/ontology#questionFor> <https://github.com/john1hsu/wisdom-graph/id/facing-mortality> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#SelfCheckQuestion> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality/check/3> <http://www.w3.org/2000/01/rdf-schema#label> "Is there anything I need to say, settle or put in writing while I still can?" .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality/check/3> <https://github.com/john1hsu/wisdom-graph/ontology#questionFor> <https://github.com/john1hsu/wisdom-graph/id/facing-mortality> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality/check/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#SelfCheckQuestion> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality/check/4> <http://www.w3.org/2000/01/rdf-schema#label> "Has fear, low mood or a sense of hopelessness stayed with me for weeks, so that it is time to tell my care team or a counsellor?" .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality/check/4> <https://github.com/john1hsu/wisdom-graph/ontology#questionFor> <https://github.com/john1hsu/wisdom-graph/id/facing-mortality> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality/example> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Rewrite> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality/example> <https://github.com/john1hsu/wisdom-graph/ontology#after> "I'll ask the care team what to expect, then sit down with the children to say what matters to me, sort out my wishes and the practical things, and keep time for the workshop I love." .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality/example> <https://github.com/john1hsu/wisdom-graph/ontology#before> "There's no point dwelling on it. I'll keep my routine, not burden anyone with talk about dying, and deal with the paperwork when it comes to that." .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality/example> <https://github.com/john1hsu/wisdom-graph/ontology#situation> "A retired engineer in his seventies learns that his illness is likely to end his life within the year. His adult children want to talk about it; he would rather keep busy and say nothing." .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality/example> <https://github.com/john1hsu/wisdom-graph/ontology#why> "People facing death commonly name preparation, a sense of completion and not burdening others as central, and those needs are easier to meet while there is still time, energy and clear thinking." .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://purl.org/dc/terms/created> "2026-12-11"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Context> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/2000/01/rdf-schema#label> "Facing mortality" .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/2004/02/skos/core#altLabel> "approaching the end of life" .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/2004/02/skos/core#altLabel> "confronting mortality" .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/2004/02/skos/core#altLabel> "facing death" .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/2004/02/skos/core#altLabel> "facing one's own death" .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/2004/02/skos/core#altLabel> "living with a terminal diagnosis" .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/wisdom-graph/id/adversity> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/wisdom-graph/id/existential-concerns> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/2004/02/skos/core#definition> "The situation of confronting one's own death as near and personal rather than abstract, as in serious illness, advanced age or the last months of life. Wisdom here means balancing acceptance of what cannot change with continued growth, connection and preparation, guided by what matters to the dying person rather than by a script." .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/wisdom-graph/id/scheme/adversity-and-mortality> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/2004/02/skos/core#prefLabel> "Facing mortality" .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/acceptance> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/ageing> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/death-awareness> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/dignity-therapy> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/dilip-jeste> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/epicureanism> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/five-stages-of-grief> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/forgiveness> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/grief-and-loss> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/life-review> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/meaning-in-life> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/memento-mori> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/regret> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/serious-illness> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/wisdom-graph/id/socioemotional-selectivity-theory> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s1> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s2> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s3> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s4> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s5> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <https://github.com/john1hsu/wisdom-graph/ontology#demonstratedBy> <https://github.com/john1hsu/wisdom-graph/id/dignity-therapy-meta-analysis> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <https://github.com/john1hsu/wisdom-graph/ontology#demonstratedBy> <https://github.com/john1hsu/wisdom-graph/id/good-death-attributes-study> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <https://github.com/john1hsu/wisdom-graph/ontology#demonstratedBy> <https://github.com/john1hsu/wisdom-graph/id/wisdom-at-the-end-of-life-study> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <https://github.com/john1hsu/wisdom-graph/ontology#domain> "adversity-and-mortality" .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <https://github.com/john1hsu/wisdom-graph/ontology#evidenceStatus> "mixed" .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <https://github.com/john1hsu/wisdom-graph/ontology#example> <https://github.com/john1hsu/wisdom-graph/id/facing-mortality/example> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <https://github.com/john1hsu/wisdom-graph/ontology#file> "articles/adversity-and-mortality/facing-mortality.md" .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <https://github.com/john1hsu/wisdom-graph/ontology#level> "introductory" .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <https://github.com/john1hsu/wisdom-graph/ontology#studiedIn> <https://github.com/john1hsu/wisdom-graph/id/palliative-care> .
+<https://github.com/john1hsu/wisdom-graph/id/facing-mortality> <https://github.com/john1hsu/wisdom-graph/ontology#studiedIn> <https://github.com/john1hsu/wisdom-graph/id/philosophy-of-death> .
 <https://github.com/john1hsu/wisdom-graph/id/failure/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#SelfCheckQuestion> .
 <https://github.com/john1hsu/wisdom-graph/id/failure/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "Have I actually read and understood the feedback, or have I looked away from it?" .
 <https://github.com/john1hsu/wisdom-graph/id/failure/check/1> <https://github.com/john1hsu/wisdom-graph/ontology#questionFor> <https://github.com/john1hsu/wisdom-graph/id/failure> .
@@ -10531,6 +10591,36 @@
 <https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
 <https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s4> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "peer-reviewed" .
 <https://github.com/john1hsu/wisdom-graph/id/source/experience-machine/s4> <https://schema.org/url> <https://stafforini.com/works/hindriks-2018-nozick-experience-machine/> .
+<https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s1> <http://purl.org/dc/terms/date> "2026-12-11"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s1> <http://purl.org/dc/terms/publisher> "International Psychogeriatrics, 30(12), 1759–1766 (Montross-Thomas, Joseph, Edmonds, Palinkas & Jeste, 2018; doi:10.1017/S1041610217003039); PubMed Central" .
+<https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s1> <http://purl.org/dc/terms/title> "Reflections on wisdom at the end of life: qualitative study of hospice patients aged 58–97 years" .
+<https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+<https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s1> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s1> <https://schema.org/url> <https://pmc.ncbi.nlm.nih.gov/articles/PMC6057847> .
+<https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s2> <http://purl.org/dc/terms/date> "2026-12-11"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s2> <http://purl.org/dc/terms/publisher> "JAMA, 284(19), 2476–2482 (Steinhauser, Christakis, Clipp, McNeilly, McIntyre & Tulsky, 2000; doi:10.1001/jama.284.19.2476); Scholars@Duke" .
+<https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s2> <http://purl.org/dc/terms/title> "Factors considered important at the end of life by patients, family, physicians, and other care providers" .
+<https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+<https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s2> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s2> <https://schema.org/url> <https://scholars.duke.edu/publication/673258> .
+<https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s3> <http://purl.org/dc/terms/date> "2026-12-11"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s3> <http://purl.org/dc/terms/publisher> "Stanford Encyclopedia of Philosophy (Luper; Summer 2006 edition)" .
+<https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s3> <http://purl.org/dc/terms/title> "Death" .
+<https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+<https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s3> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "scholarly-encyclopedia" .
+<https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s3> <https://schema.org/url> <https://plato.stanford.edu/archives/sum2006/entries/death/> .
+<https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s4> <http://purl.org/dc/terms/date> "2026-12-11"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s4> <http://purl.org/dc/terms/publisher> "Iranian Journal of Public Health, 52(1), 10–22 (Lee & Jeong, 2023; doi:10.18502/ijph.v52i1.11661); PubMed Central" .
+<https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s4> <http://purl.org/dc/terms/title> "The effect of dignity therapy on terminally-ill adult patients: A systematic review and meta-analysis" .
+<https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+<https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s4> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s4> <https://schema.org/url> <https://pmc.ncbi.nlm.nih.gov/articles/PMC9941428> .
+<https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s5> <http://purl.org/dc/terms/date> "2026-12-11"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s5> <http://purl.org/dc/terms/publisher> "University of Florida News (2006), on Ardelt's study in Research on Aging" .
+<https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s5> <http://purl.org/dc/terms/title> "Religious orientation influences elderly's fear of death, study shows" .
+<https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/wisdom-graph/ontology#Source> .
+<https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s5> <https://github.com/john1hsu/wisdom-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s5> <https://schema.org/url> <https://archive.news.ufl.edu/articles/2006/04/religious-orientation-influences-elderlys-fear-of-death-study-shows.html> .
 <https://github.com/john1hsu/wisdom-graph/id/source/failure/s1> <http://purl.org/dc/terms/date> "2026-11-18"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/wisdom-graph/id/source/failure/s1> <http://purl.org/dc/terms/publisher> "Psychological Science (Eskreis-Winkler & Fishbach, 2019; doi:10.1177/0956797619881133), Association for Psychological Science" .
 <https://github.com/john1hsu/wisdom-graph/id/source/failure/s1> <http://purl.org/dc/terms/title> "Not Learning From Failure—the Greatest Failure of All" .

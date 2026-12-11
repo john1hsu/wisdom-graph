@@ -6256,6 +6256,144 @@
   ]
  },
  {
+  "id": "wg:facing-mortality",
+  "title": "Facing mortality",
+  "aliases": [
+   "facing one's own death",
+   "confronting mortality",
+   "facing death",
+   "approaching the end of life",
+   "living with a terminal diagnosis"
+  ],
+  "type": "Context",
+  "domain": "adversity-and-mortality",
+  "level": "introductory",
+  "evidenceStatus": "mixed",
+  "file": "articles/adversity-and-mortality/facing-mortality.md",
+  "created": "2026-12-11",
+  "summary": "The situation of confronting one's own death as near and personal rather than abstract, as in serious illness, advanced age or the last months of life. Wisdom here means balancing acceptance of what cannot change with continued growth, connection and preparation, guided by what matters to the dying person rather than by a script.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "wg:adversity"
+   },
+   {
+    "predicate": "skos:broader",
+    "object": "wg:existential-concerns"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:death-awareness"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:memento-mori"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:epicureanism"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:socioemotional-selectivity-theory"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:life-review"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:acceptance"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:grief-and-loss"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:ageing"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:meaning-in-life"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:regret"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:forgiveness"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:serious-illness"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:dilip-jeste"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:dignity-therapy"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "wg:five-stages-of-grief"
+   },
+   {
+    "predicate": "wgo:demonstratedBy",
+    "object": "wg:wisdom-at-the-end-of-life-study",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "wgo:demonstratedBy",
+    "object": "wg:good-death-attributes-study",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "wgo:demonstratedBy",
+    "object": "wg:dignity-therapy-meta-analysis",
+    "source": "s4",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "wgo:studiedIn",
+    "object": "wg:palliative-care",
+    "source": "s2",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "wgo:studiedIn",
+    "object": "wg:philosophy-of-death",
+    "source": "s3",
+    "confidence": "high"
+   }
+  ],
+  "selfCheck": [
+   "Am I avoiding this conversation to protect the people I love, or to protect myself from it, and would they rather have it?",
+   "What do I most want the time I have left to hold, and is my week actually arranged around that?",
+   "Is there anything I need to say, settle or put in writing while I still can?",
+   "Has fear, low mood or a sense of hopelessness stayed with me for weeks, so that it is time to tell my care team or a counsellor?"
+  ],
+  "steps": [],
+  "example": {
+   "situation": "A retired engineer in his seventies learns that his illness is likely to end his life within the year. His adult children want to talk about it; he would rather keep busy and say nothing.",
+   "before": "There's no point dwelling on it. I'll keep my routine, not burden anyone with talk about dying, and deal with the paperwork when it comes to that.",
+   "after": "I'll ask the care team what to expect, then sit down with the children to say what matters to me, sort out my wishes and the practical things, and keep time for the workshop I love.",
+   "why": "People facing death commonly name preparation, a sense of completion and not burdening others as central, and those needs are easier to meet while there is still time, energy and clear thinking."
+  },
+  "source_urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6057847",
+   "https://scholars.duke.edu/publication/673258",
+   "https://plato.stanford.edu/archives/sum2006/entries/death/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9941428",
+   "https://archive.news.ufl.edu/articles/2006/04/religious-orientation-influences-elderlys-fear-of-death-study-shows.html"
+  ]
+ },
+ {
   "id": "wg:failure",
   "title": "Failure",
   "aliases": [

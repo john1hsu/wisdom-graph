@@ -51,6 +51,22 @@ Ask yourself:
 - Am I calling something "fate" to avoid changing what I could and should still change?
 - Could I tell the story of this setback as part of a life I would still choose to live again?
 
+### [Facing mortality](../articles/adversity-and-mortality/facing-mortality.md) — Context
+
+*A retired engineer in his seventies learns that his illness is likely to end his life within the year. His adult children want to talk about it; he would rather keep busy and say nothing.*
+
+| Before | After |
+|---|---|
+| There's no point dwelling on it. I'll keep my routine, not burden anyone with talk about dying, and deal with the paperwork when it comes to that. | I'll ask the care team what to expect, then sit down with the children to say what matters to me, sort out my wishes and the practical things, and keep time for the workshop I love. |
+
+**Why:** People facing death commonly name preparation, a sense of completion and not burdening others as central, and those needs are easier to meet while there is still time, energy and clear thinking.
+
+Ask yourself:
+- Am I avoiding this conversation to protect the people I love, or to protect myself from it, and would they rather have it?
+- What do I most want the time I have left to hold, and is my week actually arranged around that?
+- Is there anything I need to say, settle or put in writing while I still can?
+- Has fear, low mood or a sense of hopelessness stayed with me for weeks, so that it is time to tell my care team or a counsellor?
+
 ### [Failure](../articles/adversity-and-mortality/failure.md) — Context
 
 *A proposal you spent two months on is turned down by the leadership team, and the written feedback lists several weaknesses.*

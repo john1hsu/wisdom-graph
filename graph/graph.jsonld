@@ -2041,6 +2041,46 @@
    "wgo:why": "The experience machine separates how things feel from how they are; most people find, when they ask the question honestly, that they care about the second as well, so comfort bought by avoiding reality is a poor bargain."
   },
   {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/facing-mortality/check/1",
+   "@type": "wgo:SelfCheckQuestion",
+   "rdfs:label": "Am I avoiding this conversation to protect the people I love, or to protect myself from it, and would they rather have it?",
+   "wgo:questionFor": {
+    "@id": "wg:facing-mortality"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/facing-mortality/check/2",
+   "@type": "wgo:SelfCheckQuestion",
+   "rdfs:label": "What do I most want the time I have left to hold, and is my week actually arranged around that?",
+   "wgo:questionFor": {
+    "@id": "wg:facing-mortality"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/facing-mortality/check/3",
+   "@type": "wgo:SelfCheckQuestion",
+   "rdfs:label": "Is there anything I need to say, settle or put in writing while I still can?",
+   "wgo:questionFor": {
+    "@id": "wg:facing-mortality"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/facing-mortality/check/4",
+   "@type": "wgo:SelfCheckQuestion",
+   "rdfs:label": "Has fear, low mood or a sense of hopelessness stayed with me for weeks, so that it is time to tell my care team or a counsellor?",
+   "wgo:questionFor": {
+    "@id": "wg:facing-mortality"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/facing-mortality/example",
+   "@type": "wgo:Rewrite",
+   "wgo:after": "I'll ask the care team what to expect, then sit down with the children to say what matters to me, sort out my wishes and the practical things, and keep time for the workshop I love.",
+   "wgo:before": "There's no point dwelling on it. I'll keep my routine, not burden anyone with talk about dying, and deal with the paperwork when it comes to that.",
+   "wgo:situation": "A retired engineer in his seventies learns that his illness is likely to end his life within the year. His adult children want to talk about it; he would rather keep busy and say nothing.",
+   "wgo:why": "People facing death commonly name preparation, a sense of completion and not burdening others as central, and those needs are easier to meet while there is still time, energy and clear thinking."
+  },
+  {
    "@id": "https://github.com/john1hsu/wisdom-graph/id/failure/check/1",
    "@type": "wgo:SelfCheckQuestion",
    "rdfs:label": "Have I actually read and understood the feedback, or have I looked away from it?",
@@ -11274,6 +11314,76 @@
     "@id": "https://stafforini.com/works/hindriks-2018-nozick-experience-machine/"
    },
    "wgo:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s1",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "International Psychogeriatrics, 30(12), 1759–1766 (Montross-Thomas, Joseph, Edmonds, Palinkas & Jeste, 2018; doi:10.1017/S1041610217003039); PubMed Central",
+   "dcterms:title": "Reflections on wisdom at the end of life: qualitative study of hospice patients aged 58–97 years",
+   "schema:url": {
+    "@id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6057847"
+   },
+   "wgo:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s2",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "JAMA, 284(19), 2476–2482 (Steinhauser, Christakis, Clipp, McNeilly, McIntyre & Tulsky, 2000; doi:10.1001/jama.284.19.2476); Scholars@Duke",
+   "dcterms:title": "Factors considered important at the end of life by patients, family, physicians, and other care providers",
+   "schema:url": {
+    "@id": "https://scholars.duke.edu/publication/673258"
+   },
+   "wgo:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s3",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "Stanford Encyclopedia of Philosophy (Luper; Summer 2006 edition)",
+   "dcterms:title": "Death",
+   "schema:url": {
+    "@id": "https://plato.stanford.edu/archives/sum2006/entries/death/"
+   },
+   "wgo:sourceType": "scholarly-encyclopedia"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s4",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "Iranian Journal of Public Health, 52(1), 10–22 (Lee & Jeong, 2023; doi:10.18502/ijph.v52i1.11661); PubMed Central",
+   "dcterms:title": "The effect of dignity therapy on terminally-ill adult patients: A systematic review and meta-analysis",
+   "schema:url": {
+    "@id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9941428"
+   },
+   "wgo:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s5",
+   "@type": "wgo:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "University of Florida News (2006), on Ardelt's study in Research on Aging",
+   "dcterms:title": "Religious orientation influences elderly's fear of death, study shows",
+   "schema:url": {
+    "@id": "https://archive.news.ufl.edu/articles/2006/04/religious-orientation-influences-elderlys-fear-of-death-study-shows.html"
+   },
+   "wgo:sourceType": "academic"
   },
   {
    "@id": "https://github.com/john1hsu/wisdom-graph/id/source/failure/s1",
@@ -29012,6 +29122,125 @@
    "wgo:supportedBy": {
     "@id": "wg:experience-machine-empirical-study"
    }
+  },
+  {
+   "@id": "wg:facing-mortality",
+   "@type": "wgo:Context",
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/wisdom-graph/id/source/facing-mortality/s5"
+    }
+   ],
+   "rdfs:label": "Facing mortality",
+   "skos:altLabel": [
+    "approaching the end of life",
+    "confronting mortality",
+    "facing death",
+    "facing one's own death",
+    "living with a terminal diagnosis"
+   ],
+   "skos:broader": [
+    {
+     "@id": "wg:adversity"
+    },
+    {
+     "@id": "wg:existential-concerns"
+    }
+   ],
+   "skos:definition": "The situation of confronting one's own death as near and personal rather than abstract, as in serious illness, advanced age or the last months of life. Wisdom here means balancing acceptance of what cannot change with continued growth, connection and preparation, guided by what matters to the dying person rather than by a script.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/wisdom-graph/id/scheme/adversity-and-mortality"
+   },
+   "skos:prefLabel": "Facing mortality",
+   "skos:related": [
+    {
+     "@id": "wg:acceptance"
+    },
+    {
+     "@id": "wg:ageing"
+    },
+    {
+     "@id": "wg:death-awareness"
+    },
+    {
+     "@id": "wg:dignity-therapy"
+    },
+    {
+     "@id": "wg:dilip-jeste"
+    },
+    {
+     "@id": "wg:epicureanism"
+    },
+    {
+     "@id": "wg:five-stages-of-grief"
+    },
+    {
+     "@id": "wg:forgiveness"
+    },
+    {
+     "@id": "wg:grief-and-loss"
+    },
+    {
+     "@id": "wg:life-review"
+    },
+    {
+     "@id": "wg:meaning-in-life"
+    },
+    {
+     "@id": "wg:memento-mori"
+    },
+    {
+     "@id": "wg:regret"
+    },
+    {
+     "@id": "wg:serious-illness"
+    },
+    {
+     "@id": "wg:socioemotional-selectivity-theory"
+    }
+   ],
+   "wgo:demonstratedBy": [
+    {
+     "@id": "wg:dignity-therapy-meta-analysis"
+    },
+    {
+     "@id": "wg:good-death-attributes-study"
+    },
+    {
+     "@id": "wg:wisdom-at-the-end-of-life-study"
+    }
+   ],
+   "wgo:domain": "adversity-and-mortality",
+   "wgo:evidenceStatus": "mixed",
+   "wgo:example": {
+    "@id": "https://github.com/john1hsu/wisdom-graph/id/facing-mortality/example"
+   },
+   "wgo:file": "articles/adversity-and-mortality/facing-mortality.md",
+   "wgo:level": "introductory",
+   "wgo:studiedIn": [
+    {
+     "@id": "wg:palliative-care"
+    },
+    {
+     "@id": "wg:philosophy-of-death"
+    }
+   ]
   },
   {
    "@id": "wg:failure",
